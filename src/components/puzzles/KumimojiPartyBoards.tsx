@@ -18,13 +18,10 @@ import { dotOf, inALine as lineOf, seatName, tileSaid } from "./kumimojiWords";
 import { PARTY_ALL_GRID, PARTY_HAND_TILE_PX, PARTY_PASS_LAYER, TILE, TILE_PICTURE_BOX, tileLetterPx } from "./kumimoji.constants";
 
 /*
- * EVERY PLAYER'S TABLE AND HAND, TO BE LOOKED AT. The owner, 2026-09-28: "in [the
- * race game] there are no secrets because they are face up", and "you could
- * actually swipe and see any and all of the other players' boards… choose the
- * zoom out option to see all eight games that are ongoing". So a pass-and-play
- * game draws any player's crossword and unplayed tiles for anybody, read-only:
- * pressed by nobody, however they are shown. Only the player whose turn it
- * is, on their own desk (`KumimojiPartyTurn`), can move a tile.
+ * EVERY PLAYER'S TABLE AND HAND, TO BE LOOKED AT. A pass-and-play game draws any
+ * player's crossword and unplayed tiles for anybody, read-only: pressed by
+ * nobody, however they are shown. Only the player whose turn it is, on their own
+ * desk (`KumimojiPartyTurn`), can move a tile.
  */
 
 /** A player's standing in a word or two: won, out, resigned, whose turn. */
@@ -54,7 +51,7 @@ export function PartyBoard({ game, at, theme, overTable = null }: { game: PartyG
       data-won={winnersOf(game).includes(at) ? "true" : undefined}
       data-resigned={game.resigned.includes(at) ? "true" : undefined}
     >
-      {/* Two lines of room whether or not the counts wrap under the name, so tables side by side start level (the owner, 2026-09-30). */}
+      {/* Two lines of room whether or not the counts wrap under the name, so tables side by side start level. */}
       <figcaption className="flex min-h-10 min-w-0 flex-wrap content-start items-baseline justify-between gap-x-2 text-sm">
         <span className="flex min-w-0 max-w-full items-center gap-1.5">
           <span className="min-w-0 truncate font-semibold">{seatName(say, game, at)}</span>

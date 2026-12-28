@@ -13,12 +13,11 @@ export { inviteRequestMail };
 /**
  * A VISITOR WITH NO INVITE, ASKING FOR ONE.
  *
- * Reading is open and playing needs an invitation, and until now the only
- * person who could not start was somebody who arrived knowing nobody: /join
- * offered "I have an invite" and no way to ask. The owner, 2026-09-22: "Request an
- * invite sends me an email using the email service." So it does — to
- * `CONTACT_ADDRESS`, which forwards to him, with Reply-To set to the visitor
- * so answering is pressing Reply.
+ * Reading is open and playing needs an invitation, and until now the only person
+ * who could not start was somebody who arrived knowing nobody: /join offered "I
+ * have an invite" and no way to ask. It does — to `CONTACT_ADDRESS`, which
+ * forwards to him, with Reply-To set to the visitor so answering is pressing
+ * Reply.
  *
  * AND IT MUST NOT BE A WAY TO SPEND HIS LIMITS. "Also prevent spam bots making
  * requests and breaking my limits." A form anybody can reach is one a script

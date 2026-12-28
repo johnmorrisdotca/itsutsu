@@ -5,14 +5,10 @@ import { readyHere } from "./support";
 import { namesPlayedUnder, removeGame } from "./tidy";
 
 /**
- * A GAME'S REVIEW, OPENED ON ITS OWN, IS THE MINIMUM. The owner, 2026-09-26, with
- * an iPhone screenshot of a tic-tac-toe game's review: "The full screen view
- * should not have so much stuff on it. We don't need the move list below, just
- * the scrubber is OK. Remember, it's a minimum view. It should also be
- * centered." In the window: the header line, the board, the move it is at and
- * the scrubber with its five buttons; no move list, no move styles, no column
- * of buttons. All of it in the middle of the screen, and on a phone all of it
- * on the screen at once.
+ * A GAME'S REVIEW, OPENED ON ITS OWN, IS THE MINIMUM. In the window: the header
+ * line, the board, the move it is at and the scrubber with its five buttons; no
+ * move list, no move styles, no column of buttons. All of it in the middle of the
+ * screen, and on a phone all of it on the screen at once.
  */
 const under = namesPlayedUnder();
 

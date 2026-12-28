@@ -1,13 +1,12 @@
 /**
  * Refuses to push a commit that credits an AI.
  *
- * The owner, 2026-09-17: "No co-authoring or AI ever." Every commit that reaches
- * main is authored by a person and carries no AI co-author trailer, no
- * session link and no "Generated with" line. His own rule lives on his
- * machine, where a cloud agent never reads it, and on 2026-09-24 two docs pull
- * requests arrived with Claude as the author and a trailer on every commit.
- * AGENTS.md now says so at the top; this is the same sentence as a gate, run
- * by `pnpm preflight:prod` before every push to main.
+ * Every commit that reaches main is authored by a person and carries no AI
+ * co-author trailer, no session link and no "Generated with" line. His own rule
+ * lives on his machine, where a cloud agent never reads it, and on 2026-09-24
+ * two docs pull requests arrived with Claude as the author and a trailer on
+ * every commit. AGENTS.md now says so at the top; this is the same sentence as a
+ * gate, run by `pnpm preflight:prod` before every push to main.
  *
  * It reads the commits this push would add (`origin/main..HEAD`), their
  * authors, committers and messages. Only `git log`, so it takes a moment.

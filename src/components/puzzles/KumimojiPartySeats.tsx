@@ -38,8 +38,7 @@ const LEAVE_WHY: Record<LeaveRefusal, PhraseKey | null> = {
 
 /**
  * JOIN OR LEAVE, under the pass screen: between turns, never on somebody's
- * desk. The owner, 2026-09-28: "People can jump in and out of a game at which
- * point all their tiles go back to the pot. Also you can add computer bots."
+ * desk.
  *
  * Closed until asked for, so the pass screen stays about whose turn it is.
  * Open, every player with a Leave, which asks once more and says how many

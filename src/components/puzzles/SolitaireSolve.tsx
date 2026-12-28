@@ -30,11 +30,10 @@ import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 /**
  * PLAYING SOLITAIRE: Klondike on the site's table, with the site's deck.
  *
- * Every face-up card can be dragged, and the cards on it go with it; or tapped,
- * and then the place it should go tapped; a second tap on a card sends it home
- * (the owner, 2026-09-29: "the cards are all draggable, etc."). The stock turns with
- * a tap. Undo takes a move back. Once every card on the columns is face up the
- * game brings the rest home by itself (`useKlondikeGame`).
+ * Every face-up card can be dragged, and the cards on it go with it; or tapped, and
+ * then the place it should go tapped; a second tap on a card sends it home. The
+ * stock turns with a tap. Undo takes a move back. Once every card on the columns is
+ * face up the game brings the rest home by itself (`useKlondikeGame`).
  *
  * A game is kept as its moves (`solitaire/code.ts`), through the puzzles'
  * machinery: the clock starts on the first move, a member's game half played

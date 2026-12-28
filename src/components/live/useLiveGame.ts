@@ -32,11 +32,9 @@ import type { LiveGameCache } from "./sharedGame.types";
  *
  * It was every two and a half seconds in front and every thirty behind, for an
  * hour after the last move: about 1,400 function calls an hour from one board
- * left open. The owner, 2026-09-15: "we have to stop doing things like that that
- * will eat up CPU time." Then, 2026-09-26, playing a friend phone to phone:
- * "Waiting 15 seconds is too long." The numbers live in `live.constants.ts`
- * with their reasons, the choice between them is `pollInterval`, and
- * `e2e/live-poll-cadence.spec.ts` counts what a browser really sends.
+ * left open. The numbers live in `live.constants.ts` with their reasons, the
+ * choice between them is `pollInterval`, and `e2e/live-poll-cadence.spec.ts`
+ * counts what a browser really sends.
  */
 
 function subscribeVisibility(onChange: () => void): () => void {

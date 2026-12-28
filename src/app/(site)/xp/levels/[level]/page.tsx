@@ -226,10 +226,9 @@ export default async function LevelPage({ params, searchParams }: PageProps<"/xp
           ) : null}
         </p>
         {/*
-          WHERE THE READER STANDS, when it is not here. The owner, 2026-09-25, on the
-          page for 73 while standing on 74: "If I'm level 74, why do I not show
-          up in the list???" The list was right and said nothing about why. On
-          their own rung their row is marked instead, so this line is not drawn.
+          WHERE THE READER STANDS, when it is not here. The list was right and said
+          nothing about why. On their own rung their row is marked instead, so this
+          line is not drawn.
         */}
         {mine !== null && mine !== level ? (
           <p className="text-sm" data-testid="level-you-are">

@@ -39,7 +39,7 @@ const view = (over: Partial<Ticket> = {}): Partial<Ticket> => ({
   status: "open",
   priority: null,
   effort: null,
-  askedBy: "John",
+  askedBy: "Mika",
   claimedBy: null,
   claimedAt: null,
   heldNow: false,

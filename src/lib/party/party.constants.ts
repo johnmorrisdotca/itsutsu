@@ -154,12 +154,11 @@ export const PARTY_DISPLAY: Record<PartyKind, VariantCopy> = {
       "Double-twelve is the set the game is sold with, and the one to start with. Double-nine makes a quicker game with fewer pips, and double-fifteen a long one for a big table. A short game plays half the rounds, from the highest double down.",
   },
   /*
-   * YACHT, 2026-09-30. The owner: "Did we create a dice rolling game [where] you
-   * just roll a dice and have fun that way?" The dice game everybody knows,
-   * by the name it was printed under before any company boxed it: five dice,
-   * three rolls, a sheet of thirteen boxes. The boxed version's name is its
-   * owner's and appears nowhere here; the rules of a game are nobody's. Its
-   * kanji, 五つ賽 (itsutsu-sai), is "five dice", and says the site's name.
+   * YACHT, 2026-09-30. The dice game everybody knows, by the name it was printed
+   * under before any company boxed it: five dice, three rolls, a sheet of
+   * thirteen boxes. The boxed version's name is its owner's and appears nowhere
+   * here; the rules of a game are nobody's. Its kanji, 五つ賽 (itsutsu-sai), is
+   * "five dice", and says the site's name.
    */
   yacht: {
     label: "Yacht",
@@ -208,11 +207,10 @@ export const PARTY_DISPLAY: Record<PartyKind, VariantCopy> = {
   hitotsu: HITOTSU_DISPLAY,
   gunjin: GUNJIN_DISPLAY,
   /*
-   * DICE WAR, 2026-10-01. The owner: "Dice game: war? Or higher number? Something
-   * super simple with just rolling dice and keeping score." The dice game with
-   * the least in it: everybody rolls, the highest scores, a tie is war. The
-   * rules are Korokoro's (`@johnmorrisdotca/korokoro`, diceWar.ts). The kanji
-   * 賽合戦 (sai-gassen) is "a battle of dice".
+   * DICE WAR, 2026-10-01. The dice game with the least in it: everybody rolls,
+   * the highest scores, a tie is war. The rules are Korokoro's
+   * (`@johnmorrisdotca/korokoro`, diceWar.ts). The kanji 賽合戦 (sai-gassen) is "a
+   * battle of dice".
    */
   diceWar: {
     label: "Dice War",

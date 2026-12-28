@@ -31,9 +31,7 @@ export type WordAnswerProps = {
 
 /**
  * THE ANSWER, when a word is not found: the biggest thing in that part of the
- * screen. The owner, 2026-11-02: "when you finish… and get to the last guess and
- * lose… the text at the bottom showing you the actual word is too small and
- * does not look good. it should be obvious what the word was."
+ * screen.
  *
  * The word is drawn as a row of green tiles, the colour the game gives a
  * letter that is right, each as large as the card's width allows, with the

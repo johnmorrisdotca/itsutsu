@@ -141,7 +141,7 @@ test.describe("the set-up screen folds a choice it already has", () => {
      * is NOT a screen with no answer — "post the seat for anyone" is chosen,
      * and drawn, chosen, above those lists. Reading that as nobody meant
      * thirteen full-width tiles under an answer nobody had to change, which is
-     * four phone-fulls of scrolling to reach Begin (the owner, 2026-09-21).
+     * four phone-fulls of scrolling to reach Begin.
      *
      * So the rule this case holds is the real one: NO FOLD ON THIS SCREEN HAS
      * AN EMPTY SUMMARY. A closed row that says nothing is the fold that was

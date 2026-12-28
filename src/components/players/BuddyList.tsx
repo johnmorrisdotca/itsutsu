@@ -18,12 +18,11 @@ import { gamesWithEach } from "@/lib/social/buddyGames";
 /**
  * THE PEOPLE YOU PLAY, ON A PAGE OF THEIR OWN.
  *
- * The owner, 2026-09-21: "We need Buddy LIst page." There was a buddy list, folded
- * into a tab of the account screen beside the ignore roll and the invitations
- * — three things that answer three different questions, and only one of them
- * is "who do I play". It sits here now, where every other list of people on
- * this site lives, and the account screen points at it rather than drawing a
- * second copy that would drift.
+ * There was a buddy list, folded into a tab of the account screen beside the
+ * ignore roll and the invitations — three things that answer three different
+ * questions, and only one of them is "who do I play". It sits here now, where
+ * every other list of people on this site lives, and the account screen points at
+ * it rather than drawing a second copy that would drift.
  *
  * TWO CLICKS TO A BOARD, which is the rule this page was built under — the owner,
  * the same day: "no game or process should take 3 screens/clicks." Press the

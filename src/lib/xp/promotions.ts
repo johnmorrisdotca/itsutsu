@@ -8,11 +8,10 @@ import type { Promotion, PromotionBatch, PromotionsCursor } from "./promotions.t
 /**
  * WHO WENT UP A LEVEL, DERIVED FROM THE LEDGER AND STORED NOWHERE.
  *
- * The owner, looking at /xp and a level's page: "BUG: Where is the recent promotions
- * page?" There was none, and nothing recorded a level-up to build one from — the
- * toast is a courtesy that is replaced by the next award, and a level is read
- * from `Member.xp` rather than kept beside it (`xpCurve.ts` says why: a stored
- * level is a cached copy of a table that is meant to be retuned).
+ * There was none, and nothing recorded a level-up to build one from — the toast is a
+ * courtesy that is replaced by the next award, and a level is read from `Member.xp`
+ * rather than kept beside it (`xpCurve.ts` says why: a stored level is a cached copy
+ * of a table that is meant to be retuned).
  *
  * The ledger is enough, and nothing new is stored. `XpEvent.points` is what was
  * paid at the time and `Member.xp` is their sum, so the running total per member

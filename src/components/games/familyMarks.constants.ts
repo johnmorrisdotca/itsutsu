@@ -263,9 +263,9 @@ export const FAMILY_MARKS: Record<string, Mark> = {
    * first game in one line, and the one mark on the row made of letters.
    */
   /*
-   * WORD GAMES (2026-10-01): WORDS in Gomoji's coloured tiles, a guess part
-   * way to found. It was the game's own name, GOMOJI on a six-square board
-   * (the owner, 2026-09-25), until the shelf took in Kumimoji, Koushi and Superghost.
+   * WORD GAMES (2026-10-01): WORDS in Gomoji's coloured tiles, a guess part way to
+   * found. It was the game's own name, GOMOJI on a six-square board, until the shelf
+   * took in Kumimoji, Koushi and Superghost.
    */
   "Word games": {
     n: 5,

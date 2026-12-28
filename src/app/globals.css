@@ -17,16 +17,16 @@
  * raised charcoal, and the accents are lifted so they keep their contrast.
  *
  * A SURFACE THAT IS LIGHT IN BOTH THEMES carries the light theme's tokens:
- * `surface-light`. A letter tile, a puzzle's white writing paper and a tile
- * of a fixed pale colour stay pale at night, so the ink written on them must
- * stay dark — and `text-ink` alone turned ivory, which on a white tile is
- * nothing at all (the owner, 2026-09-28, of Kumimoji in dark mode: "The tiles
- * seem to be all clear! BUG: MAJOR"). The class re-declares this block's
- * values on the surface, and the dark block below is written for `:root`
- * alone, so everything drawn on the surface — its letter, its rim, a chosen
- * or misspelt wash — reads the light values by the same names, and nothing
- * on it needs a colour of its own. `e2e/dark-tiles.spec.ts` measures the
- * letters against their tiles in both themes.
+ * `surface-light`. A letter tile, a puzzle's white writing paper and a tile of
+ * a fixed pale colour stay pale at night, so the ink written on them must stay
+ * dark — and `text-ink` alone turned ivory, which on a white tile is nothing at
+ * all (of Kumimoji in dark mode: "The tiles seem to be all clear! BUG: MAJOR").
+ * The class re-declares this block's values on the surface, and the dark block
+ * below is written for `:root` alone, so everything drawn on the surface — its
+ * letter, its rim, a chosen or misspelt wash — reads the light values by the
+ * same names, and nothing on it needs a colour of its own.
+ * `e2e/dark-tiles.spec.ts` measures the letters against their tiles in both
+ * themes.
  */
 :root,
 .surface-light {
@@ -469,8 +469,7 @@ html[data-bare="true"] [data-strippable] [data-bare-keep] {
 /*
  * And the board, centred and as big as the screen allows: the whole of it in
  * view without scrolling, with room above for whose turn it is and below for
- * the move being made. The owner: "just the board means the board should be
- * centered and almost all you see."
+ * the move being made.
  */
 html[data-bare="true"] [data-strippable] [data-bare-board] {
   width: min(100%, calc(100dvh - 17rem));
@@ -528,11 +527,9 @@ html[data-bare="true"] [data-strippable] [data-scale-stack][data-bare-board] {
 /*
  * A PLAY IS ONE COLUMN IN THE MODAL. A party table lays its side matter beside
  * the board on a desk, Superghost its players beside the word; just the board
- * hides that side matter, and the column it stood in was left as a dead half
- * of the modal. The owner, 2026-09-29: "notice in Modal mode it also doesn't even
- * make sense to have the empty space." So whatever holds the board's column
- * (`data-bare-board`) is one column there, and the modal is as wide as its
- * board.
+ * hides that side matter, and the column it stood in was left as a dead half of
+ * the modal. Whatever holds the board's column (`data-bare-board`) is one column
+ * there, and the modal is as wide as its board.
  */
 html[data-bare="true"] [data-strippable] :has(> [data-bare-board]) {
   grid-template-columns: minmax(0, 1fr);
@@ -632,16 +629,13 @@ html[data-bare="true"] [data-strippable] [data-testid="review-banner"][data-revi
 }
 
 /*
- * A PLAYED GAME'S REVIEW, OPENED ON ITS OWN, IS THE MINIMUM. The owner, 2026-09-26,
- * on a phone: "The full screen view should not have so much stuff on it. We
- * don't need the move list below, just the scrubber is OK. Remember, it's a
- * minimum view. It should also be centered." So in the window: the header
- * line (`BoardMasthead`), the board, the move it is at and the scrubber with
- * its five buttons — the same line and scrubber "Just the board" draws under
- * the board (`data-bare-only`) — and nothing from the column beside it, whose
- * move list, its styles and its buttons stay on the game's own page. The window
- * is as narrow as the board, so all of it is one column in the middle of the
- * screen, and the board leaves room under it for the scrubber.
+ * A PLAYED GAME'S REVIEW, OPENED ON ITS OWN, IS THE MINIMUM. In the window: the
+ * header line (`BoardMasthead`), the board, the move it is at and the scrubber with
+ * its five buttons — the same line and scrubber "Just the board" draws under the
+ * board (`data-bare-only`) — and nothing from the column beside it, whose move
+ * list, its styles and its buttons stay on the game's own page. The window is as
+ * narrow as the board, so all of it is one column in the middle of the screen, and
+ * the board leaves room under it for the scrubber.
  */
 [data-board-focus="open"] [data-testid="game-replay"] > aside {
   display: none;
@@ -676,14 +670,12 @@ html[data-bare="true"] [data-strippable] [data-board-scale-chooser] {
 }
 
 /*
- * NOTHING IN THE MODAL SCROLLS ON A DESK. The owner, 2026-09-29, on a board opened
- * on its own: "is so big we see scrollbars in desktop. It should probably be
- * slightly less." Under a board sat a puzzle's keys and scrubber, the practice
- * board's whose turn and its presses, Block Five's tray, a Mexican Train hand
- * and a card hand with the scores, and each ran past the foot of a laptop's
- * window. So from a laptop's width (`lg`) the board is sized from the window's
- * height, less what must stay beside or under it, and what is too tall to go
- * under it goes beside it, inside the modal:
+ * NOTHING IN THE MODAL SCROLLS ON A DESK. Under a board sat a puzzle's keys and
+ * scrubber, the practice board's whose turn and its presses, Block Five's tray, a
+ * Mexican Train hand and a card hand with the scores, and each ran past the foot
+ * of a laptop's window. So from a laptop's width (`lg`) the board is sized from
+ * the window's height, less what must stay beside or under it, and what is too
+ * tall to go under it goes beside it, inside the modal:
  *
  * - a puzzle lays its controls beside its board (`data-scale-stack`), as it
  *   does at Large and Full, in the same 24rem column, so every control there

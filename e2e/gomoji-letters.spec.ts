@@ -17,16 +17,14 @@ test.beforeAll(prepareEveryPuzzle);
 /**
  * EVERY LETTER INSIDE ITS SQUARE, AND THE SQUARES BIG ENOUGH TO READ.
  *
- * The owner, 2026-09-28, with a two-word game on his iPhone: "our [two-word
- * Gomoji] is bad. So small. It's hard to see and the letters are too big or
- * squares are too small." The two words sat on two whole boards side by side,
- * fifteen-pixel squares, and a fixed twenty-pixel letter spilled out of each.
- * Measured here as boxes on a 390-pixel phone with its keys showing, for one
- * word, two and four, in letters and in kana: every letter's box — the line of
- * text it takes, not only its ink — inside its square, and every square at
- * least `LEAST_SQUARE_ONE` for one word (one word's five-letter board, 34
- * pixels, as it stood before) and `LEAST_SQUARE_MANY` for several (a Futago or
- * Yotsugo of six letters, the widest board, 26 pixels; five letters are 31).
+ * The two words sat on two whole boards side by side, fifteen-pixel squares,
+ * and a fixed twenty-pixel letter spilled out of each. Measured here as boxes
+ * on a 390-pixel phone with its keys showing, for one word, two and four, in
+ * letters and in kana: every letter's box — the line of text it takes, not only
+ * its ink — inside its square, and every square at least `LEAST_SQUARE_ONE` for
+ * one word (one word's five-letter board, 34 pixels, as it stood before) and
+ * `LEAST_SQUARE_MANY` for several (a Futago or Yotsugo of six letters, the
+ * widest board, 26 pixels; five letters are 31).
  */
 const PHONE = { width: 390, height: 844 };
 const LEAST_SQUARE_ONE = 34;

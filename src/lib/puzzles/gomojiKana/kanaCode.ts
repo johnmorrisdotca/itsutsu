@@ -82,11 +82,10 @@ export function kanaWordFor(words: KanaWords, easy: boolean, seed: number): stri
 }
 
 /**
- * The free first row (the owner, 2026-09-25: "a REAL word that is completely
- * grey"): a word every place of which is grey against the hidden one — or,
- * for a Futago, against both of its words. Drawn from the answers first, so
- * it is a word a player knows, then from every word; null in the rare case
- * none fits.
+ * The free first row: a word every place of which is grey against the hidden
+ * one — or, for a Futago, against both of its words. Drawn from the answers
+ * first, so it is a word a player knows, then from every word; null in the rare
+ * case none fits.
  */
 export function greyWordFor(words: KanaWords, word: string | readonly string[], seed: number): string | null {
   const targets = (typeof word === "string" ? [word] : word).map((each) => [...each]);

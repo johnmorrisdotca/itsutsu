@@ -389,13 +389,11 @@ test.describe("puzzle screenshots", () => {
         await page.getByTestId("word-style-reversi").click();
         await expect(page.getByTestId("kumimoji-table")).toHaveAttribute("data-board", "reversi");
         /*
-         * A TITLE PICTURE: KUMI across the top, MOJI hanging down from its M,
-         * and KUMI again across the foot, ending in MOJI's I. The owner, 2026-10-01:
-         * "KUMI and MOJI joined in a cross, and then KUMI joined again with MOJI
-         * from the top going down." Ten hand tiles are tapped onto the table's
-         * squares as a player lays them, then lettered for the title; the table
-         * fits itself to the ten, so its tiles are as large as a table of this
-         * shape can make them.
+         * A TITLE PICTURE: KUMI across the top, MOJI hanging down from its M, and
+         * KUMI again across the foot, ending in MOJI's I. Ten hand tiles are tapped
+         * onto the table's squares as a player lays them, then lettered for the
+         * title; the table fits itself to the ten, so its tiles are as large as a
+         * table of this shape can make them.
          */
         const title = [
           ["0,1", "K"], ["0,2", "U"], ["0,3", "M"], ["0,4", "I"],
@@ -547,10 +545,9 @@ test.describe("puzzle screenshots", () => {
       await page.evaluate(() => (document.activeElement as HTMLElement | null)?.blur());
       const grid = page.getByTestId(scene.kind === "mahjong" ? "mahjong-board-frame" : "puzzle-grid");
       await expect(grid).toBeVisible();
-      // The board in its wood and nothing round it, as a game's picture is taken (game-screenshots.spec.ts):
-      // the letters and numbers along a played board's edges are for playing it, not for its picture.
-      // The owner, 2026-09-26: "they do not have a numbered border."
-      // The wood itself (`BoardFrame`'s surface), square or, for a Gomoji of an odd length, a square wider than tall.
+      // The board in its wood and nothing round it, as a game's picture is taken (game-screenshots.spec.ts): the
+      // letters and numbers along a played board's edges are for playing it, not for its picture. The wood itself
+      // (`BoardFrame`'s surface), square or, for a Gomoji of an odd length, a square wider than tall.
       const board = grid.getByTestId("board-surface").first();
       await expect(board).toBeVisible();
       await board.screenshot({ path: `${OUT}/${scene.kind}.jpg`, type: "jpeg", quality: 82 });

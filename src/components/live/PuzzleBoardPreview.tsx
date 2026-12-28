@@ -73,20 +73,13 @@ const PAPER = "#ffffff";
  * THE GRID THIS PUZZLE WOULD BE SOLVED ON, drawn before it is made: the set-up
  * screen's preview for a puzzle, as `BoardPreview` is for a game.
  *
- * It was a thumbnail — a screenshot of one 9×9, in a box of its own size,
- * that changed with nothing. The owner, 2026-09-24, beside Mini Reversi's wooden
- * board redrawing at every size: "Each image is supposed to change based on
- * size and type… the inside of the board could be white because it's a place
- * where people write. But the rest of the board should look like the rest of
- * the boards." So it is the same frame (`BoardFrame`), wood and coordinates
- * as every board, in the same box (`SET_UP_PREVIEW_BOX`) with the same kind of
- * caption, and only the playing area differs: white paper, ruled at the chosen
- * size, with what makes this puzzle this puzzle drawn on it — the boxes, a
- * Jigsaw's regions, Diagonal's two diagonals, Hidden Stones' tinted regions,
- * the ring of clues around a Towers square, Black and White's printed stones, Hidden Stones' stones in every other row — the game
- * boards' own stones (`StoneMark`), in the reader's set. A Towers board is two cells wider
- * than its square, as the solve draws it (`TowerRing`), and has no letters and
- * numbers along its edges: its clues stand where they would.
+ * It was a thumbnail — a screenshot of one 9×9, in a box of its own size, that changed with nothing. It is the same
+ * frame (`BoardFrame`), wood and coordinates as every board, in the same box (`SET_UP_PREVIEW_BOX`) with the same kind
+ * of caption, and only the playing area differs: white paper, ruled at the chosen size, with what makes this puzzle
+ * this puzzle drawn on it — the boxes, a Jigsaw's regions, Diagonal's two diagonals, Hidden Stones' tinted regions, the
+ * ring of clues around a Towers square, Black and White's printed stones, Hidden Stones' stones in every other row —
+ * the game boards' own stones (`StoneMark`), in the reader's set. A Towers board is two cells wider than its square, as
+ * the solve draws it (`TowerRing`), and has no letters and numbers along its edges: its clues stand where they would.
  *
  * A Jigsaw's and Hidden Stones' regions are a fixed example from one seed —
  * Hidden Stones' grown from its stones, so each region holds one: every
@@ -94,9 +87,7 @@ const PAPER = "#ffffff";
  *
  * A Gomoji is written on the board itself, not on paper, so its preview is its
  * own board with nothing typed (`GomojiGrid`), and the board's colour is chosen
- * on the patches under it, as a Reversi's is. The owner, 2026-09-25, at a Gomoji
- * set-up with sizes and options and no board: "Show the Preview Board too.
- * And the Board colour options."
+ * on the patches under it, as a Reversi's is.
  */
 export function PuzzleBoardPreview({
   kind,

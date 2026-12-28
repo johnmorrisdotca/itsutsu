@@ -29,8 +29,7 @@ export const NAV = [
    *
    * And there is no kanji in the bar at all now. Play carried 遊ぶ while Rules,
    * Learn, Players and About beside it carried nothing — which read as
-   * deliberate while Play stood alone and as an oddity next to Games. The owner,
-   * asked about the one other survivor: "fine drop them all now." So the
+   * deliberate while Play stood alone and as an oddity next to Games. The
    * navigation reads in one language.
    *
    * Only the navigation and the front door. A kanji paired with a heading
@@ -120,12 +119,11 @@ export function NavLinks() {
     <>
       {/*
         THE TABS IN A BOX OF THEIR OWN ON A PHONE, SO NEW GAME CAN STAND BESIDE
-        THEM. The owner, 2026-09-28, at a phone header where the button had a row
-        to itself: "The New Game button is still alone". Below `sm` the tabs
-        take what the button leaves and wrap inside that, so on the narrowest
-        phones they go to two short lines with the button beside both, never
-        under them. At `sm` and up the box is `contents`, and the bar is the
-        one flat row of tabs and button it always was.
+        THEM. Below `sm` the tabs take what the button leaves and wrap inside
+        that, so on the narrowest phones they go to two short lines with the
+        button beside both, never under them. At `sm` and up the box is
+        `contents`, and the bar is the one flat row of tabs and button it always
+        was.
       */}
       <span className="flex min-w-0 flex-1 flex-wrap items-center gap-x-2.5 gap-y-1 sm:contents">
         {NAV.map((item) => {
@@ -172,11 +170,10 @@ export function NavLinks() {
         })}
       </span>
       {/*
-        NEW GAME IS A BUTTON, NOT A TAB. The owner, 2026-09-24: "New Game should be
-        prominent, since its a good page." A tab among tabs read as a third
-        place to play; a button reads as the one thing to do. Every other way
-        in — a game's Play, a player's Play, the empty My games — lands on the
-        same screen, so this is the door and they are shortcuts to it.
+        NEW GAME IS A BUTTON, NOT A TAB. A tab among tabs read as a third place to
+        play; a button reads as the one thing to do. Every other way in — a game's
+        Play, a player's Play, the empty My games — lands on the same screen, so
+        this is the door and they are shortcuts to it.
       */}
       <Link
         href={NEW_GAME_HREF}

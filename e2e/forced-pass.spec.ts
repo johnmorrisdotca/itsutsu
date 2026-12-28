@@ -3,11 +3,9 @@ import { expect, test, type Page } from "@playwright/test";
 /**
  * A turn with no move in it passes itself, and the board says so.
  *
- * The owner, on Othello: "when you CANNOT make a move... probably don't need to wait
- * for the player to skip. we skip for him I presume." The sequence below is a
- * real game from the opening, checked against the engine before it was written
- * here: White's eighth move, C8, leaves Black with no disc to turn anywhere,
- * while White still has one.
+ * The sequence below is a real game from the opening, checked against the engine
+ * before it was written here: White's eighth move, C8, leaves Black with no disc to
+ * turn anywhere, while White still has one.
  *
  * The practice board is rendered on the client alone, so its squares and their
  * handlers arrive together and there is no hydration to wait on. The one

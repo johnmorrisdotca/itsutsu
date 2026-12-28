@@ -170,10 +170,8 @@ export function XpCell({ say, xp, blankBecause }: { say: Say; xp: number | null;
 }
 
 /**
- * WHAT THIS MEMBER HAS WON, BESIDE WHAT THEY HAVE EARNED. The owner, 2026-09-26:
- * "Entire Site, tables where we show XP should probably also show IP." XP is
- * taking part and IP is winning, so every table of people carries both, IP
- * directly after XP.
+ * WHAT THIS MEMBER HAS WON, BESIDE WHAT THEY HAVE EARNED. XP is taking part and
+ * IP is winning, so every table of people carries both, IP directly after XP.
  *
  * On one game's table the figure is that game's, and leads to exactly the
  * games that paid it; on any other it is the whole site's, games and puzzles
@@ -315,13 +313,9 @@ export function trailingHeadings({
  * solid, so the column matches the panel and what slides beneath does not show
  * through it.
  *
- * AND THEY TAKE NO COLUMN AT ALL. The owner, 2026-09-29, on /players: "The play
- * and stars don't fit well in the RHS column. We should only show these
- * buttons on Hover… and it should float over the space, not take up the
- * space/column", and of a phone, "touch should bring up the options". The
- * cell is no wider than nothing and its buttons float over the row's right end
- * while the row is hovered or holds the focus, which a tap gives it
- * (`[data-row-actions]` in globals.css).
+ * AND THEY TAKE NO COLUMN AT ALL. The cell is no wider than nothing and its
+ * buttons float over the row's right end while the row is hovered or holds the
+ * focus, which a tap gives it (`[data-row-actions]` in globals.css).
  */
 const ACTIONS_CELL = STICKY_ACTIONS;
 

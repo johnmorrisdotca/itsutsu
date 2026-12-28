@@ -1,13 +1,11 @@
 /**
  * WHICH SPEC FILES EACH BROWSER SHARD RUNS, balanced by how long they take.
  *
- * Playwright's own `--shard=N/M` deals the files out evenly by count of tests,
- * so a shard that drew the slow files — the whole-site sweeps of page width
- * and shape, the screenshots — ran for 7.9 minutes while another ran 3.4, and
- * the deploy waited on the slowest (measured 2026-09-25, run 36160449457: 66
- * minutes of tests over 14 shards, 4.7 each if even). The owner, 2026-09-22: "the
- * fastest deploy times possible with means shards and testing and making sure
- * things happen in parallel."
+ * Playwright's own `--shard=N/M` deals the files out evenly by count of tests, so
+ * a shard that drew the slow files — the whole-site sweeps of page width and
+ * shape, the screenshots — ran for 7.9 minutes while another ran 3.4, and the
+ * deploy waited on the slowest (measured 2026-09-25, run 36160449457: 66 minutes
+ * of tests over 14 shards, 4.7 each if even).
  *
  * So each file carries the seconds it last took (`e2e/shard-times.json`,
  * written from a run's log by `scripts/e2e-times.mjs`), and the files are dealt

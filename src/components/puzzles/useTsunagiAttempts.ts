@@ -5,12 +5,11 @@ import { useCallback, useState } from "react";
 import { keepAttemptHere, keptAttempts } from "./tsunagiKept";
 
 /**
- * HOW MANY TIMES A TSUNAGI LEVEL HAS BEEN STARTED, and one more. The owner,
- * 2026-09-26: "Keep a count of the player's attempts at each level and show it
- * beside the level." An attempt is a board started from empty: the first line
- * drawn on a fresh board, and again after each Restart (`TsunagiSolve` decides
- * when). A member's count is on the account (`TsunagiAttempt`, one write a
- * start, never while playing); anybody else's is in this browser.
+ * HOW MANY TIMES A TSUNAGI LEVEL HAS BEEN STARTED, and one more. An attempt is
+ * a board started from empty: the first line drawn on a fresh board, and again
+ * after each Restart (`TsunagiSolve` decides when). A member's count is on the
+ * account (`TsunagiAttempt`, one write a start, never while playing); anybody
+ * else's is in this browser.
  *
  * The page is drawn in the browser only (`PuzzlePlayClient`), so a visitor's
  * count is read at once rather than after hydrating.

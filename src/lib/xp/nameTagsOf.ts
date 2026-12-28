@@ -12,12 +12,10 @@ export type { NameTag } from "./nameTag.types";
 /**
  * THE FLAG, BADGE AND LEVEL FOR EVERY NAME ON A PAGE, IN ONE READ.
  *
- * The owner, 2026-09-25: "we can't be inconsistent in pages, and have a flag in one
- * list, but not in another." A list built from games or awards carries member
- * ids and names but not where anybody is, so it asks here once for the whole
- * page — one `IN` over the ids, a handful of columns — the way `xpByMemberId` fills the
- * XP column. Never once per row. A program needs nothing from here: its badge
- * and flag come from its id (`botNames.ts`).
+ * A list built from games or awards carries member ids and names but not where anybody
+ * is, so it asks here once for the whole page — one `IN` over the ids, a handful of
+ * columns — the way `xpByMemberId` fills the XP column. Never once per row. A program
+ * needs nothing from here: its badge and flag come from its id (`botNames.ts`).
  */
 export async function nameTagsOf(ids: Iterable<string | null | undefined>): Promise<Map<string, NameTag>> {
   const wanted = [...new Set([...ids].filter((id): id is string => typeof id === "string" && id !== ""))];

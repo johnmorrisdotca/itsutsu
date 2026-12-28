@@ -9,14 +9,13 @@ import { CASUAL_SLUGS, GAME_SLUGS, HOUSEKI_SLUGS, PARTY_SLUGS, PUZZLE_SLUGS } fr
 /**
  * EVERY PLAY IS IN THE SURVEY THAT HOLDS JUST THE BOARD TO A DESK'S WINDOW.
  *
- * The owner, 2026-09-29: "is so big we see scrollbars in desktop. It should
- * probably be slightly less." `e2e/bare-board.spec.ts` opens every play as
- * just the board at 1280×800 and 1920×1080 and fails when the modal scrolls or
- * leaves an empty column. A survey is only as good as its list, and a new
- * puzzle or table added without joining it would ship a modal nobody measured,
- * so the list is held here to the catalogue: every puzzle with an address of
- * its own, every party and card table, and every game played round a table. The
- * same list is what `e2e/language-steady.spec.ts` walks.
+ * `e2e/bare-board.spec.ts` opens every play as just the board at 1280×800 and
+ * 1920×1080 and fails when the modal scrolls or leaves an empty column. A
+ * survey is only as good as its list, and a new puzzle or table added without
+ * joining it would ship a modal nobody measured, so the list is held here to
+ * the catalogue: every puzzle with an address of its own, every party and card
+ * table, and every game played round a table. The same list is what
+ * `e2e/language-steady.spec.ts` walks.
  */
 const SPEC = readFileSync("e2e/playSurvey.ts", "utf8");
 const SURVEY = SPEC.slice(SPEC.indexOf("const SURVEYED_PUZZLES"));

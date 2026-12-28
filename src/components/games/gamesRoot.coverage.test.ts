@@ -114,7 +114,7 @@ describe("the learning shelf is reachable without a Learn link", () => {
      * be a word buried in a paragraph — which is the thing a prominent offer is
      * not.
      */
-    // Since 2026-09-25 a tab of /games (the owner: "move the Learning Shelf button to another Tab"), not a panel under the list.
+    // Since 2026-09-25 a tab of /games, not a panel under the list.
     expect(read("src/lib/catalogue/gamesTabs.ts"), "a tab in the games page's strip, leading to the shelf").toMatch(
       /key: "learn"[^}]*href: "\/learn"/,
     );

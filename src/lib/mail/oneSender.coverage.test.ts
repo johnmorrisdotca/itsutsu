@@ -98,8 +98,8 @@ describe("one sender, and the caps are on it", () => {
      * are their own tickets. If this test is failing because somebody set it
      * deliberately, one of those has to have shipped first.
      */
-    // Now the operator's switch (`gameEmails`, the owner 2026-09-26): what this holds is that it starts OFF, so no
-    // deployment and no fresh settings store ever sends a game email that nobody chose to switch on.
+    // Now the operator's switch (`gameEmails`): what this holds is that it starts OFF, so no deployment and no
+    // fresh settings store ever sends a game email that nobody chose to switch on.
     expect(SITE_SETTING_SPECS.gameEmails.fallback, "game emails must start off until the operator turns them on").toBe("off");
   });
 });

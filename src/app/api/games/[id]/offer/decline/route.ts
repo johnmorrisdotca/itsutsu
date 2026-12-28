@@ -10,9 +10,8 @@ import { OFFER_REFUSAL_MESSAGE, OFFER_REFUSAL_STATUS } from "@/lib/history/offer
  * Says no to a game somebody offered you.
  *
  * AND IT COSTS NOTHING, which is the whole of the feature and is enforced in
- * `declineOffer` rather than promised here: no rating write, no run over every
- * game played, no XP either way, no winner, no result. The owner: "no penalties for
- * refusing."
+ * `declineOffer` rather than promised here: no rating write, no run over every game
+ * played, no XP either way, no winner, no result.
  *
  * The offeree only, by member id. There is no way to decline on somebody's
  * behalf, and no credential that could be handed to anybody who would want to.

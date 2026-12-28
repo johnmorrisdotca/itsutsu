@@ -37,11 +37,9 @@ export function useStoneLines(): { on: boolean; toggle: () => boolean } {
 }
 
 /**
- * LINES, beside Hint and only where hints were chosen. The owner, 2026-09-26: "the
- * button could be called LINES and only appears when Hints are on... and next
- * to the Hint button is OK." A help like Hint, so it is counted as one: once
- * a puzzle, the first time the lines are drawn while its clock runs
- * (`HiddenStonesSolve`), and the Hint button's count says so.
+ * LINES, beside Hint and only where hints were chosen. A help like Hint, so it is
+ * counted as one: once a puzzle, the first time the lines are drawn while its
+ * clock runs (`HiddenStonesSolve`), and the Hint button's count says so.
  */
 export function StoneLinesToggle({ on, onToggle, disabled }: { on: boolean; onToggle: () => void; disabled: boolean }) {
   const say: Translator = useTranslations();

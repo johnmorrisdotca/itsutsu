@@ -5,12 +5,10 @@ import { useTranslations } from "next-intl";
 import type { Translator } from "@/lib/i18n/messages.types";
 
 /**
- * A WALLPAPER AT THE SIZE OF THE SCREEN. The owner, 2026-10-02, on a solved Meikyuu
- * level's wallpaper window: "They should be able to see full screen the game
- * they played because it's a pretty image." The window beside it holds the
- * picture small, with its choices; this is the picture itself, edge to edge on
- * a dark ground, the shape it is saved in, with Download and Close beside it
- * and nothing else.
+ * A WALLPAPER AT THE SIZE OF THE SCREEN. The window beside it holds the picture
+ * small, with its choices; this is the picture itself, edge to edge on a dark
+ * ground, the shape it is saved in, with Download and Close beside it and nothing
+ * else.
  *
  * A <dialog> opened with `showModal`, so Esc closes it (and only it, when it
  * stands over the window it was opened from). The picture is left to the

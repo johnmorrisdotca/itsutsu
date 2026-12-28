@@ -3,14 +3,12 @@ import { expect, test, type Locator, type Page } from "@playwright/test";
 import { ready } from "./support";
 
 /**
- * THE METHOD PAGE'S "TURN IT FOR ME", AS A REPLAY (`/learn/cube`). The owner, on a
- * phone, at step 8: "it ends in like a second. It's completely useless because
- * I can't see what happens. I can't even step through." So it is played a turn
- * at a time at a pace that can be followed, and every control a reader would
+ * THE METHOD PAGE'S "TURN IT FOR ME", AS A REPLAY (`/learn/cube`). It is played a
+ * turn at a time at a pace that can be followed, and every control a reader would
  * reach for is driven here as they reach for it: pause, a move back, a move on,
- * the bar, the list of moves, how fast, from the start, and taking the cube
- * over. The cube's own state (`data-state`, the stickers as they are drawn) is
- * what says whether the cube really went back, never a count.
+ * the bar, the list of moves, how fast, from the start, and taking the cube over.
+ * The cube's own state (`data-state`, the stickers as they are drawn) is what says
+ * whether the cube really went back, never a count.
  */
 test.use({ storageState: { cookies: [], origins: [] } });
 

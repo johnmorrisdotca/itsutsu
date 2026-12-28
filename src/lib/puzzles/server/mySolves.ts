@@ -7,11 +7,10 @@ import { guessesTaken, type GuessesTaken } from "../gomoji/guessesTaken";
 import type { PuzzleKind, PuzzleLevel } from "../puzzles.types";
 
 /**
- * THE PUZZLES A MEMBER HAS SOLVED, newest first, a page at a time, on
- * My games' Completed tab. The owner, 2026-09-25: "where will the
- * completed puzzles go… where are the scores?!" Each row carries what the
- * solve was worth on the leaderboard (`points`), its time, and the help it
- * took, since a time with three Checks is not the same time as one with none.
+ * THE PUZZLES A MEMBER HAS SOLVED, newest first, a page at a time, on My games'
+ * Completed tab. Each row carries what the solve was worth on the leaderboard
+ * (`points`), its time, and the help it took, since a time with three Checks is
+ * not the same time as one with none.
  *
  * Listed in the Completed tab's one list beside every other kind of game, paged
  * with them by the time each ended, over the `[memberId, finishedAt]` index.

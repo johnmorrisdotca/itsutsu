@@ -5,11 +5,11 @@ import { gamesMade, namesPlayedUnder } from "./tidy";
 import { ready, readyHere } from "./support";
 
 /**
- * THE INBOX: what happened while you were away (the owner, 2026-09-16, after
- * ItsYourTurn's). Two members nobody else has met; the things that happen to
- * them are done through the doors a player uses — a challenge asked, declined
- * by clicking on /play, a game resigned, a note sent with a word in it — and
- * each lands in the other's inbox, which counts it on /play until it is read.
+ * THE INBOX: what happened while you were away (after ItsYourTurn's). Two
+ * members nobody else has met; the things that happen to them are done through
+ * the doors a player uses — a challenge asked, declined by clicking on /play, a
+ * game resigned, a note sent with a word in it — and each lands in the other's
+ * inbox, which counts it on /play until it is read.
  */
 test.describe("the inbox", () => {
   const mine = gamesMade();

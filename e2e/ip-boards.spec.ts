@@ -9,8 +9,6 @@ const tidyAway = gamesMade();
 
 /**
  * THE IP LEADERBOARDS: every game's, every family's, and the site's at /points.
- * The owner, 2026-09-25: "EVERY game in every family is also going to have a
- * Leaderboard. So IP matters."
  *
  * Two members of this file play Gomoku on 9×9 to a win. The winner is on the
  * site's board, which lists two hundred, with the 70 the game paid. The game's

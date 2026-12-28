@@ -5,10 +5,9 @@ import type { MailRefusal } from "./mail.types";
 /**
  * EMAIL THE SITE SENDS, and the numbers that keep it free.
  *
- * The owner, 2026-09-15: "I do not want ANY things that will cost the site extra
- * money". Sending goes through Resend's Free plan, and every cap below sits
- * under that plan's limits, so neither a bug nor a flood of clicks can move the
- * site onto a paid one. See docs/email.md.
+ * Sending goes through Resend's Free plan, and every cap below sits under that
+ * plan's limits, so neither a bug nor a flood of clicks can move the site onto a
+ * paid one. See docs/email.md.
  */
 
 /**

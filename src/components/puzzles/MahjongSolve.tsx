@@ -144,10 +144,9 @@ export function MahjongSolve({
     setSaid(null);
   };
   /*
-   * THE CHOSEN TILE'S MATCH FIRST. The owner, 2026-10-01: "if you have something
-   * pre-selected it helps find that pair first." With nothing chosen, any
-   * free pair, as before; with a chosen tile that has no free match, another
-   * pair, and the line says so.
+   * THE CHOSEN TILE'S MATCH FIRST. With nothing chosen, any free pair, as
+   * before; with a chosen tile that has no free match, another pair, and the
+   * line says so.
    */
   const hint = () => {
     const found = hintFor(geometry, cells, rule, chosen);

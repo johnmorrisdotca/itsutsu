@@ -25,8 +25,6 @@ import type { PuzzleKind, PuzzleLevel } from "./puzzles.types";
  * harder puzzle is worth more simply because less of it is printed, and the
  * clock never costs anything; the fastest times are their own board.
  *
- * The owner, 2026-09-24, on PuzzleMadness: "I want leaderboards, which we have...
- * but these are so prominent and easy to read… Find out how they score these."
  * See docs/plans/numbers/NUM-11-puzzle-leaderboards.md.
  *
  * Worked out once, when a solve is kept (`keepSolve`), and stored with it, so a

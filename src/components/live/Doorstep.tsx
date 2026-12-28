@@ -185,10 +185,9 @@ export function Doorstep({
       ) : null}
 
       {/*
-        THE BOARD THAT WAS CHOSEN, AS THE PICTURE THAT CHOSE IT — the big
-        numbered mark from the set-up block, larger, and its name. The owner: "since
-        this is the last page before the game... perhaps we use new larger
-        icons?" A picture, not a control: nothing on it can be pressed.
+        THE BOARD THAT WAS CHOSEN, AS THE PICTURE THAT CHOSE IT — the big numbered
+        mark from the set-up block, larger, and its name. A picture, not a control:
+        nothing on it can be pressed.
       */}
       <DoorstepPictures rules={rules} />
 

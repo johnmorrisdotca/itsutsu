@@ -122,12 +122,11 @@ export function GameStatsStrip({ stats, signedIn, compact = false, standings = t
       {/*
         AND THE WAY INTO A GAME OF IT, on the card itself.
         
-        A game that has been played showed its figures and its standings and no
-        way to play it: the only route was the game's own page and then Play
-        there, which is three presses to a board with Begin. The owner, 2026-09-21:
-        "no game or process should take 3 screens/clicks." An unplayed game has
-        carried this since it was written — "be the first to play" is the same
-        link — and there was never a reason the played ones should not.
+        A game that has been played showed its figures and its standings and no way
+        to play it: the only route was the game's own page and then Play there,
+        which is three presses to a board with Begin. An unplayed game has carried
+        this since it was written — "be the first to play" is the same link — and
+        there was never a reason the played ones should not.
       */}
       {signedIn ? (
         <Link href={setUpPath(variant)} className={`${STAT_LINK} px-1 font-semibold`} data-testid="game-stats-play">

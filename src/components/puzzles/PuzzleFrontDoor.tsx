@@ -56,20 +56,15 @@ export async function PuzzleFrontDoor({ kind }: { kind: PuzzleKind }) {
       <SiteHeader />
 
       {/*
-        THE BOXES ON THE RIGHT START BESIDE THE HEADER. The owner, 2026-09-24, with a
-        game's page open: "move the RHS info area boxes higher. it's buried down
-        the page (below the header), but it's important good data so should be
-        flush next to header. This will give better balance." So the header is
-        the top of the left column rather than a row of its own across the page,
-        and from a laptop the side column stands level with it. On a phone it is
-        one column in the same order as before: header, panels, then the side.
+        THE BOXES ON THE RIGHT START BESIDE THE HEADER. The header is the top of the
+        left column rather than a row of its own across the page, and from a laptop
+        the side column stands level with it. On a phone it is one column in the same
+        order as before: header, panels, then the side.
       */}
       <div className="flex flex-col gap-6 lg:flex-row lg:items-start">
         <div className="flex min-w-0 flex-1 flex-col gap-6">
           {/*
-            THE TRAIL, AS ON EVERY PAGE UNDER A GAME. The owner, 2026-09-25: "We don't
-            show crumbs for the root game page, but show crumbs once drilled
-            down. Just show the crumbs for all." Its rules, set-up and board say
+            THE TRAIL, AS ON EVERY PAGE UNDER A GAME. Its rules, set-up and board say
             Games / name / …; this is the first step of that trail.
           */}
           <p className="text-xs text-muted" data-testid="game-crumb">
@@ -194,7 +189,7 @@ export async function PuzzleFrontDoor({ kind }: { kind: PuzzleKind }) {
 
         <aside className={`${GAME_SIDE_COLUMN} flex w-full flex-col gap-4`}>
           {/* Request time, in a component of its own holding a `connection()`, like the game ladder. */}
-          {/* The leaderboard first, where a reader looks first (the owner: "so prominent and easy to read"), and the fastest times under it. */}
+          {/* The leaderboard first, where a reader looks first, and the fastest times under it. */}
           <Suspense fallback={null}>
             <PuzzlePoints kind={kind} title={page.title} />
           </Suspense>

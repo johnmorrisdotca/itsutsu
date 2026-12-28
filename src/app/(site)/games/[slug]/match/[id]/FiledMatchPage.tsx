@@ -319,8 +319,7 @@ function FiledMatch({
       {/*
         JUST THE BOARD leaves the board and its scrubber and nothing else: the
         title, the match, the head to head, the verdicts, the applause and the
-        conversation are all furniture around it (globals.css). The owner: "We don't
-        need the header and applause and chat probably."
+        conversation are all furniture around it (globals.css).
       */}
       {/* Just the board's header: what this is and where it was played (`BoardMasthead`), drawn only in that mode. */}
       <div data-bare-only>

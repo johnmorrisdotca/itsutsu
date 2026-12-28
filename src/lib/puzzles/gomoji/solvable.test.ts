@@ -7,9 +7,8 @@ import { EN_WORDS } from "@johnmorrisdotca/kotoba/words-en";
 import { FR_WORDS } from "@johnmorrisdotca/kotoba/words-fr";
 
 /**
- * STILL WINNABLE, STILL A CHALLENGE. The owner, 2026-09-26, asking for six-letter
- * words: "hopefully still challenging and still winnable." A guess count is a
- * claim about how hard a word is to find, so it is measured, not assumed.
+ * STILL WINNABLE, STILL A CHALLENGE. A guess count is a claim about how hard a
+ * word is to find, so it is measured, not assumed.
  *
  * The measure is a plain greedy player: it knows every word that may be
  * guessed (not which of them can be hidden, which no player knows), guesses
@@ -85,14 +84,13 @@ describe("Gomoji 6 is still winnable and still a challenge", () => {
 });
 
 /*
- * FOUR LETTERS ARE NOT EASIER. The owner, 2026-09-28: "yes short words aren't
- * really easier to find." Four letters had five guesses at hard, as if a short
- * word were easier; the same player finds a four-letter word within six
+ * FOUR LETTERS ARE NOT EASIER. Four letters had five guesses at hard, as if a
+ * short word were easier; the same player finds a four-letter word within six
  * guesses less often than a five-letter word within six (measured 2026-09-28:
- * English 80% against 98%, French 79% against 97%, German 91% against 94%),
- * and within the old five barely two times in three in English and French. A
- * short word gives away fewer letters a guess, and many four-letter words
- * differ from each other by a single letter. So hard gives six at every length.
+ * English 80% against 98%, French 79% against 97%, German 91% against 94%), and
+ * within the old five barely two times in three in English and French. A short
+ * word gives away fewer letters a guess, and many four-letter words differ from
+ * each other by a single letter. So hard gives six at every length.
  */
 describe("four letters are no easier to find than five", () => {
   for (const lang of ["en", "fr", "de"] as const) {

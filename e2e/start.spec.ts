@@ -143,9 +143,8 @@ test.describe("asking for a game", () => {
   test("the seats board and the room are on My games, and both say when they are empty", async ({ page }) => {
     /*
      * On My games since 2026-09-24, beside the games the reader has going: the
-     * one-line sentence that stood beside them on /games went, New game being
-     * the one place a game is set up (the owner: "in Games there is a Post a Seat
-     * button which seems to do a lot of what New Game does").
+     * one-line sentence that stood beside them on /games went, New game being the
+     * one place a game is set up.
      */
     await page.goto("/play");
     await expect(page.getByTestId("open-games")).toBeVisible();

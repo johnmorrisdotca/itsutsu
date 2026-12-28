@@ -389,13 +389,11 @@ export function SharedGame({
       </div>
 
       {/*
-        JUST THE BOARD hides everything marked [data-chrome]: the clock's
-        panel, the notes on the rules, the waves, the turn button, the help,
-        the picture, the conversation. What stays is what it takes to play —
-        whose turn it is, the board, and the controls for the move being made.
-        The owner: "just the board means the board should be centered and almost all
-        you see." The switch is remembered in this browser, so it stays on from
-        one game to the next.
+        JUST THE BOARD hides everything marked [data-chrome]: the clock's panel, the
+        notes on the rules, the waves, the turn button, the help, the picture, the
+        conversation. What stays is what it takes to play — whose turn it is, the
+        board, and the controls for the move being made. The switch is remembered in
+        this browser, so it stays on from one game to the next.
       */}
       <div data-chrome className="contents">
         <RuleNotes state={state} />

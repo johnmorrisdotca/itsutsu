@@ -39,8 +39,7 @@ function titleOf(game: GameDetail, variant: RuleVariant, say: Say): MosaicTitle 
 
 /**
  * A FINISHED GAME AS ONE PICTURE, made in the reader's browser and theirs to
- * keep. The owner, 2026-09-23: "don't do them on the server if possible… async so
- * that it doesn't block the user."
+ * keep.
  *
  * Nothing here asks the site for anything. The positions are the replay's own
  * timeline, already in memory for the board above; the window, the drawing

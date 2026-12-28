@@ -23,13 +23,12 @@ import { currentTranslations } from "@/lib/i18n/currentLocale";
  * should be able to find them together and see at a glance which is which,
  * rather than picking them out of a list of people by their badges.
  *
- * THE SAME TABLE AS EVERY OTHER RECORD ON THE SITE, which is what changed
- * here. This was a list of bordered cards reading "9 played · 0W 9L 0D · 0.0%
- * · 1466" — the same five facts as the ladder beside it, in a line of text
- * instead of columns, with no headings at all. The owner: "Computer Players is
- * where it's really messed up ... not consistent." A reader comparing Kyu with
- * Dan had to read two sentences and take them apart; now they read down a
- * column, exactly as they do everywhere else.
+ * THE SAME TABLE AS EVERY OTHER RECORD ON THE SITE, which is what changed here.
+ * This was a list of bordered cards reading "9 played · 0W 9L 0D · 0.0% · 1466"
+ * — the same five facts as the ladder beside it, in a line of text instead of
+ * columns, with no headings at all. A reader comparing Kyu with Dan had to read
+ * two sentences and take them apart; now they read down a column, exactly as
+ * they do everywhere else.
  *
  * The Play button stays, as the row's action column. It is the thing somebody
  * came to this tab to do, and the rule that every opponent you are shown

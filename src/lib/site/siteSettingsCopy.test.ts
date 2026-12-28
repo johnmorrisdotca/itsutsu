@@ -10,13 +10,13 @@ describe("the cut-over copy, as a report", () => {
     const plan = copyPlan(
       [
         { key: "registration", value: "open", updatedBy: "operator@example.test" },
-        { key: "joinNotice", value: "  Beta — ask John  ", updatedBy: "" },
+        { key: "joinNotice", value: "  Beta — ask the host  ", updatedBy: "" },
       ],
       [],
     );
     expect(plan.steps).toEqual([
       { key: "registration", remoteKey: "registration", action: "put", value: "open", was: null, by: "operator@example.test" },
-      { key: "joinNotice", remoteKey: "join_notice", action: "put", value: "Beta — ask John", was: null, by: "nobody recorded" },
+      { key: "joinNotice", remoteKey: "join_notice", action: "put", value: "Beta — ask the host", was: null, by: "nobody recorded" },
       { key: "livePollFast", remoteKey: "live_poll_fast", action: "none" },
       { key: "livePollOrdinary", remoteKey: "live_poll_ordinary", action: "none" },
       { key: "gameEmails", remoteKey: "game_emails", action: "none" },

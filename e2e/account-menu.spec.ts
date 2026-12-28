@@ -10,9 +10,7 @@ const { version } = JSON.parse(readFileSync("package.json", "utf8")) as { versio
 /**
  * THE HEADER IS THE SAME FOR EVERYBODY, AND THE ACCOUNT IS ONE MENU.
  *
- * The owner, 2026-09-23: "The Profile (name) Inbox and SIgnout can all be one
- * menu item … that way the header is always the same regardless of role." So
- * the bar carries no Admin link, the reader's name opens a popup, and the popup
+ * The bar carries no Admin link, the reader's name opens a popup, and the popup
  * holds their page, inbox, language, the operator's links, the version and the
  * way out. Every case clicks the name, as a reader does, and every absence is
  * asserted inside a popup already seen open.

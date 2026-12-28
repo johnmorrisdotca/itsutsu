@@ -117,10 +117,10 @@ describe("the sign-up decision", () => {
 
 describe("the door", () => {
   it("shares the sign-up decision's one read, and shows a write once the panel has cleared it", async () => {
-    let words = "Beta — ask John";
+    let words = "Beta — ask the host";
     answerWith((_url, method) => (method === "PUT" ? setting("join_notice", "Open this weekend") : every({ key: "registration", value: "open" }, { key: "join_notice", value: words })));
     const { fetchSiteSettings, registrationMode, writeSiteSetting } = await store();
-    expect(await fetchSiteSettings()).toEqual({ registration: "open", joinNotice: "Beta — ask John", livePollFast: 3, livePollOrdinary: 15, gameEmails: "off" });
+    expect(await fetchSiteSettings()).toEqual({ registration: "open", joinNotice: "Beta — ask the host", livePollFast: 3, livePollOrdinary: 15, gameEmails: "off" });
     expect(await registrationMode()).toBe("open");
 
     await writeSiteSetting("joinNotice", "Open this weekend", "operator@example.test");

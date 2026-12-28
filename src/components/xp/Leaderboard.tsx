@@ -192,8 +192,7 @@ export type LeaderboardProps = {
   gains: ReadonlyMap<string, XpGain>;
   /**
    * Each row's IP, all time, by member id (`ipTotalsOf`): what they have won,
-   * beside what they have taken part in. The owner, 2026-09-26: "We show people
-   * earning their XP but no mention of IP anywhere". Absent is none won.
+   * beside what they have taken part in. Absent is none won.
    */
   ip: ReadonlyMap<string, number>;
   /**

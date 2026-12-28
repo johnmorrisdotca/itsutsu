@@ -13,11 +13,11 @@ import { refusalText } from "@/lib/api/refusalText";
  * What a seat can do on the race page that is not solving: press Start,
  * send the other seat's link, and read the race again.
  *
- * READING AGAIN IS ON PURPOSE AND NEVER ON A TIMER. The other seat's state
- * is words the server wrote; the page reads them when this browser comes
- * back to the tab (`visibilitychange`) or when Refresh is pressed, and once
- * more when a finish is handed in. Nothing polls (the owner: "no server
- * calculations"), and a race left open in a tab costs the site nothing.
+ * READING AGAIN IS ON PURPOSE AND NEVER ON A TIMER. The other seat's state is
+ * words the server wrote; the page reads them when this browser comes back to
+ * the tab (`visibilitychange`) or when Refresh is pressed, and once more when a
+ * finish is handed in. Nothing polls, and a race left open in a tab costs the
+ * site nothing.
  */
 export function RaceControls({
   id,

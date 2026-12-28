@@ -34,7 +34,7 @@ test("a Reversi board's felt is chosen at set-up, kept, and changed mid-game", a
     // Green until chosen otherwise.
     await expect(preview.getByTestId("board-surface")).toHaveAttribute("data-surface", "Green");
     await expect(preview.getByTestId("felt-green")).toHaveAttribute("aria-checked", "true");
-    // Square patches of the board, not dots, each with a pointer over it. The owner: "Reserve the use of Circles for Marble colours."
+    // Square patches of the board, not dots, each with a pointer over it.
     for (const felt of ["green", "blue", "red", "black", "wood"]) {
       const look = await preview.getByTestId(`felt-${felt}`).evaluate((patch) => {
         const style = getComputedStyle(patch);

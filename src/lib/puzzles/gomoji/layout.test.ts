@@ -6,12 +6,9 @@ import { LEAST_SPAN, LONGEST_WORD, MOST_GUESSES, formerGuessesFor, gomojiBoard, 
 import type { WordCount } from "./words.types";
 
 /**
- * THE TABLE OF ROWS, pinned. The owner, 2026-09-28: "Why is the five letter ones 9
- * rows and four and six letter one 8 rows… make sure that the easiest ones to
- * the hardest go from most rows to the least." Every word kind, every length
- * it has, every level and every count of words: the rows are the level's and
- * the count's alone, easy more than medium more than hard, and the board as
- * tall at every length and level.
+ * THE TABLE OF ROWS, pinned. Every word kind, every length it has, every level and
+ * every count of words: the rows are the level's and the count's alone, easy more
+ * than medium more than hard, and the board as tall at every length and level.
  */
 const WORD_KINDS = ["gomoji", "gomojiMot", "gomojiWort", "gomojiPop", "gomojiKana"] as const;
 const COUNTS: readonly WordCount[] = [1, 2, 4];

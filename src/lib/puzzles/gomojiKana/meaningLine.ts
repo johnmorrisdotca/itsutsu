@@ -1,8 +1,7 @@
 import type { Word } from "@johnmorrisdotca/jisho/words";
 
 /**
- * WHAT A KANA GUESS MEANS, as the one quiet line the game shows (the owner, 2026-11-02: "the user should be able to see
- * what each guess means. Has to be so subtle as to not ruin the UX.").
+ * WHAT A KANA GUESS MEANS, as the one quiet line the game shows.
  *
  * The words come from Jisho (`@johnmorrisdotca/jisho`, JMdict's), in its default safe mode, which already leaves out
  * what JMdict marks vulgar, X-rated, sensitive or derogatory. This is the site's part: the readings the site keeps
@@ -22,8 +21,8 @@ const SEPARATOR = " · ";
 /**
  * Readings the game leaves out of what it explains, on top of Jisho's safe mode. They are Kotoba's `NOT_AN_ANSWER`
  * (scripts/word-lists-ja.mjs there): what JMdict marks no differently but is not for a child to be handed, and the
- * words about killing, violence and abuse (the owner, 2026-11-02, "default to stricter"). The words stay playable; only
- * their meaning is not said. Applied with Jisho's `withoutWords`.
+ * words about killing, violence and abuse. The words stay playable; only their meaning is not said. Applied with
+ * Jisho's `withoutWords`.
  */
 export const KANA_MEANING_BLOCKED: readonly string[] = [
   "うんこ", "うんち", "おなら", "おしっこ", "ちんこ", "まんこ", "ちんぽ", "くそ", "げろ", "しっこ", "ぶす", "でぶ", "はげ", "ばか", "あほ",

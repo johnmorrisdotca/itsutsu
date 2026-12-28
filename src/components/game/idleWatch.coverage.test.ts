@@ -6,11 +6,9 @@ import { describe, expect, it } from "vitest";
 /**
  * EVERY SURFACE A PERSON PLAYS ON ASKS "ARE YOU STILL THERE?"
  *
- * The owner, 2026-09-24: "don't we have the ARE YOU THERE Modal that we have in other
- * games? All games should have that... why do we have games that don't have
- * it????" Only the practice board asked. A live game went quiet without a word
- * and a puzzle ran its clock on for whoever had walked away, and nothing knew
- * that "a surface somebody plays on" was a kind of thing with a rule.
+ * Only the practice board asked. A live game went quiet without a word and a puzzle
+ * ran its clock on for whoever had walked away, and nothing knew that "a surface
+ * somebody plays on" was a kind of thing with a rule.
  *
  * A surface is found by what it draws — a board (`<Board`), a grid of numbers
  * (`<PuzzleGrid`) or a grid of stones (`<HiddenStonesGrid`) — so a new game or
@@ -132,13 +130,11 @@ describe("the idle question", () => {
   });
 
   /*
-   * AND WHAT IS PLAYED IS KEPT. The owner, 2026-09-24, having paused a puzzle and
-   * clicked away: "why is it not showing up in my current games list?… that
-   * seems like a BIG MISS". A game was always kept — on the site, or in this
-   * browser for the practice board — and a puzzle lived only in its tab. A
-   * puzzle is kept through `useSolve`, which hands what is written to
-   * `useKeptRun`; a solve screen that stopped handing it over would keep a
-   * run with nothing in it.
+   * AND WHAT IS PLAYED IS KEPT. A game was always kept — on the site, or in this
+   * browser for the practice board — and a puzzle lived only in its tab. A puzzle
+   * is kept through `useSolve`, which hands what is written to `useKeptRun`; a
+   * solve screen that stopped handing it over would keep a run with nothing in
+   * it.
    */
   it("keeps a puzzle when it is left, with what is written on it", () => {
     expect(readFileSync("src/components/puzzles/solveShared.tsx", "utf8")).toMatch(/useKeptRun\(/);

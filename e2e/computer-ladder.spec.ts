@@ -409,11 +409,8 @@ test.describe("the ladder against the computer players", () => {
 
   test("is drawn as an empty table for a game nobody has played a program at", async ({ page }) => {
     /*
-     * THIS TEST USED TO ASSERT THE OPPOSITE, and its reason was that "a
-     * heading over an empty table reads as a broken page rather than as an
-     * answer". The owner overruled exactly that: "empty tables are fine! show the
-     * table. Show nothing has been played yet... and that's a change to have
-     * a link saying - be the first to play!"
+     * THIS TEST USED TO ASSERT THE OPPOSITE, and its reason was that "a heading
+     * over an empty table reads as a broken page rather than as an answer".
      *
      * And the ladder against the programs is the sharpest case for it. A
      * reader cannot learn that this site keeps a SEPARATE pool for games

@@ -21,10 +21,8 @@ export type GuessesTaken = {
 };
 
 /**
- * HOW MANY GUESSES A GOMOJI SOLVE TOOK, OUT OF HOW MANY IT HAD. The owner,
- * 2026-09-25: "The Gomoji leaderboards do not mention how many guesses a time
- * took... show a time but also the number (like 3/6 guesses, 4/7)." A word's
- * time says half of how it went; the other half is how few rows it needed.
+ * HOW MANY GUESSES A GOMOJI SOLVE TOOK, OUT OF HOW MANY IT HAD. A word's time
+ * says half of how it went; the other half is how few rows it needed.
  *
  * Read from what a solve keeps: its answer (the guesses run together) and its
  * givens (for kana, whether a free grey word took a row). The allowance is the

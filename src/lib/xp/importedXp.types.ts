@@ -138,9 +138,9 @@ export const IMPORTED_SKIP_REASONS = {
   /** Everything this claim comes to has been paid already. */
   alreadyPaid: "already-paid",
   /**
-   * The record now comes to LESS than was paid — a figure corrected downwards,
-   * or a cheaper setting. XP is never taken back (the owner: "You can never lose XP
-   * of course."), so nothing is written and the dry run says why.
+   * The record now comes to LESS than was paid — a figure corrected downwards, or a
+   * cheaper setting. XP is never taken back, so nothing is written and the dry run
+   * says why.
    */
   neverTakenBack: "never-taken-back",
 } as const;

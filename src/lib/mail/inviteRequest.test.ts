@@ -7,9 +7,7 @@ import { inviteRequestLimits, mailLimits } from "./mailLimits";
 import { INVITE_REQUEST, inviteRequestMail, readInviteRequest, sendInviteRequest } from "./inviteRequest";
 
 /*
- * The owner, asking for this form: "Request an invite sends me an email using the
- * email service." And straight after: "Also prevent spam bots making requests
- * and breaking my limits." Every case below is one of those two sentences.
+ * Every case below is one of those two sentences.
  */
 
 const NOW = new Date("2026-09-22T12:00:00Z");

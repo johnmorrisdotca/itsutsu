@@ -11,11 +11,8 @@ import { MEMBER_KINDS, MEMBER_KIND_DISPLAY, worthShowing, type MemberKind } from
  * badge on every row is a badge on none and the whole point is that the
  * operator, the robots and the kept records stand out from the people.
  *
- * A bot's badge is one word, "BOT", with no kanji beside it. The owner,
- * 2026-09-24, fitting the members table into the site's one width: "Robot
- * badges don't need ENG and JP", and "use the term BOT throughout the site to
- * save space." It sits on every program's row, so it is the badge whose width
- * is paid most often.
+ * A bot's badge is one word, "BOT", with no kanji beside it. It sits on every
+ * program's row, so it is the badge whose width is paid most often.
  *
  * Being shut is not a kind and has its own badge: somebody can be a shut
  * operator, and folding the two together would lose one of them.

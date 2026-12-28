@@ -255,12 +255,11 @@ import { TABLE_SCROLL } from "@/components/ui/ui.constants";
  *    which is the same room the level badge rides in the subject cell. A
  *    seventh heading is not a column and neither is a sort.
  *
- *    AND BACK TO THE ONE WIDTH, 2026-09-24. Every page is `PAGE_WIDTH` now
- *    (the owner: "I want consistency"), so /players is not wide any more and the box
- *    is 990 at 1440. The table was made to fit it rather than the page to fit
- *    the table: Joined is a date only, the avatar left the name (no other tab
- *    drew one), New is a mark beside the name, a program's badge is BOT, and
- *    the actions are Play and "⋯". At 1440 it fits the 990 with no scroll.
+ * AND BACK TO THE ONE WIDTH, 2026-09-24. Every page is `PAGE_WIDTH` now, so /players
+ * is not wide any more and the box is 990 at 1440. The table was made to fit it
+ * rather than the page to fit the table: Joined is a date only, the avatar left the
+ * name (no other tab drew one), New is a mark beside the name, a program's badge is
+ * BOT, and the actions are Play and "⋯". At 1440 it fits the 990 with no scroll.
  * 3. **A badge added to the subject cell needs a flex row, or it is a second
  *    LINE.** The XP level went in as a plain sibling of `row.subject` and made
  *    36 of the 209 rows on /players 53 pixels against the other 45 — this
@@ -313,14 +312,11 @@ export function RecordTable({
   /**
    * What no rows MEANS here, under the headings.
    *
-   * AN EMPTY TABLE IS DATA, and this is the half that gets got wrong. The owner:
-   * "empty tables are fine! show the table. Show nothing has been played
-   * yet… and that's a change to have a link saying - be the first to play!"
-   * So the headings are always drawn and this fills one row beneath them —
-   * a reader learns the shape of what the site keeps before there is anything
-   * in it, and an untouched list becomes an invitation rather than an
-   * apology. Required, so no table can quietly answer an empty list with
-   * nothing at all.
+   * AN EMPTY TABLE IS DATA, and this is the half that gets got wrong. The
+   * headings are always drawn and this fills one row beneath them — a reader
+   * learns the shape of what the site keeps before there is anything in it, and
+   * an untouched list becomes an invitation rather than an apology. Required, so
+   * no table can quietly answer an empty list with nothing at all.
    */
   empty: ReactNode;
   testId: string;

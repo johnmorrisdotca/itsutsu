@@ -10,10 +10,8 @@ import { MOSAIC_WORDMARK } from "./mosaicLogo.constants";
 import { centredBaseline } from "@/lib/ui/svgText";
 
 /**
- * A GAME AS ONE PICTURE: every position it passed through, laid out in order
- * as tiles on one full-screen image. The owner, 2026-09-23: "a screenshot of every
- * move that was made until the end… the more moves there are the smaller the
- * tiles would become."
+ * A GAME AS ONE PICTURE: every position it passed through, laid out in order as
+ * tiles on one full-screen image.
  *
  * PURE, AND THAT IS THE POINT. It takes positions and returns an SVG as a
  * string — no DOM, no canvas, no request — so the same code draws a player's
@@ -87,8 +85,8 @@ export function framesOf(timeline: readonly GameState[]): MosaicFrame[] {
  *   or three moves in between.
  * - `ending`: the last ones, counted back from the end — the part of a long
  *   game where it was decided.
- * - `opening`: the first ones, from the empty board on — how the game was
- *   set up (the owner, 2026-09-26: "maybe we want to see opening moves").
+ * - `opening`: the first ones, from the empty board on — how the game was set
+ * up.
  */
 export function pickFrames<T>(frames: readonly T[], pick: MosaicPick, most: number): T[] {
   if (frames.length <= most || pick === MOSAIC_PICKS.every) return [...frames];
@@ -275,14 +273,10 @@ function wrapped(parts: readonly string[], wide: number, most: number): string[]
 }
 
 /**
- * THE BAR ACROSS THE TOP. The owner, 2026-09-25: "add a nice bar at the top of the
- * image with the title... ITSUTSU GAME VIEWER: and then the title... and a
- * date perhaps, and any other references or info. if we have a title there,
- * then we don't need the title in the bottom right." So the brand and the
- * game's name on one line, and under it everything else a caller knows —
- * the date, the event, the result, the source — on one or two lines. The
- * brand is the logo, not words typed in a font (the owner, 2026-09-26: "should be
- * using my Logo"): the kit's wordmark down the bar's left, the rest beside it.
+ * THE BAR ACROSS THE TOP. The brand and the game's name on one line, and under it
+ * everything else a caller knows — the date, the event, the result, the source —
+ * on one or two lines. The brand is the logo, not words typed in a font: the kit's
+ * wordmark down the bar's left, the rest beside it.
  */
 export function titleBarSvg(title: MosaicTitle, width: number, height: number): string {
   const art = MOSAIC_ART;

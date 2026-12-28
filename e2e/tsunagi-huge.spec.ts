@@ -11,12 +11,12 @@ import { viewStillMovesAfterSolve } from "./viewAfterSolve";
 import { drawWithMouse, drawWithTouch, strokesOf } from "./tsunagiFinger";
 
 /*
- * TSUNAGI'S THREE BIGGEST BOARDS (1.5.0, 2026-10-05): 20×20, 25×25 and 30×30, up to dozens of lines. The owner, 2026-10-05:
- * boards up to 30×30. Held here: the set-up offers them on a shelf of its own and never changes height; a level is
- * drawn inside a phone's width and drawn on, by a finger, at Fit and zoomed; two fingers pinch and move the view;
- * a finger's moves are answered quickly (the board redraws only the cells that changed); and the whole of a level is
- * solved by dragging along its answer. The levels are the package's, each proved to have one answer; the site's own
- * part is what is checked.
+ * TSUNAGI'S THREE BIGGEST BOARDS (1.5.0, 2026-10-05): 20×20, 25×25 and 30×30, up to dozens of lines. Boards up to
+ * 30×30. Held here: the set-up offers them on a shelf of its own and never changes height; a level is drawn inside a
+ * phone's width and drawn on, by a finger, at Fit and zoomed; two fingers pinch and move the view; a finger's moves are
+ * answered quickly (the board redraws only the cells that changed); and the whole of a level is solved by dragging
+ * along its answer. The levels are the package's, each proved to have one answer; the site's own part is what is
+ * checked.
  */
 async function forgetOperatorTsunagi() {
   const prisma = new PrismaClient();

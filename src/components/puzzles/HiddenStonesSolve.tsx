@@ -109,7 +109,7 @@ export function HiddenStonesSolve({
 
   const apply = useCallback(
     (next: StoneMark[], changed: readonly number[]) => {
-      // Nothing is pressed while paused (the owner, 2026-09-25: "if a game is paused, DISABLE the controls, all the controls").
+      // Nothing is pressed while paused.
       if (done !== null || pausing.paused || history.reviewing) return;
       const at = begin();
       if (linesOn) countLines();
@@ -182,7 +182,7 @@ export function HiddenStonesSolve({
       <PuzzleSteps steps={history.steps} viewing={history.viewing} go={history.go} size={size} say={(mark) => say(mark === "stone" ? "pgrid.step.stone" : mark === "cross" ? "pgrid.step.cross" : "pgrid.step.cleared")} />
       {done === null ? (
         <div className="flex flex-col gap-2">
-          {/* Check and Show at one end of the row, Hint at the other (the owner: "LHS Check, Show, RHS Hint"), and Lines beside Hint where hints were chosen. */}
+          {/* Check and Show at one end of the row, Hint at the other, and Lines beside Hint where hints were chosen. */}
           <div className="flex flex-wrap items-center gap-3">
             <SolveCheck checking={checking} onCheck={check} disabled={startedAt === null || pausing.paused} />
             <SolveShow checking={checking} onShow={show} disabled={startedAt === null || pausing.paused} />

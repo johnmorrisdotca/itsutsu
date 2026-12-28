@@ -12,13 +12,9 @@ export type LevelPickerRole = { role: "teaches" | "tests"; words: string };
 
 /**
  * THE LEVEL PICKER, FOR ANY GAME OF FIXED LEVELS: one block of a size's levels,
- * sixteen tiles in two rows, under the preview of the one chosen. The owner,
- * 2026-09-26, of Tsunagi's 256 levels: "the grid of level numbers cannot stay.
- * Like every other game's set-up, the board should be a preview that changes
- * with each choice: the chosen level's board drawn in the preview box, and a
- * level picker below it … showing solved and locked levels and the next one."
- * A press chooses; Start plays the one chosen, and the preview above shows it
- * before it is started.
+ * sixteen tiles in two rows, under the preview of the one chosen. A press
+ * chooses; Start plays the one chosen, and the preview above shows it before it
+ * is started.
  *
  * A tile is a level, in one of three states:
  *  - SOLVED: the game's own mark for it (`solvedMark`: a marble with its number

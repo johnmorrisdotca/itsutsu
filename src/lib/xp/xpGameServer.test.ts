@@ -321,10 +321,9 @@ describe("a finished game, paid once", () => {
   });
 
   it("pays a computer player from the writer like anyone — the owner: bots have XP", async () => {
-    // This used to assert the writer paid a program nothing. The owner, on the live
-    // site: "i still don't see Levels for all equally and bots don't have XP".
-    // A program beating a person is paid the finish, the win and the win over
-    // a person, from the same game-end write that pays the person.
+    // This used to assert the writer paid a program nothing. A program beating a
+    // person is paid the finish, the win and the win over a person, from the same
+    // game-end write that pays the person.
     member("person");
     member("meijin", { botTier: "meijin" });
 

@@ -527,10 +527,8 @@ test.describe("Kumimoji", () => {
   });
 
   /*
-   * TURN THE TABLE, EVERY TILE UPRIGHT. The owner, 2026-09-28: "if you rotate the
-   * board like flip it 180° for example then all the tiles will flip 180° to
-   * right themselves directly just so that they're not backwards for you or
-   * upside down." Driven by the press and the finger, measured on the screen.
+   * TURN THE TABLE, EVERY TILE UPRIGHT. Driven by the press and the finger,
+   * measured on the screen.
    */
   test("Turn turns the table a quarter a press with every tile upright, and a tap or an arrow key goes where the screen says", async ({ page }) => {
     const { seed, word } = classicGame(freshPuzzleSeed());

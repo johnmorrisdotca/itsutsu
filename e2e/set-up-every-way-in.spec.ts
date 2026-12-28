@@ -59,9 +59,8 @@ async function setUpScreen(page: Page) {
  * the Doorstep screen which confirms settings".
  *
  * That was answered with a second screen, and this followed every entry point
- * one press onto it. The second screen was saying what the first had just
- * said, so it is one screen again (the owner, 2026-09-21: "one too many screens…
- * too much repeat info") — and the requirement is unchanged, so what this
+ * one press onto it. The second screen was saying what the first had just said,
+ * so it is one screen again — and the requirement is unchanged, so what this
  * checks is unchanged: before anything is written, the whole game is stated.
  *
  * It is still cheap, because the thing being asserted is still that nothing
@@ -240,10 +239,8 @@ test.describe("every way into a game reaches the setup screen", () => {
 
   /*
    * THE ONE-LINE SENTENCE ON THE LOBBY, AND ITS TWO CASES, WENT WITH IT on
-   * 2026-09-24. The owner: "in Games there is a Post a Seat button which seems to do
-   * a lot of what New Game does… the Dropdown doesn't even reflect the correct
-   * 8 sections!" New game is the one place a game is set up; every case below
-   * reaches it.
+   * 2026-09-24. New game is the one place a game is set up; every case below reaches
+   * it.
    */
   test("New game, in the navigation, from anywhere", async ({ browser, baseURL }) => {
     /*

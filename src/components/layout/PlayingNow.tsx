@@ -2,11 +2,7 @@
  * QUIET WHILE PLAYING: A GAME BEING PLAYED SAYS SO, AND THE SITE AROUND IT
  * STEPS BACK.
  *
- * The owner, 2026-09-30, at a phone whose board started halfway down the screen
- * under the logo, the sections, New game and his figures: "we need to make a
- * decision where there are minimal distractions [while playing] a game. So a
- * lot of the header stuff should not be shown. For all games." So while a
- * game is being played, the page keeps:
+ * While a game is being played, the page keeps:
  *
  * - the wordmark, its Beta mark and the account menu — the way home and the
  *   way out of the account — with My games and its your-turn count between

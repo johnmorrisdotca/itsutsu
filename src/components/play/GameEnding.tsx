@@ -19,12 +19,8 @@ const LOOK = `${BUTTON_BASE} ${BUTTON_QUIET} ${ROOM_FOR_A_WORD}`;
  * kind of play: a live game between members, a pass-and-play table, a card
  * table, the practice board, patience and a puzzle.
  *
- * The owner, 2026-10-02, at Tenka's table: "Where is the option to start a new game,
- * rather than Continue/Resume? Where is the quit game or lose button, aka
- * Resign? … We have to be consistent for all games where there is an ongoing
- * game. Right now it's disparate/different per family and variant." Every table
- * had its own copy of a New game button with its own question, and some had
- * Resign, some Give up and most neither.
+ * Every table had its own copy of a New game button with its own question, and some
+ * had Resign, some Give up and most neither.
  *
  * This is the row only; what goes in it is `EndGameButton` (Resign, or Give up
  * for a game played alone), `NewGameButton` (asks first where it would throw

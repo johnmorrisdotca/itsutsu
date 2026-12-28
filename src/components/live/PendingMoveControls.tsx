@@ -69,11 +69,10 @@ export function PendingMoveControls({
      * PINNED TO THE BOTTOM OF THE SCREEN ON A PHONE, while a move is waiting
      * to be sent.
      *
-     * The owner, 2026-09-21: "i dont like the user scrolling to the bottom a lot to
-     * have to click next or play." Measured on a 390×844 phone, a 19×19 go
-     * board ends at 724 pixels and Submit began at 816 — sixteen past the
-     * fold. Near enough to look like it fits, far enough that it does not, and
-     * on a longer board or with a notice above it, worse.
+     * Measured on a 390×844 phone, a 19×19 go board ends at 724 pixels and Submit
+     * began at 816 — sixteen past the fold. Near enough to look like it fits, far
+     * enough that it does not, and on a longer board or with a notice above it,
+     * worse.
      *
      * Sticky rather than fixed: it takes its place in the flow, so nothing
      * underneath is covered permanently and the page ends where it ends. It is

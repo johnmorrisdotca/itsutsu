@@ -13,10 +13,8 @@ import type { KeptBase, SetUpParam } from "./setUp.types";
 /**
  * THE SET-UP SCREEN KEEPS ITS CHOICES IN ITS OWN ADDRESS.
  *
- * The owner, with Checkers chosen on /games/new: "We need Memory when viewing Gaming
- * pages... a refresh loses the Checkers selections..." The screen held every
- * choice in React state and nothing else, so a reload, a Back from the doorstep
- * or a copied link opened the ordinary game again.
+ * The screen held every choice in React state and nothing else, so a reload, a Back
+ * from the doorstep or a copied link opened the ordinary game again.
  *
  * The address already knew how to carry a whole draft — the doorstep and its
  * "Change something" do (`setUpAddress.ts` writes, `setUpAsked.ts` reads). This

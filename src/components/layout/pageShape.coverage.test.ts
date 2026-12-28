@@ -8,15 +8,12 @@ import { PAGE_TITLE, SECTION_HEADING, SECTION_TITLE } from "@/components/ui/ui.c
 /**
  * ONE PAGE SHAPE, ONE HEADING SCALE.
  *
- * The owner, 2026-09-24, with five pages side by side: "each page has a different
- * page... some pages are in a box, others are not. Some headers are different
- * sizes for pages next to each other. This is HIGHLY INCONSISTENT." Measured
- * that day the page title was four sizes and two faces, and it sat inside a
- * panel on fourteen pages and on the paper on the rest. The rule is written
- * over `PAGE_TITLE` in ui.constants.ts; this is the half of it that reads
- * the source and runs in `pnpm test:unit`, so a page that drifts fails the
- * build before it is drawn. `e2e/page-shape.spec.ts` is the other half: it
- * measures what a browser drew on every page.
+ * Measured that day the page title was four sizes and two faces, and it sat
+ * inside a panel on fourteen pages and on the paper on the rest. The rule is
+ * written over `PAGE_TITLE` in ui.constants.ts; this is the half of it that reads
+ * the source and runs in `pnpm test:unit`, so a page that drifts fails the build
+ * before it is drawn. `e2e/page-shape.spec.ts` is the other half: it measures
+ * what a browser drew on every page.
  *
  * What is refused here:
  *

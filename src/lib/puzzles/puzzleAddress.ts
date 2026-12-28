@@ -43,10 +43,9 @@ export type PuzzleAsked = {
   /** Whether Hint may be pressed; false, and left out of the address, by default. */
   hints?: boolean;
   /**
-   * Gomoji's Strict: every letter found must be played again, a green one in
-   * its place. A set-up choice at any level (the owner, 2026-09-25: "have an option
-   * strict mode… right now there are no real options for the game"); false,
-   * and left out of the address, by default.
+   * Gomoji's Strict: every letter found must be played again, a green one in its
+   * place. A set-up choice at any level; false, and left out of the address, by
+   * default.
    */
   strict?: boolean;
   /**

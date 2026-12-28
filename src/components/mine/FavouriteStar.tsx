@@ -6,8 +6,7 @@ import { useTranslations } from "next-intl";
 import type { Translator } from "@/lib/i18n/messages.types";
 
 /**
- * THE STAR ON A GAME YOU PLAYED. The owner, 2026-09-25: "ability to favourite your
- * game, it moves to the top". Pressed, the game is starred and listed first on
+ * THE STAR ON A GAME YOU PLAYED. Pressed, the game is starred and listed first on
  * the Completed tab (`favourites.ts`); pressed again, the star comes off.
  *
  * The star changes at once and the write follows; a refused write puts it

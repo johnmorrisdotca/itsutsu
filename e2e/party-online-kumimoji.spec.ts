@@ -7,12 +7,12 @@ import { freshPuzzleSeed, ready } from "./support";
 import { removeTables } from "./tables";
 
 /**
- * KUMIMOJI'S PASS AND PLAY ON SEVERAL DEVICES, WITH ITS OWN COMPUTER PLAYER AT
- * THE TABLE. Two members of this spec's own, each in a phone-sized browser,
- * and a computer in the third seat. Every hand is visible to every seat, and
- * the words are the browser's word (the owner, 2026-09-29); the server checks only
- * that the tiles are real — which this spec tests from both sides: trades from
- * each device land, and a turn claiming a tile the seat never had is refused.
+ * KUMIMOJI'S PASS AND PLAY ON SEVERAL DEVICES, WITH ITS OWN COMPUTER PLAYER AT THE
+ * TABLE. Two members of this spec's own, each in a phone-sized browser, and a
+ * computer in the third seat. Every hand is visible to every seat, and the words
+ * are the browser's word; the server checks only that the tiles are real — which
+ * this spec tests from both sides: trades from each device land, and a turn
+ * claiming a tile the seat never had is refused.
  *
  * Each person trades a tile and presses Done, so the turn is allowed whatever
  * the bag dealt. After Hiro's Done the computer is to play, and it plays in

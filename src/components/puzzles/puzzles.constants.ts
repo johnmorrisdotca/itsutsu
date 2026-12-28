@@ -130,11 +130,8 @@ export const PUZZLE_STONE_PRINTED = "bg-rule/40 disabled:hover:bg-rule/40";
 /**
  * THE ROOM A PUZZLE'S STONE IS DRAWN IN. The stone itself is the game boards'
  * own (`StoneMark`: the shading, the shadow, the reader's stone set), which
- * fills most of whatever holds it; this holds it a little inside the cell, so
- * a region's heavier edge and a Show ring still show round it. The owner,
- * 2026-09-26: "make sure you're using actual stones from things like our Tic
- * Tac Toe or Reversi or Gomoku... the ones in Hidden Stones are just black
- * circles."
+ * fills most of whatever holds it; this holds it a little inside the cell, so a
+ * region's heavier edge and a Show ring still show round it.
  */
 export const PUZZLE_STONE_BOX = "pointer-events-none flex size-[80%] items-center justify-center";
 
@@ -195,13 +192,12 @@ export const WORD_TILE_MARK: Record<"hit" | "near" | "kin" | "miss", string> = {
 export const WORD_KEY =
   "flex min-h-11 min-w-0 flex-1 items-center justify-center rounded-md border border-rule-strong/80 text-sm font-semibold uppercase transition-colors focus-visible:ring-2 focus-visible:ring-moss disabled:opacity-40 sm:text-base";
 /**
- * THE GRID'S WIDTH: the column's, on a phone as on a desk, like every board.
- * It was capped on phones (17rem, 13.5rem for kana) so Enter stayed on one
- * screen; the owner, 2026-09-25, on an iPhone: "the board looks bad. Should fill
- * screen too like the other boards." The board comes first; the keys sit
- * under it and the page scrolls to them. Its letters are never selectable
- * (the owner, 2026-09-26: "board letters should never be selectable"), nor are the
- * keys under it: a drag or a double-click there is play, not text to copy.
+ * THE GRID'S WIDTH: the column's, on a phone as on a desk, like every board. It
+ * was capped on phones (17rem, 13.5rem for kana) so Enter stayed on one screen;
+ * the owner, 2026-09-25, on an iPhone: "the board looks bad. Should fill screen
+ * too like the other boards." The board comes first; the keys sit under it and the
+ * page scrolls to them. Its letters are never selectable, nor are the keys under
+ * it: a drag or a double-click there is play, not text to copy.
  */
 export const WORD_GRID_BOX = "w-full select-none";
 
@@ -244,10 +240,9 @@ export const WORD_STONE_LOOK: Record<"typed" | "hit" | "near" | "kin" | "miss", 
   miss: { background: STONE_SETS.classic.black, color: STONE_SETS.classic.blackInk },
 };
 /*
- * THE PLACE WAITING FOR A LETTER on the row being typed (`typingRow.ts`).
- * The owner, 2026-09-25: "keep it VERY SUBTLE because in Wordle it looks like this
- * is not something they do." A faint ring, and nothing that moves: an empty
- * place shows where its stone or tile would go, a chosen letter a thin ring.
+ * THE PLACE WAITING FOR A LETTER on the row being typed (`typingRow.ts`). A faint
+ * ring, and nothing that moves: an empty place shows where its stone or tile would
+ * go, a chosen letter a thin ring.
  */
 export const WORD_FOCUS = {
   stoneEmpty: "rounded-full ring-1 ring-inset ring-ink/25",
@@ -261,10 +256,8 @@ export const WORD_KEY_MARK_STONES: Record<"hit" | "near" | "kin" | "miss", strin
 
 /**
  * A key whose letter is in the row being typed, over whatever colour the key
- * already has. The owner, 2026-09-25: "White letters that are being entered should
- * be indicated in the keyboard as well… so the user can visually see if they
- * are choosing new characters." A ring with a gap of the page between, so it
- * reads on a green, a grey or a black key alike.
+ * already has. A ring with a gap of the page between, so it reads on a green, a
+ * grey or a black key alike.
  */
 export const WORD_KEY_TYPED = "ring-2 ring-ink ring-offset-1 ring-offset-ivory";
 
@@ -284,10 +277,9 @@ export const WORD_KEY_PLAIN = "bg-ivory/80 text-ink hover:bg-rule/60";
 export type TsunagiMarks = "colours" | "numbers";
 
 /**
- * Marbles fills every cell a line runs through with a marble of the pair's
- * colour, so a finished board is a board of marbles joined by their lines;
- * Lines draws the line alone. The owner, 2026-09-26: "Tsunagi still looks like the
- * other games." Marbles until turned off.
+ * Marbles fills every cell a line runs through with a marble of the pair's colour,
+ * so a finished board is a board of marbles joined by their lines; Lines draws the
+ * line alone. Marbles until turned off.
  */
 export type TsunagiFill = "marbles" | "lines";
 
@@ -362,9 +354,7 @@ export const KOUSHI_MARK_SPENT = "inline-block size-5 rounded-full border-2 bord
 /*
  * THE ROW UNDER A TSUNAGI BOARD (`TsunagiLevelChips`): the level's measured
  * difficulty and a chip for each challenge it has, each with the one line a
- * hover or a tap shows. The owner, 2026-09-26: "just like we have settings to
- * choose colour, we would have indicators that this level is more difficult
- * because a certain difficulty is turned on."
+ * hover or a tap shows.
  */
 export const TSUNAGI_CHIPS = {
   difficulty: {

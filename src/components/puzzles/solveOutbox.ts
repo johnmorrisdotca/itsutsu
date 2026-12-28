@@ -4,9 +4,7 @@ import type { PhraseKey } from "@/lib/i18n/i18n.constants";
 import { createKeptOutbox } from "@/lib/party/kept/keptOutbox";
 
 /**
- * A PUZZLE FINISHED WITH NO CONNECTION, handed in once there is one. The owner,
- * 2026-09-30: "some limited navigating off line including games creation and
- * completion."
+ * A PUZZLE FINISHED WITH NO CONNECTION, handed in once there is one.
  *
  * The device's queue of games to file (`keptOutbox.ts`, the history's), a
  * second one under its own key: a solve that could not reach

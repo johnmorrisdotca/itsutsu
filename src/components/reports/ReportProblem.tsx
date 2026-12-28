@@ -34,9 +34,8 @@ function reporterRef(): string {
 /**
  * "Report a problem", at the foot of every page, for anybody who can read it.
  *
- * The owner, 2026-09-23: "Is there a Report a Problem page for Site Users? And an
- * equivalent Admin page to see them?" A window rather than a page, so the page
- * the reader was on is the page reported, and they are still on it after.
+ * A window rather than a page, so the page the reader was on is the page
+ * reported, and they are still on it after.
  *
  * It asks whether Sumilabu can take a report once, when it opens, and only
  * then offers somewhere to type: a service that is down gets a calm "paused"
@@ -44,13 +43,11 @@ function reporterRef(): string {
  * that fails after that keeps every word in the box and offers to try again;
  * nothing is kept anywhere else (Sumilabu's reports contract).
  *
- * The page goes with it, without its query string, and the version the site
- * is on, and the window says so, with the date, before anything is sent (the owner,
- * 2026-09-24: both sites' windows "should show the Date of the report"). The
- * buttons are the site's own, `BUTTON_BASE` with `BUTTON_QUIET` or
- * `BUTTON_STRONG`, like every other window here. A signed-in reader's name on this site goes too; a stranger's
- * nothing. The browser is told apart by a random id it keeps, never by
- * anything that is a person.
+ * The page goes with it, without its query string, and the version the site is on, and the window says so,
+ * with the date, before anything is sent (both sites' windows "should show the Date of the report"). The
+ * buttons are the site's own, `BUTTON_BASE` with `BUTTON_QUIET` or `BUTTON_STRONG`, like every other window
+ * here. A signed-in reader's name on this site goes too; a stranger's nothing. The browser is told apart by a
+ * random id it keeps, never by anything that is a person.
  */
 export function ReportProblem({ version }: { version: string }) {
   const pathname = useSitePathname();

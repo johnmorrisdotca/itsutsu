@@ -12,10 +12,8 @@
  *  - GOMOKU: a stone on each crossing, the lines running between them.
  *  - TILES: a square letter tile in each cell, as the game was first drawn.
  *
- * Named Reversi, as this site names the game, not Othello, a trademark (the owner,
- * 2026-09-25: "can we really say Othello??? Otherwise call it what we do on
- * the site, which is Reversi"). A member who chose the old key reads the
- * fallback, which is the same style.
+ * Named Reversi, as this site names the game, not Othello, a trademark. A member
+ * who chose the old key reads the fallback, which is the same style.
  *
  * Only the drawing changes. The letters, the marks and what they say are the
  * same in every style, and each stone says its mark in words (`aria-label`).

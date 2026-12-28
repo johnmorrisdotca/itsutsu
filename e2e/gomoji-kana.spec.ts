@@ -31,7 +31,7 @@ test.beforeAll(prepareEveryPuzzle);
 test.describe("the kana word puzzle", () => {
   test("its old front door leads to the one Gomoji, which names it among its languages and word lists", async ({ page }) => {
     await page.goto(AT);
-    // One Gomoji now: its old address is a setting of it (the owner, 2026-09-28: "just have 1 and allow language selection").
+    // One Gomoji now: its old address is a setting of it.
     await expect(page).toHaveURL(/\/games\/gomoji\?language=japanese$/);
     await expect(page.getByTestId("game-front-door").getByRole("heading", { level: 1 })).toHaveText(/^Gomoji/);
     await expect(page.getByTestId("inspired-by")).toContainText("Wordle");
@@ -68,8 +68,8 @@ test.describe("the kana word puzzle", () => {
       else await expect(row.nth(at)).toHaveAttribute("data-arrow", arrow);
     }
 
-    // Each key shows the best colour its kana has had on the board, yellow included (the owner: "the yellow CHI should
-    // also be yellow in the keyboard"), green over orange over yellow over grey.
+    // Each key shows the best colour its kana has had on the board, yellow included, green over orange over yellow
+    // over grey.
     const rank = { hit: 4, near: 3, kin: 2, miss: 1 } as const;
     const best = new Map<string, keyof typeof rank>();
     for (const played of [grey!, guess]) {
@@ -252,11 +252,11 @@ test.describe("the kana word puzzle", () => {
     }
     await expect(page.getByTestId("word-out")).toBeVisible();
     await expect(page.getByTestId("word-was")).toHaveText(puzzle.solution);
-    // The answer is the biggest thing in that part of the screen: a card of tiles, a kana each (the owner, 2026-11-02).
+    // The answer is the biggest thing in that part of the screen: a card of tiles, a kana each.
     const card = page.getByTestId("word-out-card");
     await expect(card).toBeInViewport();
     expect(await page.getByTestId("word-was-word").locator("span").first().evaluate((tile) => parseFloat(getComputedStyle(tile).fontSize))).toBeGreaterThanOrEqual(24);
-    // The line says how many guesses there were (the owner, 2026-09-26: "Text is missing numbers").
+    // The line says how many guesses there were.
     await expect(card).toContainText(/Out of \d+ guesses/);
     await expect(page.getByTestId("word-score")).toHaveAttribute("data-total", String(kanaScore(puzzle.solution, wrong, KANA_ROWS, 0).total));
     // Replayed with its keyboard: all six guesses, and at the start nothing guessed yet (hard has no free word).

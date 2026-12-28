@@ -7,9 +7,8 @@ import { cachedSiteSettings } from "./liveBoardIntervals";
 /**
  * Why game emails cannot be switched on here, or null when they can: this
  * deployment cannot send email at all (`mailRefusalFor`: not production, or no
- * provider key). The owner, 2026-09-26: "If the email service is not configured
- * correctly, then it should also be off and also disabled." The panel draws the
- * switch off and greyed with this reason, and `/api/site` refuses "on" for it.
+ * provider key). The panel draws the switch off and greyed with this reason,
+ * and `/api/site` refuses "on" for it.
  */
 export function gameEmailsUnavailable(env: NodeJS.ProcessEnv = process.env): string | null {
   const refusal = mailRefusalFor(env);

@@ -9,12 +9,9 @@ import { gamesMade, namesPlayedUnder } from "./tidy";
 /**
  * EVERY PAGE HAS THE SAME SHAPE: ONE TITLE, AT ONE SIZE, ON THE PAPER.
  *
- * The owner, 2026-09-24, with /players, /about, /, /play and /games side by side:
- * "each page has a different page... some pages are in a box, others are
- * not. Some headers are different sizes for pages next to each other. This is
- * HIGHLY INCONSISTENT." The rule is written over `PAGE_TITLE` in
- * `src/components/ui/ui.constants.ts`; `pageShape.coverage.test.ts` holds the
- * source to it, and this holds what a browser actually drew, on every page:
+ * The rule is written over `PAGE_TITLE` in `src/components/ui/ui.constants.ts`;
+ * `pageShape.coverage.test.ts` holds the source to it, and this holds what a
+ * browser actually drew, on every page:
  *
  * - exactly one h1, unless the page is listed below as having none;
  * - drawn at the title's size and weight, whatever put it there;

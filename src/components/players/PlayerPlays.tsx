@@ -21,11 +21,9 @@ const GOING_SHOWN = 10;
 /**
  * EVERYTHING SOMEBODY HAS PLAYED, AND IS PLAYING, WITHIN A CLICK OF THEIR NAME.
  *
- * The owner, 2026-09-26: "No way to view played games.. clicking a name takes us to
- * profile and no links to the Game Played History viewer." A name leads here,
- * so here leads on: every game they have finished (the record, narrowed to
- * them), the games they have going now, each of which can be watched, the
- * games between them and the reader, and their solves of every puzzle, each
+ * A name leads here, so here leads on: every game they have finished (the record,
+ * narrowed to them), the games they have going now, each of which can be watched,
+ * the games between them and the reader, and their solves of every puzzle, each
  * puzzle leading to its record narrowed to them.
  *
  * A CHILD'S PAGE SHOWS THIS AS IT SHOWS THEIR GAMES: to members, behind the

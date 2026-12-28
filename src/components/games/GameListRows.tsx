@@ -63,10 +63,9 @@ export function GameListRows({ entries, familyHref, signedIn }: { entries: GameL
                 <span className="text-xs text-muted">{say("gamepages.alsoKnownAs", { names: say.joined(aliases) })}</span>
               ) : null}
               {/*
-                The row's own figures. The owner: "The List View shows no row
-                info either". The whole strip, since a plain list has the
-                width a card does not — less its standings link, which
-                the row of links just below already carries.
+                The row's own figures. The whole strip, since a plain list has
+                the width a card does not — less its standings link, which the
+                row of links just below already carries.
               */}
               {isPuzzleKind(variant) ? (
                 // A puzzle has no record and no standings yet, so its row offers what it has.

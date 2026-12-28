@@ -166,7 +166,7 @@ test("stops new members without shutting the site, and the door says that too", 
 });
 
 test("puts a line on the door, and takes it down again", async ({ page, browser, baseURL }) => {
-  const notice = `Beta — ask John for a code (${Date.now()})`;
+  const notice = `Beta — ask the host for a code (${Date.now()})`;
   await openThePanel(page);
 
   await page.getByTestId("joinNotice-input").fill(notice);
@@ -220,9 +220,9 @@ test("says plainly how the site is shut, rather than offering a switch that woul
 });
 
 /**
- * The master switch for game emails (the owner, 2026-09-26), where email cannot be sent: the suite's server is not the
- * live site, so this is the state it must report. Off, greyed, the reason beside it, and the API refusing "on" too —
- * a switch that could be pressed and then did nothing is the fault the shutter's row above exists to avoid.
+ * The master switch for game emails, where email cannot be sent: the suite's server is not the live site, so this is
+ * the state it must report. Off, greyed, the reason beside it, and the API refusing "on" too — a switch that could be
+ * pressed and then did nothing is the fault the shutter's row above exists to avoid.
  */
 test("draws game emails off and locked where email is not set up, and refuses to switch them on", async ({ page, request }) => {
   await openThePanel(page);
@@ -268,11 +268,9 @@ test("refuses a mode this site does not offer, and a setting it has never heard 
 });
 
 /*
- * HOW OFTEN A LIVE BOARD ASKS, set here and read by a board. The owner, 2026-09-26:
- * "Can we make that an admin site level config tweak? So have a default that
- * admin can change live?" Typed and saved on the panel, as the operator does,
- * and seen on a board page loaded afterwards — which is when a board picks a
- * change up, as the panel says. `afterEach` puts it back.
+ * HOW OFTEN A LIVE BOARD ASKS, set here and read by a board. Typed and saved on the
+ * panel, as the operator does, and seen on a board page loaded afterwards — which
+ * is when a board picks a change up, as the panel says. `afterEach` puts it back.
  */
 test("changes how often a live board asks while the other player is here, and a board page loaded after says so", async ({
   page,

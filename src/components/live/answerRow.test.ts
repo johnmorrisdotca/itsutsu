@@ -3,9 +3,8 @@ import { describe, expect, it } from "vitest";
 import { answerColumns, answerPlace, answerRowFoot } from "./answerRow";
 
 /*
- * The owner, 2026-09-22: "Handicap, when clicked moves to 2nd row! Should keep that
- * column!!!" The whole promise is that a button's place does not depend on
- * whether anything is open — which is a property of these numbers alone.
+ * The whole promise is that a button's place does not depend on whether anything is
+ * open — which is a property of these numbers alone.
  */
 describe("a row of answers", () => {
   it("puts each button in its own column on the first line", () => {

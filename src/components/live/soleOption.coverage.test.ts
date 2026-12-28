@@ -5,12 +5,10 @@ import { describe, expect, it } from "vitest";
 /**
  * A SOLE OPTION IS DRAWN AS A CHOSEN OPTION IS.
  *
- * The owner, with Checkers' one 8×8 beside Go's checked 19×19: "if there is only
- * one board, it should be checked... like boards with > 1 game type." The
- * board picker had dropped the check from a lone block, and the opening
+ * The board picker had dropped the check from a lone block, and the opening
  * picker had drawn a lone opening as a plain card with no radio at all — two
- * pickers on one screen, each deciding for itself that "one" meant "nothing
- * to mark", beside a game picker that marks its sole game like any other.
+ * pickers on one screen, each deciding for itself that "one" meant "nothing to
+ * mark", beside a game picker that marks its sole game like any other.
  *
  * So the rule is one, and this reads the source to hold the three to it:
  * every option is a label with a radio, every option carries the check

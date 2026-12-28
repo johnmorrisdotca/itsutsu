@@ -9,11 +9,8 @@ import { PLAYER_STATE } from "./support";
  * the same mistake twice: a page deciding, on its own, that a reader should be
  * shown nothing.
  *
- * The owner, on the panels that hid themselves: "empty tables are fine! show the
- * table. Show nothing has been played yet... and that's a change to have a
- * link saying - be the first to play!" Thirty-nine of the games here have
- * barely been played, and a panel that vanishes turns each of them into a
- * silence rather than an invitation.
+ * Thirty-nine of the games here have barely been played, and a panel that
+ * vanishes turns each of them into a silence rather than an invitation.
  */
 test.describe("a game nobody has played yet", () => {
   // Misère Five is played in the suite but never as a RATED game between two

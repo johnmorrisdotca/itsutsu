@@ -13,11 +13,10 @@ export type KeptRecordStar = { memberId: string; isBuddy: boolean };
 /**
  * THE STAR BESIDE EACH NAME ON THE HONORS ROLL, keyed by the record's slug.
  *
- * The owner, 2026-10-01, on that roll: "have no way to add some members... ALL
- * members should be addable." Chibi and Kyokosan are member rows marked as kept
- * records, and the buddy list took only people, so neither could be kept. A
- * reader with no account is offered nothing, as everywhere a star is offered.
- * Two reads for the whole roll: the rows by name, and the reader's list.
+ * Chibi and Kyokosan are member rows marked as kept records, and the buddy list
+ * took only people, so neither could be kept. A reader with no account is
+ * offered nothing, as everywhere a star is offered. Two reads for the whole
+ * roll: the rows by name, and the reader's list.
  */
 export async function keptRecordStars(reader: Pick<Reader, "hasAccount" | "memberId">): Promise<Map<string, KeptRecordStar>> {
   const stars = new Map<string, KeptRecordStar>();

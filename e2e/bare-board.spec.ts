@@ -66,9 +66,7 @@ test.describe("just the board", () => {
   });
 
   /*
-   * A game being played: what stays is what it takes to play. The owner, on a live
-   * board: "we don't need Icons and Comments etc when it's just the board...
-   * the board should be centered and almost all you see."
+   * A game being played: what stays is what it takes to play.
    */
   test("on a live game, leaves the board, centred, whose turn it is, and nothing else", async ({ page, request }) => {
     const made = await request.post("/api/games/live", { data: { size: 9 } });
@@ -103,11 +101,8 @@ test.describe("just the board", () => {
   });
 
   /*
-   * A finished game, read as just the board, is a modal: the board, the
-   * one-line scrubber under it, a Close, and Esc. The owner, on a finished game:
-   * "a board that is still very busy… We don't need the header and applause
-   * and chat probably. Maybe a nice simple scrubber with controls at the
-   * bottom in this modal mode. and ESC key should take us out."
+   * A finished game, read as just the board, is a modal: the board, the one-line
+   * scrubber under it, a Close, and Esc.
    */
   test("on a finished game, is a modal of the board and a scrubber, and Esc leaves it", async ({ page }) => {
     await page.goto("/games/gomoku/play");
@@ -183,10 +178,9 @@ test.describe("just the board", () => {
   }
 
   /*
-   * A finished puzzle opened on its own (⤢) fits the window. The owner,
-   * 2026-09-29, on a finished Solitaire at a desk: "is so big we see
-   * scrollbars in desktop". Its square board took the window's width and ran
-   * past the bottom; the whole window must fit with nothing to scroll.
+   * A finished puzzle opened on its own (⤢) fits the window. Its square board
+   * took the window's width and ran past the bottom; the whole window must fit
+   * with nothing to scroll.
    */
   test("a finished puzzle opened on its own fits a desk's window with nothing to scroll", async ({ page }) => {
     await page.setViewportSize({ width: 1280, height: 800 });
@@ -237,12 +231,9 @@ test.describe("just the board", () => {
 });
 
 /*
- * EVERY GAME OFFERS JUST THE BOARD. The owner, 2026-09-28: "we also have the
- * standing rule that all games should offer the standalone modal option/mode
- * where it's in a modal with just bare minimum stuff (like scrubber) and a few
- * buttons." Opened from the switch beside the board's size, on a phone and on
- * a laptop, with what plays each board still there, and left both ways: Close
- * and Esc.
+ * EVERY GAME OFFERS JUST THE BOARD. Opened from the switch beside the board's
+ * size, on a phone and on a laptop, with what plays each board still there, and
+ * left both ways: Close and Esc.
  */
 const PLAYS = [
   {
@@ -354,10 +345,7 @@ for (const viewport of [{ width: 390, height: 844 }, { width: 1280, height: 800 
 }
 
 /*
- * NO MODAL SCROLLS ON A DESK, AND NONE HAS A DEAD HALF. The owner, 2026-09-29, on
- * a board opened on its own: "is so big we see scrollbars in desktop. It
- * should probably be slightly less." And at Tenka's just the board: "notice in
- * Modal mode it also doesn't even make sense to have the empty space."
+ * NO MODAL SCROLLS ON A DESK, AND NONE HAS A DEAD HALF.
  *
  * Every play there is, opened as a reader opens it and then read as just the
  * board, at a laptop's window and a big monitor's: the modal fits the window

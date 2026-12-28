@@ -125,12 +125,11 @@ export function BoardPreview({
   return (
     <figure className="flex flex-col items-center gap-2" data-testid="board-preview">
       {/*
-        SMALLER ON A PHONE. At 22rem the preview is most of a 390-pixel screen
-        on its own, and this page has a board, an opponent, the rules, a
-        handicap and a press to fit above the fold. The owner, 2026-09-21: "ideally,
-        one viewport/screen should be all the info, when collapsed." It is
-        still the real board, drawn from the real settings — just at a size
-        that leaves room for the rest of the screen it is on.
+        SMALLER ON A PHONE. At 22rem the preview is most of a 390-pixel screen on
+        its own, and this page has a board, an opponent, the rules, a handicap and a
+        press to fit above the fold. It is still the real board, drawn from the real
+        settings — just at a size that leaves room for the rest of the screen it is
+        on.
       */}
       <div className={SET_UP_PREVIEW_BOX} aria-hidden="true">
         <Board

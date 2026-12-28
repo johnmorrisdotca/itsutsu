@@ -15,7 +15,7 @@ test("a Gomoji board offers the board colour picker, and its Gomoku style marks 
   await page.goto(`/games/${PUZZLE_SLUGS.gomoji}/play?size=5&level=easy&seed=${seed}`);
   await ready(page, "puzzle-play");
 
-  // Neither the board's letters nor the keys can be selected as text (the owner, 2026-09-26).
+  // Neither the board's letters nor the keys can be selected as text.
   await expect(page.getByTestId("puzzle-grid")).toHaveCSS("user-select", "none");
   await expect(page.getByTestId("word-keyboard")).toHaveCSS("user-select", "none");
 
@@ -53,10 +53,8 @@ test("a Gomoji board offers the board colour picker, and its Gomoku style marks 
 });
 
 /**
- * AND BOTH ARE CHOSEN AT SET-UP. The owner, 2026-09-26: "Why is the preview board
- * not red??? where is the Reversi / Gomoku / Tiles options in our Options…?
- * also board isn't red when playing either." The colour and the style picked
- * on the set-up screen draw the preview at once and open the game in them.
+ * AND BOTH ARE CHOSEN AT SET-UP. The colour and the style picked on the set-up
+ * screen draw the preview at once and open the game in them.
  */
 test("the colour and the style chosen at set-up draw the preview and open the game in them", async ({ page }) => {
   await page.goto(`/games/${PUZZLE_SLUGS.gomoji}/new`);

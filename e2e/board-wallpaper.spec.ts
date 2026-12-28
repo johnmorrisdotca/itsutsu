@@ -13,9 +13,7 @@ import { PUZZLE_DISPLAY } from "../src/lib/puzzles/puzzles.constants";
 import { freshPuzzleSeed, ready } from "./support";
 
 /**
- * EVERY GAME'S WALLPAPER, NOT ONLY A BOARD GAME'S. The owner, 2026-09-29, on a
- * finished Solitaire: "where is the option to see the Desktop / Mobile image
- * of the game?"
+ * EVERY GAME'S WALLPAPER, NOT ONLY A BOARD GAME'S.
  *
  * A board game draws every position from its moves (`game-mosaic.spec.ts`).
  * Every other game offers its finished board, taken from the page as it is

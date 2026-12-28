@@ -7,10 +7,8 @@ import { readyMark, useHydrated } from "@/lib/ui/hydrated";
 
 /**
  * A ROW'S LESSER ACTIONS, BEHIND ONE SMALL "⋯" BUTTON. The players list keeps
- * buddy and ignore here (`RowMore`), and My games keeps Resign here (the owner,
- * 2026-09-26: "Resignation and any other button should be in a Settings
- * menu"), so a row's plain-sight button is what the reader came for and the
- * rest are a press away.
+ * buddy and ignore here (`RowMore`), and My games keeps Resign here, so a row's
+ * plain-sight button is what the reader came for and the rest are a press away.
  *
  * A DISCLOSURE, BUILT ON THE BROWSER'S OWN POPOVER. The button names what it
  * opens and whose it is, says whether it is open (`aria-expanded`) and points at

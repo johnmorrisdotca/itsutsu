@@ -7,11 +7,10 @@ import { pointsFor } from "../src/lib/puzzles/puzzlePoints";
 import { freshPuzzleSeed, ready } from "./support";
 
 /**
- * A PUZZLE'S LEADERBOARD, ON ITS OWN PAGE, AS PUZZLEMADNESS HAS THEM. The owner,
- * 2026-09-24: "I want leaderboards, which we have... but these are so prominent
- * and easy to read." A solve puts its solver on the all-time and monthly boards
- * of that puzzle with the points `pointsFor` gives it; a stranger is shown the
- * shut state, as every ladder shows one.
+ * A PUZZLE'S LEADERBOARD, ON ITS OWN PAGE, AS PUZZLEMADNESS HAS THEM. A solve
+ * puts its solver on the all-time and monthly boards of that puzzle with the
+ * points `pointsFor` gives it; a stranger is shown the shut state, as every
+ * ladder shows one.
  */
 const AT = `/games/${PUZZLE_SLUGS.numberPlace}`;
 

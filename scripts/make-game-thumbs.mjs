@@ -5,12 +5,11 @@
  *                                           `pnpm screenshots:games`
  *   public/art/games/thumbs/<variant>.jpg    140×140, cut from it here
  *
- * The owner, on /play: "it's all just text. very ugly and hard to scan. no
- * icons or images." The boards exist — one per game, required by the New Game
- * Gate — and were simply not used in any list. A list cannot use the full
- * ones: forty boards at fifty kilobytes each is two megabytes to draw forty
- * squares forty pixels wide, on a site whose standing rule tonight is that
- * nothing may cost it extra money.
+ * The boards exist — one per game, required by the New Game Gate — and were
+ * simply not used in any list. A list cannot use the full ones: forty boards at
+ * fifty kilobytes each is two megabytes to draw forty squares forty pixels
+ * wide, on a site whose standing rule tonight is that nothing may cost it extra
+ * money.
  *
  * CUT ONCE, HERE, INTO STATIC FILES — rather than handed to next/image. The
  * optimiser is a metered, revalidating step (its own docs say a longer

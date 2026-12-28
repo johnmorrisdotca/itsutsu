@@ -22,12 +22,10 @@ import type { KeptBase } from "./setUp.types";
 /**
  * THE SET-UP SCREEN'S ADDRESS, BOTH WAYS.
  *
- * The owner: "We need Memory when viewing Gaming pages... a refresh loses the Checkers
- * selections..." The screen now writes every choice into its address and starts
- * from it. The property that rests on is the round trip: the choices written and
- * read back are the choices made. A choice left out of the address is one that
- * silence has to give back, so leaving out defaults is tested as hard as writing
- * the rest.
+ * The screen now writes every choice into its address and starts from it. The property
+ * that rests on is the round trip: the choices written and read back are the choices
+ * made. A choice left out of the address is one that silence has to give back, so
+ * leaving out defaults is tested as hard as writing the rest.
  */
 
 const DEFAULTS = { size: 15, moveTimeMs: null };

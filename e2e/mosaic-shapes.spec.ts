@@ -44,7 +44,7 @@ test("on a wide screen the picture starts landscape at 1920×1080's shape, and t
   // 211 moves are more than one picture holds, so the choice of which is offered.
   await expect(dialog.getByTestId("mosaic-pick-spread")).toBeChecked();
 
-  // Headed as ours, with its name and the game's (the owner, 2026-09-26), and the picture above what changes it.
+  // Headed as ours, with its name and the game's, and the picture above what changes it.
   await expect(dialog.getByTestId("mosaic-masthead")).toContainText("Game wallpaper");
   await expect(dialog.getByTestId("mosaic-game-name")).toContainText("AlphaGo");
   const pictureBottom = (await picture.boundingBox())!;

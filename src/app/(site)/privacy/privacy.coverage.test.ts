@@ -241,9 +241,9 @@ describe("removal is described as the control it is", () => {
 });
 
 /*
- * WHAT CHANGES FOR A CHILD IS WRITTEN WHERE A PARENT READS IT (PRIV-03). The owner:
- * "as long as you document the restrictions". Each rule in childRules.ts has
- * its sentence in the Children section, and each sentence a rule behind it.
+ * WHAT CHANGES FOR A CHILD IS WRITTEN WHERE A PARENT READS IT (PRIV-03). Each rule
+ * in childRules.ts has its sentence in the Children section, and each sentence a
+ * rule behind it.
  */
 describe("the Children section says what changes for a member under 13", () => {
   const children = () => {

@@ -53,13 +53,12 @@ export function BareBoard({
   }, [bare, say]);
 
   /*
-   * Esc leaves, as it leaves every modal. The owner: "ESC key should take us out."
-   * Only the top layer closes on one press: a result card, a toast or an open
-   * dialog over the board takes the Esc, and the next one leaves. Which
-   * listener hears the key first depends on the order they were added, so this
-   * one looks after every listener has had it, and leaves only if none of them
-   * claimed it; a native dialog closes itself after the key, so it is asked
-   * about while the key is still down.
+   * Esc leaves, as it leaves every modal. Only the top layer closes on one press:
+   * a result card, a toast or an open dialog over the board takes the Esc, and the
+   * next one leaves. Which listener hears the key first depends on the order they
+   * were added, so this one looks after every listener has had it, and leaves only
+   * if none of them claimed it; a native dialog closes itself after the key, so it
+   * is asked about while the key is still down.
    */
   useEffect(() => {
     if (!bare) return;

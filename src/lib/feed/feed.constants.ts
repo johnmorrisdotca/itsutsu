@@ -36,10 +36,9 @@ export const FEED_KINDS = {
   credited: "credited",
   /**
    * IP, Itsutsu Points, won in one day: games won or drawn, close losses, and
-   * puzzles solved. The owner, 2026-09-26: "We show people earning their XP but no
-   * mention of IP anywhere… start making IP earnings part of our Feeds." A line
-   * of its own rather than a word added to the XP line, because a day can win
-   * IP after its XP allowance is spent, and a folded line would lose it.
+   * puzzles solved. A line of its own rather than a word added to the XP line,
+   * because a day can win IP after its XP allowance is spent, and a folded line
+   * would lose it.
    */
   ip: "ip",
   /** A level reached, on the day the total crossed it. */

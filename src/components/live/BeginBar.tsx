@@ -174,8 +174,7 @@ export function BeginBar({
       <div className="flex sm:w-72">
         {/*
           The button says what it does: it continues, to the page that states
-          the game. The owner: "it's not Start the Game... button should be
-          'Continue'". Where somebody is already waiting at exactly this game it
+          the game. Where somebody is already waiting at exactly this game it
           says whose seat it continues to, because that is a different act.
         */}
         {/*

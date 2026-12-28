@@ -107,11 +107,9 @@ function directoryRow(
       <span className="flex items-center gap-2">
         <RecencyMark recency={actions.recency(entry)} say={say} />
         {/*
-          No picture before the name. It was drawn on this tab alone, and only
-          for members who had signed in with one, so the names did not line up
-          with each other or with any other tab. The owner: "no point in showing the
-          icon before the name, as you don't do it anywhere else in the entire
-          Players section tabs. so be consistent."
+          No picture before the name. It was drawn on this tab alone, and only for
+          members who had signed in with one, so the names did not line up with each
+          other or with any other tab.
         */}
         {entry.name.trim() !== "" ? (
           /*
@@ -137,8 +135,7 @@ function directoryRow(
         {/*
           New for two weeks, as a mark on the name rather than a word in the
           Joined column: the word made that column 138 pixels for a date that
-          needs 75, and the table had to fit the site's one width. The owner: "New
-          can go next to a name or be an icon on the name."
+          needs 75, and the table had to fit the site's one width.
         */}
         {entry.isNew ? (
           <span

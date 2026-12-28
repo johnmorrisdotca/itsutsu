@@ -6,12 +6,9 @@ import { SUGOROKU_KIND_LIST } from "../party/sugoroku/sugoroku.constants";
 import { isRuleVariant, type GameKey } from "./gameKeys";
 
 /**
- * THE OPEN-SOURCE PACKAGES A GAME HERE RUNS ON. The owner, 2026-09-30: "we might
- * want to say the open source package we are using when using a game like the
- * kyuubu ... very low key ... then we know what version is being used too."
- * So a game's footer and rules page name its package and the version this
- * build carries, read from the site's own package.json, which pins each one
- * exactly; a version is never typed twice.
+ * THE OPEN-SOURCE PACKAGES A GAME HERE RUNS ON. A game's footer and rules page
+ * name its package and the version this build carries, read from the site's own
+ * package.json, which pins each one exactly; a version is never typed twice.
  */
 export type OpenSourcePackage = "narabe" | "kyuubu" | "kotoba" | "kumimoji" | "toranpu" | "domino" | "hitotsu" | "tenka" | "korokoro" | "tsunagi" | "jarajara" | "suido" | "sugoroku" | "kazu" | "meikyuu" | "tobiishi" | "gunjin" | "jirai" | "karakuri" | "houseki" | "chizu" | "hata" | "kuni" | "jisho";
 

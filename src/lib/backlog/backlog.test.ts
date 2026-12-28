@@ -50,7 +50,7 @@ function item(over: Partial<BacklogItem> & { id: string }): BacklogItem {
     // Unclaimed unless a case says otherwise, which is how a real open row arrives.
     claimedBy: null,
     claimedAt: null,
-    askedBy: "John",
+    askedBy: "Mika",
     createdAt: "2026-09-01T00:00:00.000Z",
     movedAt: "2026-09-01T00:00:00.000Z",
     ...over,
@@ -58,7 +58,7 @@ function item(over: Partial<BacklogItem> & { id: string }): BacklogItem {
 }
 
 function draft(over: Partial<BacklogDraft> = {}): BacklogDraft {
-  return { title: "A remembered board skin", detail: "", kind: BACKLOG_KINDS.feature, askedBy: "John", ...over };
+  return { title: "A remembered board skin", detail: "", kind: BACKLOG_KINDS.feature, askedBy: "Mika", ...over };
 }
 
 describe("keys", () => {
@@ -97,22 +97,22 @@ describe("what counts as a real request", () => {
   });
 
   it("trims and collapses what it stores, and derives the key from the trimmed title", () => {
-    const clean = normalizeDraft(draft({ title: "  A   remembered   skin ", detail: "  why  ", askedBy: " John " }));
+    const clean = normalizeDraft(draft({ title: "  A   remembered   skin ", detail: "  why  ", askedBy: " Mika " }));
     expect(clean.title).toBe("A remembered skin");
     expect(clean.detail).toBe("why");
-    expect(clean.askedBy).toBe("John");
+    expect(clean.askedBy).toBe("Mika");
     expect(clean.key).toBe("a-remembered-skin");
   });
 });
 
 describe("revising what a row says", () => {
   it("keeps what the revision is silent about and takes what it says", () => {
-    const before = item({ id: "a", detail: "why", askedBy: "John" });
+    const before = item({ id: "a", detail: "why", askedBy: "Mika" });
     expect(revisedDraft(before, { title: "A clearer title for it" })).toEqual({
       title: "A clearer title for it",
       detail: "why",
       kind: BACKLOG_KINDS.feature,
-      askedBy: "John",
+      askedBy: "Mika",
     });
   });
 
@@ -176,7 +176,7 @@ describe("whether there is anything to change at all", () => {
       title: "A request that says something",
       detail: "Why it is wanted.",
       kind: BACKLOG_KINDS.fix,
-      askedBy: "John",
+      askedBy: "Mika",
       priority: "high",
       effort: "small",
     };
@@ -241,8 +241,8 @@ describe("moving between statuses", () => {
   });
 
   it("returns a new item and leaves the old one exactly as it was", () => {
-    const before = item({ id: "a", status: BACKLOG_STATUSES.inProgress, claimedBy: "John", claimedAt: "2026-09-01T00:00:00.000Z" });
-    const after = moveTo(before, BACKLOG_STATUSES.open, "John", new Date("2026-09-08T12:00:00.000Z"));
+    const before = item({ id: "a", status: BACKLOG_STATUSES.inProgress, claimedBy: "Mika", claimedAt: "2026-09-01T00:00:00.000Z" });
+    const after = moveTo(before, BACKLOG_STATUSES.open, "Mika", new Date("2026-09-08T12:00:00.000Z"));
     expect(after).not.toBeNull();
     expect(after?.status).toBe("open");
     expect(after?.movedAt).toBe("2026-09-08T12:00:00.000Z");
@@ -251,9 +251,9 @@ describe("moving between statuses", () => {
   });
 
   it("refuses an illegal move rather than performing it quietly", () => {
-    expect(moveTo(item({ id: "a", status: BACKLOG_STATUSES.open }), BACKLOG_STATUSES.done, "John")).toBeNull();
+    expect(moveTo(item({ id: "a", status: BACKLOG_STATUSES.open }), BACKLOG_STATUSES.done, "Mika")).toBeNull();
     // Not even from in progress — see the "done is the release tool's" block above.
-    expect(moveTo(item({ id: "a", status: BACKLOG_STATUSES.inProgress }), BACKLOG_STATUSES.done, "John")).toBeNull();
+    expect(moveTo(item({ id: "a", status: BACKLOG_STATUSES.inProgress }), BACKLOG_STATUSES.done, "Mika")).toBeNull();
   });
 
   it("counts open and in progress as still wanting something", () => {
@@ -275,7 +275,7 @@ describe("reading the board", () => {
       status: BACKLOG_STATUSES.inProgress,
       createdAt: "2026-09-02T00:00:00.000Z",
       movedAt: "2026-09-03T00:00:00.000Z",
-      claimedBy: "John",
+      claimedBy: "Mika",
       claimedAt: "2026-09-03T00:00:00.000Z",
     }),
     item({

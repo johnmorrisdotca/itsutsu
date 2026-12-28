@@ -6,11 +6,10 @@ import { removeXpMembers, seedXpMember, type SeededXpMember } from "./xpMembers"
 /**
  * THE MEMBERS LIST SHOWS WHAT EACH PERSON HAS EARNED, AND SORTS BY IT.
  *
- * The owner, by name: "I love our leaderboard that have your win loss tie record
- * should also show your experience points and site level." The level is the
- * badge beside a name; the total is the XP column. This drives both the way a
- * reader does — reads the row, presses the heading, follows the number — and
- * asserts only about rows it seeded or about properties true of any rows.
+ * The level is the badge beside a name; the total is the XP column. This drives
+ * both the way a reader does — reads the row, presses the heading, follows the
+ * number — and asserts only about rows it seeded or about properties true of any
+ * rows.
  *
  * ─────────────────────────────────────────────────────────────────────────
  * IT BRINGS ITS OWN WORLD, INCLUDING THE ANSWER FOR NONE

@@ -14,11 +14,9 @@ import type { FinishedSolve } from "./puzzleSolves";
 
 /**
  * A PUZZLE'S RECORD: every solve of it kept here, by everybody, newest first or
- * fastest first, narrowed by who, what size and level, and which month. The owner,
- * 2026-09-26, on a puzzle's standings: "No way to view played games.. clicking
- * a name takes us to profile and no links to the Game Played History viewer."
- * This is that viewer for a puzzle, and what every time and every points
- * figure on a puzzle's boards leads into.
+ * fastest first, narrowed by who, what size and level, and which month. This is
+ * that viewer for a puzzle, and what every time and every points figure on a
+ * puzzle's boards leads into.
  *
  * One read for the page, one count, and — when a member is named — one more
  * for which of their solves the points board counted. Nothing per row.

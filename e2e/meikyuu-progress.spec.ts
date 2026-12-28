@@ -10,9 +10,8 @@ import { memberContext, removeMember } from "./members";
 import { ready } from "./support";
 
 /**
- * FINISHING A SIZE. The owner, 2026-10-02: "are any levels locked? I like the small levels being all playable I think but
- * encouraging people to finish them all." Nothing is locked; what there is instead is how many of each size are solved,
- * on the set-up and the front door, and a mark and a line of cheer, never a window, when a size is whole.
+ * FINISHING A SIZE. Nothing is locked; what there is instead is how many of each size are solved, on the set-up and the
+ * front door, and a mark and a line of cheer, never a window, when a size is whole.
  *
  * Each case is a member of its own, made for it, with the solves it needs written to the database as the site writes them,
  * and taken away after (the solves too: a solve has no relation to its member, so nothing else would).

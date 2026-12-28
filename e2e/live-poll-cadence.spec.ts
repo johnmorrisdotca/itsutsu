@@ -8,11 +8,10 @@ import { gamesMade, namesPlayedUnder } from "./tidy";
 /**
  * HOW OFTEN AN OPEN BOARD ASKS THE SERVER, COUNTED RATHER THAN BELIEVED.
  *
- * The owner, 2026-09-15: "we have to stop doing things like that that will eat up
- * CPU time." A live board polled every two and a half seconds while it was
- * looked at, and every thirty while it was not, for an hour after the last
- * move. The cadence is held by a unit test (`pollCadence.test.ts`); this holds
- * what a real browser actually sends, which is the number the bill is made of.
+ * A live board polled every two and a half seconds while it was looked at, and
+ * every thirty while it was not, for an hour after the last move. The cadence is
+ * held by a unit test (`pollCadence.test.ts`); this holds what a real browser
+ * actually sends, which is the number the bill is made of.
  *
  * Time is the browser's own clock, installed and driven by the spec, so an
  * hour is an hour to the page and well under a minute to the runner.
@@ -267,10 +266,9 @@ test.describe("how often an open board asks the server", () => {
       await expect(page.getByRole("button", { name: "D6, White stone" })).toHaveCount(0);
 
       /*
-       * The reader comes back to "Are you still there?" — a seat holder left an
-       * hour is asked, as on every surface a person plays on (the owner, 2026-09-24:
-       * "All games should have that") — and "Still here" is the press that
-       * wakes the board: one ask, at once, with no clock moved.
+       * The reader comes back to "Are you still there?" — a seat holder left an hour
+       * is asked, as on every surface a person plays on — and "Still here" is the
+       * press that wakes the board: one ask, at once, with no clock moved.
        */
       await expect(page.getByTestId("idle-modal")).toBeVisible();
       await page.getByTestId("idle-confirm").click();

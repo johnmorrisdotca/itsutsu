@@ -3,12 +3,8 @@ import { expect, test } from "@playwright/test";
 /**
  * A game's own page is where the whole errand is done.
  *
- * The owner, standing on what was then /rules/connect-six: "Go to a game. Read the
- * rules. See who's played. See any games that were played. See who's the best
- * at that game. See the recent games played. See the last game played. Play
- * that game. Decide that this game isn't one I want to play, but the Variant
- * it mentions is." Every one of those was a thing the site could answer and
- * the page a game's name leads to could not.
+ * Every one of those was a thing the site could answer and the page a game's name
+ * leads to could not.
  *
  * THE FRONT DOOR IS /games/<slug> NOW. It was the rules page, and only because
  * that is where `GameName` sent everybody — a document doing a hub's job
@@ -170,11 +166,9 @@ test.describe("a game's page answers the whole errand", () => {
 /**
  * THE FRONT DOOR IS OPEN, AND THE PEOPLE BEHIND IT ARE NOT.
  *
- * The owner's rule: "strangers should be able to browse the site, the games, the
- * rules etc... they need to register to play." So a game's page, its rules and
- * its family are readable without an invite — and the ladder on that page is
- * members' names, their ratings and their records, which is the site's data
- * rather than its documentation.
+ * A game's page, its rules and its family are readable without an invite — and
+ * the ladder on that page is members' names, their ratings and their records,
+ * which is the site's data rather than its documentation.
  *
  * It matters more than it reads. `PlayerName` prints "Sakura S." and links to
  * /players/sakura-sample, so a member drawn for a stranger publishes a surname

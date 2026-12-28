@@ -22,9 +22,8 @@ import { BOT_NAME_COUNTRIES } from "@/lib/bots/botNames";
  * WHY A TAB AND NOT A SECTION OF THE MEMBERS LIST. They were in that list,
  * badged as robots, among the people — and they are a different kind of row to
  * an operator: there is nothing to shut, no name to take off, nobody to write
- * to. What an operator wants of one is whether it is being played and whether
- * it is winning, which is four facts the members list does not carry. The owner:
- * "A Bots tab is good to split up Members from Bots."
+ * to. What an operator wants of one is whether it is being played and whether it
+ * is winning, which is four facts the members list does not carry.
  *
  * THE KEPT RECORDS ARE NOT HERE, and that is a decision rather than an
  * oversight — `ADMIN_BOTS_COPY.keptRecordsNote` says so on the page, because

@@ -5,11 +5,9 @@ import { countText } from "@/lib/rating/figures";
 /**
  * THE JUSTIFICATION BESIDE A TOTAL THAT INCLUDES ANOTHER SITE'S CREDIT.
  *
- * The owner: "we will show filters, that show worldwide XP with a justification that
- * they have put in their time or mileage on other sites". So wherever a total
- * counts imported experience, a line under it says how much, for how many games,
- * and where — "Includes 1,008,863 XP for 14,606 games played on ItsYourTurn and
- * GoldToken."
+ * Wherever a total counts imported experience, a line under it says how much, for
+ * how many games, and where — "Includes 1,008,863 XP for 14,606 games played on
+ * ItsYourTurn and GoldToken."
  *
  * The text only, in the reader's language, with `{games}` left standing: the
  * count is drawn by `ImportedXpNote` as a figure counted on another site —

@@ -30,7 +30,7 @@ afterEach(() => {
   vi.unstubAllGlobals();
 });
 
-const stored = { key: "join_notice", value: "Beta — ask John", setBy: "operator@example.test", updatedAt: "2026-09-14T10:00:00.000Z" };
+const stored = { key: "join_notice", value: "Beta — ask the host", setBy: "operator@example.test", updatedAt: "2026-09-14T10:00:00.000Z" };
 
 describe("Sumilabu's settings, over the wire", () => {
   it("reads every setting with the project's settings token", async () => {

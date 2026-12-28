@@ -62,11 +62,10 @@ const tidyAway = gamesMade();
 /**
  * THE SET-UP SCREEN REMEMBERS WHAT WAS CHOSEN, IN ITS ADDRESS.
  *
- * The owner, with Checkers chosen on /games/new: "We need Memory when viewing Gaming
- * pages... a refresh loses the Checkers selections..." Every case here RELOADS,
- * goes Back or opens the address somewhere else, because each of those is the
- * errand being tested — the house rule against reloading is about not hiding a
- * client-state bug, and here the reload is the thing a reader did.
+ * Every case here RELOADS, goes Back or opens the address somewhere else, because
+ * each of those is the errand being tested — the house rule against reloading is
+ * about not hiding a client-state bug, and here the reload is the thing a reader
+ * did.
  *
  * Every choice is a click on the tile a reader clicks, after the hydration mark.
  * And every click is watched for what it must NOT do: ask the server. The address

@@ -21,12 +21,9 @@ export type RulesInModal = Pick<RulesPage, "title" | "kanji" | "object" | "board
 /**
  * THE RULES, OVER THE GAME BEING PLAYED, rather than a link away from it.
  *
- * The owner, 2026-09-25, in the middle of a puzzle: "if you're in a Game, pressing
- * the Rules shouldn't take you out of the game... A Modal of just the Rules???
- * a modified rules Modal where you don't show the Play button again". So on a
- * board — a game's or a puzzle's — Rules opens the same four parts as the
- * rules page, and nothing else: no picture, no Play, no ways elsewhere.
- * Closing it (×, Escape, or outside it) leaves the board exactly as it was.
+ * On a board — a game's or a puzzle's — Rules opens the same four parts as the
+ * rules page, and nothing else: no picture, no Play, no ways elsewhere. Closing it
+ * (×, Escape, or outside it) leaves the board exactly as it was.
  */
 export function RulesModal({ rules }: { rules: RulesInModal }) {
   const say = usePageTranslations();

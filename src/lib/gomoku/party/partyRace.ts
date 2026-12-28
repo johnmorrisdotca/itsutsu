@@ -11,14 +11,13 @@ import type { PartyRaceState, PartyStatus } from "./partyRace.types";
 /**
  * WHAT EVERY RACE TABLE ON ONE DEVICE SHARES, whichever race is on it.
  *
- * Chinese Checkers came first (the owner, 2026-09-28), and Halma for four followed
- * it the same day. Their boards differ and so do their seats, but a table of
- * friends racing for the far camp round one device is the same thing in both:
- * players named or numbered, a turn that goes round and passes over anybody
- * boxed in, a first to fill their far camp, and a game written down as its
- * seating and its moves so this browser can keep it. (Pair Go is a table too,
- * but not a race: its game is the engine's own, `pairGo.ts`.) That is here, once; each game's module
- * says only where its players sit and how its pieces move.
+ * Chinese Checkers came first, and Halma for four followed it the same day. Their boards differ and
+ * so do their seats, but a table of friends racing for the far camp round one device is the same
+ * thing in both: players named or numbered, a turn that goes round and passes over anybody boxed in,
+ * a first to fill their far camp, and a game written down as its seating and its moves so this
+ * browser can keep it. (Pair Go is a table too, but not a race: its game is the engine's own,
+ * `pairGo.ts`.) That is here, once; each game's module says only where its players sit and how its
+ * pieces move.
  */
 
 /** Where a game stands, compared through these rather than as strings. */

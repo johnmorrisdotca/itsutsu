@@ -8,14 +8,12 @@ import { ready } from "./support";
 /**
  * THE NUMBERS FAMILY IS ON THE SET-UP SCREEN, AND THE SCREEN TURNS TO IT.
  *
- * The owner, 2026-09-24, on /games/new with seven family tiles and no Numbers:
- * "where tf is numbers games??? I didn't see them". The first answer opened
- * the puzzles as links and left the rest of the screen on the last board game,
- * with no picture: "There's an error because we don't have a Preview board for
- * the new games." So a puzzle is chosen here like a game — the heading names
- * it, its picture stands where the board did, its size and level replace the
- * opponent and Begin — and a board family takes the screen back to the game.
- * Every step is a press, as a reader makes it.
+ * The first answer opened the puzzles as links and left the rest of the screen
+ * on the last board game, with no picture: "There's an error because we don't
+ * have a Preview board for the new games." So a puzzle is chosen here like a
+ * game — the heading names it, its picture stands where the board did, its size
+ * and level replace the opponent and Begin — and a board family takes the
+ * screen back to the game. Every step is a press, as a reader makes it.
  */
 test("the set-up screen turns to a puzzle chosen from Numbers, and back to the game", async ({ page }) => {
   await page.goto("/games/new");
@@ -42,7 +40,6 @@ test("the set-up screen turns to a puzzle chosen from Numbers, and back to the g
   /*
    * THE PREVIEW IS A LIVE BOARD, like a game's: this puzzle, at the size
    * chosen, in the same box — so choosing Numbers moves nothing on the page.
-   * The owner: "Each image is supposed to change based on size and type."
    */
   const preview = page.getByTestId("set-up-puzzle-preview");
   await expect(preview).toHaveAttribute("data-kind", first!);

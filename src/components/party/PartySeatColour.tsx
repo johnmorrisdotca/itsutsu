@@ -14,22 +14,19 @@ import { marbleLabel } from "./partyWords";
 import { usePartyMarbles, usePartyTable } from "./partyMarbles";
 
 /**
- * THE COLOUR OF THE MARBLES OF WHOEVER IS TO PLAY. The owner, 2026-09-29: "allow
- * people to select their Marble colour when they lay their first move, or at
- * Options setup". At a table passed round one device, "whoever is holding it"
- * is whoever is to play, so the table offers each place its own colour on its
- * turn — before its first move, or any turn after — and never anybody else's.
+ * THE COLOUR OF THE MARBLES OF WHOEVER IS TO PLAY. At a table passed round one
+ * device, "whoever is holding it" is whoever is to play, so the table offers
+ * each place its own colour on its turn — before its first move, or any turn
+ * after — and never anybody else's.
  *
- * ONE SMALL CONTROL, NOT A PANEL. The owner, the same day, at Tenka on a desk: "I
- * don't think we need some stuff like the Colour picker once the game has
- * started." The colour is a set-up choice (`SeatColourButton`) that is
- * sometimes changed mid-game, so during play it is the place's own marble and
- * "Change colour" — pressed, the one picker every game uses opens over the
- * page beneath it, and closes on a choice, a press outside it, or Esc (which
- * then leaves just the board open, if it is). Its first circle is the place's
- * own table marble; it refuses a colour another place has, one too like
- * another place's marbles, or one whose letter another marble already carries
- * (`tableColourRefusal`).
+ * ONE SMALL CONTROL, NOT A PANEL. The colour is a set-up choice
+ * (`SeatColourButton`) that is sometimes changed mid-game, so during play it is
+ * the place's own marble and "Change colour" — pressed, the one picker every game
+ * uses opens over the page beneath it, and closes on a choice, a press outside
+ * it, or Esc (which then leaves just the board open, if it is). Its first circle
+ * is the place's own table marble; it refuses a colour another place has, one too
+ * like another place's marbles, or one whose letter another marble already
+ * carries (`tableColourRefusal`).
  */
 export function PartySeatColour({
   seat,

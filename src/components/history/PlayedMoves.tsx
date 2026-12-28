@@ -12,11 +12,10 @@ import { SELECTABLE } from "@/components/ui/ui.constants";
 /**
  * The moves of a game, in order — the 棋譜 itself.
  *
- * The owner asked for this twice: "WHERE ARE THE GAMES PLAYED WHEN VIEWING A GAME???
- * where is the game history???" A practice game against yourself has listed its
- * moves all along, and the two places a REAL game is read — a match being
- * played, and a finished one — showed a board and a count and nothing else. The
- * one mode nobody plays seriously was the only one that said what had happened.
+ * A practice game against yourself has listed its moves all along, and the two
+ * places a REAL game is read — a match being played, and a finished one — showed a
+ * board and a count and nothing else. The one mode nobody plays seriously was the
+ * only one that said what had happened.
  *
  * Read-only, and separate from `game/MoveHistory` on purpose rather than by
  * accident. That one belongs to a practice session: it offers to jump, to undo,

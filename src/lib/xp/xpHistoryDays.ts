@@ -6,12 +6,10 @@ import type { XpHistoryDay, XpLedgerRow } from "./xpHistory.types";
 /**
  * A PLAYER'S XP HISTORY, BY DAY — THE PURE HALF.
  *
- * The owner, 2026-09-14, on his own player page: "there is NO indication how I got my
- * XP. where is the XP history!!!!!" The ledger was already readable — `/me`'s XP
- * tab has drawn it since XP-09 — but only to its owner, one award per line, with
- * nothing saying how a day went or where the total stood. This is what turns a
- * page of that ledger into a history: days, each day's total, and the running
- * total beside every award.
+ * The ledger was already readable — `/me`'s XP tab has drawn it since XP-09 — but
+ * only to its owner, one award per line, with nothing saying how a day went or where
+ * the total stood. This is what turns a page of that ledger into a history: days,
+ * each day's total, and the running total beside every award.
  *
  * Pure and database-free, like `xpHistory.ts` beside it, so the arithmetic is
  * tested as arithmetic. `playerXpHistory.ts` is the read that feeds it.

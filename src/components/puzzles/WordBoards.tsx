@@ -21,11 +21,10 @@ import type { LookAt } from "./useGuessLook";
  * the play areas' heavy borders dividing them, as a Twist Five board's
  * heavier lines divide its quarters.
  *
- * A Futago used to draw two whole boards side by side, each eight or more
- * squares wide for a five-letter word, so on a phone its squares were fifteen
- * pixels and its letters spilled out of them. The owner, 2026-09-28: "our [two-word
- * Gomoji] is bad. So small. It's hard to see". On one board of the words'
- * own width its squares are twice the size, and both words are in view.
+ * A Futago used to draw two whole boards side by side, each eight or more squares
+ * wide for a five-letter word, so on a phone its squares were fifteen pixels and
+ * its letters spilled out of them. On one board of the words' own width its squares
+ * are twice the size, and both words are in view.
  *
  * Every guess is written on every word's part until its word is found; that
  * part then keeps the guesses that found it, stops taking the row being typed,

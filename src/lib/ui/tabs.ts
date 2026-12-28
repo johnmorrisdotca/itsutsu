@@ -33,7 +33,7 @@ export type Tab = {
   /**
    * How many things are behind the tab, drawn as a badge, where that is worth
    * knowing before opening it: My games' Going, Completed, Pass and play and
-   * Puzzles (the owner, 2026-09-25: "the counts are too subtle").
+   * Puzzles.
    */
   count?: number;
   /**

@@ -83,13 +83,10 @@ export async function PuzzleFastest({ kind, title, whole = false }: { kind: Puzz
 }
 
 /**
- * THE TABLE: a group per size and level, its fastest solves ranked under it
- * in columns — rank, player, time, the guesses a word took, the points, and
- * the way into the replay. The owner, 2026-09-26, on Gomoji's standings: "put the
- * times in a column perhaps. and guesses in another column. more tabular.
- * Also the points they got for that game would be good. Also, I can't view
- * the games that were played!" Every puzzle's table is this one, so they all
- * read alike; the guesses column is drawn only for a word.
+ * THE TABLE: a group per size and level, its fastest solves ranked under it in
+ * columns — rank, player, time, the guesses a word took, the points, and the way
+ * into the replay. Every puzzle's table is this one, so they all read alike; the
+ * guesses column is drawn only for a word.
  *
  * NOTHING ON IT IS A DEAD END (the owner, the same day: "No way to view played
  * games"). A time opens that solve (`SolveTime`), and so do its points and its
@@ -158,12 +155,12 @@ export function FastestTable({
     );
   }
   /*
-   * FITS THE COLUMN IT IS IN, not the screen. On a desktop the front door puts
-   * this in a side column under 300px wide, where six columns overran it: names
-   * broke over two lines and Replay fell off the edge (the owner, 2026-09-26, "renders
-   * badly in Desktop"). So the table asks its own width (`@container`): narrow, it
-   * drops Replay — the time and the points already open the same solve — and
-   * tightens its spacing; wide, as on the standings page, it has all six.
+   * FITS THE COLUMN IT IS IN, not the screen. On a desktop the front door puts this in
+   * a side column under 300px wide, where six columns overran it: names broke over two
+   * lines and Replay fell off the edge. So the table asks its own width
+   * (`@container`): narrow, it drops Replay — the time and the points already open the
+   * same solve — and tightens its spacing; wide, as on the standings page, it has all
+   * six.
    */
   const cell = "py-1 pr-2 @sm:pr-3";
   const replay = "hidden @sm:table-cell";
@@ -237,7 +234,7 @@ export function FastestTable({
                       <td className={`${cell} text-right whitespace-nowrap`}>
                         <SolveTime kind={kind} solveId={solve.id} elapsedMs={solve.elapsedMs} mine={mine} testId="puzzle-fastest-time" />
                       </td>
-                      {/* A word's time says half of how it went; the guesses it needed say the rest (the owner: "like 3/6 guesses"). */}
+                      {/* A word's time says half of how it went; the guesses it needed say the rest. */}
                       {words ? (
                         <td className={`${cell} text-right text-muted tabular-nums whitespace-nowrap`} data-testid="puzzle-fastest-guesses">
                           {solve.guesses === null ? "–" : guessesText(solve.guesses)}

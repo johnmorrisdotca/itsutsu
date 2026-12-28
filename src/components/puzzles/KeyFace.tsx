@@ -12,11 +12,9 @@ const KNOWN_COUNT =
   "pointer-events-none absolute -top-0.5 left-full ml-0.5 flex h-3 min-w-3 items-center justify-center rounded-full border border-current px-0.5 text-[0.55rem] leading-none font-bold normal-case";
 
 /**
- * WHAT A LETTER KEY SAYS: its letter, and — when the guesses so far prove the
- * word holds it twice or more (`knownCounts`) — how many, as a small
- * superscript on the letter's top right. The owner, 2026-09-26, on a solved PRIOR:
- * "A Keyboard where a Letter was used twice should show the (2) count
- * superscript badge on the Letter R."
+ * WHAT A LETTER KEY SAYS: its letter, and — when the guesses so far prove the word
+ * holds it twice or more (`knownCounts`) — how many, as a small superscript on the
+ * letter's top right.
  *
  * On the letter rather than the key's corner, because the corner is where the
  * row being typed puts its own count (`WORD_KEY_COUNT`): the two say different

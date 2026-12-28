@@ -22,15 +22,12 @@ const NONE = "none";
 /**
  * A HANDICAP, SETTLED BEFORE THE GAME EXISTS.
  *
- * The owner's words, and the one thing this screen had no answer for: "you're
- * playing someone who's not very strong — you want to, in the settings page,
- * give yourself a handicap to help them out." The engine has had handicaps
- * since early on — `rulesFor` in `rules/handicap.ts` lays one over the
- * variant's spec for a single colour — and until now the only place a shared
- * game could touch one was a button beside a live board that could REMOVE a
- * handicap and never add one. So the feature existed, nobody could ask for it,
- * and the one control that mentioned it could only undo something that had no
- * way of being done.
+ * The engine has had handicaps since early on — `rulesFor` in
+ * `rules/handicap.ts` lays one over the variant's spec for a single colour —
+ * and until now the only place a shared game could touch one was a button
+ * beside a live board that could REMOVE a handicap and never add one. So the
+ * feature existed, nobody could ask for it, and the one control that mentioned
+ * it could only undo something that had no way of being done.
  *
  * It belongs here by definition: it is a rule of the game, it is a thing the
  * two players have to have agreed, and the whole point of this screen is that

@@ -5,9 +5,8 @@ import { IDLE_STOP_MS, POLL_FAST_MS, POLL_MS, POLL_RELIEF_FLOOR_MS, PRESENT_WITH
 import { pollEvery, pollInterval, waitingOnSomebodyHere } from "./pollCadence";
 
 /*
- * The owner, 2026-09-15: "we have to stop doing things like that that will eat up
- * CPU time." Every ask is a paid function call, so the numbers themselves are
- * held here, not only the choice between them.
+ * Every ask is a paid function call, so the numbers themselves are held here, not
+ * only the choice between them.
  */
 describe("how often a live board asks what has happened", () => {
   const every = POLL_MS;

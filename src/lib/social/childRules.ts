@@ -6,11 +6,8 @@ import { AGE_BANDS } from "./ageBand.constants";
  * WHAT CHANGES FOR A MEMBER UNDER 13 (PRIV-03), each rule one question asked
  * by the page and by the route that writes, never by a component alone.
  *
- * The owner, 2026-09-24: "When someone is under 13 you are always proposing
- * stricter rules… be more strict… by default, being more restrictive is the
- * correct but possibly inconvenient choice", and "as long as you document the
- * restrictions". So the stricter reading throughout, each written on the
- * privacy page and on the "Decisions to review: under 13" row:
+ * The stricter reading throughout, each written on the privacy page and on the
+ * "Decisions to review: under 13" row:
  *
  *  1. Nothing that says where they are: no city, country or bio is kept for a
  *     child (cleared when the band is set, refused after), and their local

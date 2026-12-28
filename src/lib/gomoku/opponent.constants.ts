@@ -421,8 +421,7 @@ export const TIER_SPECS: Record<BotTier, TierSpec> = {
    * She swings between exactly the two weights the other characters sit at —
    * Rafa's 0.3 and Ingrid's 2.4 — holding each for six turns. So a game against
    * her has a shape: she hounds you for a while, then goes quiet and answers
-   * everything, then comes back. John: "each move we don't know if they will do
-   * a string of attacks or defense".
+   * everything, then comes back.
    *
    * Runs and not a coin flip, and taken from the MOVE NUMBER rather than a die.
    * A player who flipped every turn would be noisy rather than unpredictable,
@@ -447,12 +446,10 @@ export const TIER_SPECS: Record<BotTier, TierSpec> = {
   /*
    * Mina Park: Razryad's strength, and defensive because she cannot yet plan.
    *
-   * John, on why a defensive player is often a beginner rather than a
-   * strategist: "sometimes kids are like that... very defensive because they
-   * are reacting and not planning". So her style is not a preference she chose
-   * — it is what is left when there is no plan. Razryad's knobs answer what is
-   * already on the board and nothing further ahead, and `defence: 2.0` points
-   * what little she sees at your threat rather than her own chance.
+   * Her style is not a preference she chose — it is what is left when there is
+   * no plan. Razryad's knobs answer what is already on the board and nothing
+   * further ahead, and `defence: 2.0` points what little she sees at your
+   * threat rather than her own chance.
    */
   minaPark: {
     depth: 1,

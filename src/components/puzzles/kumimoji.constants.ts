@@ -52,10 +52,8 @@ export const TILE_PICTURE_BOX = "relative aspect-square w-full overflow-hidden r
 export const TABLE_SQUARE = "absolute flex items-center justify-center outline-none focus-visible:bg-moss-soft/50";
 
 /**
- * THE BOARD UNDER THE TILES, ruled to the edge of the box at every pan and
- * zoom. The owner, 2026-09-26, on a table zoomed out past the tiles: "we want the
- * board to grow… we shouldn't see the white part in the background." So the
- * board's colour is the whole box, and its lines are one layer over it,
+ * THE BOARD UNDER THE TILES, ruled to the edge of the box at every pan and zoom.
+ * The board's colour is the whole box, and its lines are one layer over it,
  * repeated a tile apart and moved with the view (`tableRuling`).
  */
 export const TABLE_RULING = "pointer-events-none absolute inset-0";
@@ -85,12 +83,9 @@ export const HAND_TILE_PX = 40;
 export const PARTY_TRAY_ROOM = "pb-64 sm:pb-0";
 
 /**
- * THE PASS LAYER between two turns: a graded, see-through band over the
- * lower part of the table being looked at, carrying who to pass to and their
- * press. The owner, 2026-09-28: "we don't actually have to block out the user's
- * board. We would just put it in the background, probably slightly opaque,
- * graded… but it's still visible." Nothing in the game is secret; it marks
- * that the device has changed hands.
+ * THE PASS LAYER between two turns: a graded, see-through band over the lower
+ * part of the table being looked at, carrying who to pass to and their press.
+ * Nothing in the game is secret; it marks that the device has changed hands.
  */
 export const PARTY_PASS_LAYER =
   "pointer-events-none absolute inset-x-0 top-1/4 bottom-0 flex flex-col items-center justify-end gap-3 rounded-b-xl bg-linear-to-b from-transparent via-ivory/80 to-ivory/95 px-4 pt-10 pb-4 text-center";

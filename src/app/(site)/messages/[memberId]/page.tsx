@@ -24,9 +24,9 @@ export async function generateMetadata() {
 export const dynamic = "force-dynamic";
 
 /**
- * A CONVERSATION WITH ONE MEMBER, off the board (the owner, 2026-09-08). The
- * thread oldest first, and the line to write in under it. Everything about who
- * may write and what is shown is `messages.ts`'s — the ignore list in full.
+ * A CONVERSATION WITH ONE MEMBER, off the board. The thread oldest first, and
+ * the line to write in under it. Everything about who may write and what is
+ * shown is `messages.ts`'s — the ignore list in full.
  */
 export default async function MessagesPage({ params }: PageProps<"/messages/[memberId]">) {
   const say = await currentTranslations();

@@ -265,7 +265,7 @@ test.describe("stating a game before it is written", () => {
      * chose — `matchSeat` compares the whole game — and the button already
      * names who is waiting. The page after it printed both a third time, and
      * made the two routes whose rules a reader never chooses three presses
-     * long. The owner: "no game or process should take 3 screens/clicks."
+     * long.
      *
      * The doorstep is still where a seat is read COLD, from the waiting room:
      * that is `open-seat-standing.spec.ts`, and it still has its screen.

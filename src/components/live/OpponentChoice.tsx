@@ -142,9 +142,7 @@ export function OpponentChoice({
            * — where "post the seat for anyone" is chosen and drawn, first,
            * above the lists — counted as unanswered and every run opened:
            * thirteen full-width tiles of people and programs on a screen whose
-           * question was already answered. The owner, 2026-09-21: "one viewport
-           * should be all the info, when collapsed… I don't like the user
-           * scrolling to the bottom a lot to have to click next or play."
+           * question was already answered.
            *
            * It does not weaken the rule the fold was built on. That rule is
            * that a fold must not hide a question nobody has answered, and the
@@ -157,14 +155,11 @@ export function OpponentChoice({
           /*
            * THE PEOPLE YOU KNOW ARE OPEN WHILE NOBODY HAS BEEN CHOSEN.
            *
-           * The owner, 2026-09-21, after a count of the clicks: "If you know the
-           * person that saves you time and tells you something. no game or
-           * process should take 3 screens/clicks." Folding every run took the
-           * screen from four phone-fulls to under two, and it also made
-           * KNOWING somebody cost an extra press — open the list, then them,
-           * then Begin. That is backwards: a buddy list is short, it is the
-           * likeliest answer on the screen, and it is the one run whose
-           * length cannot run away with the page.
+           * Folding every run took the screen from four phone-fulls to under
+           * two, and it also made KNOWING somebody cost an extra press — open
+           * the list, then them, then Begin. That is backwards: a buddy list is
+           * short, it is the likeliest answer on the screen, and it is the one
+           * run whose length cannot run away with the page.
            *
            * Only while the answer is still the posted seat. Once somebody has
            * chosen a program or a person, every run folds to its summary and

@@ -1,9 +1,6 @@
 /**
  * THE ROW BEING TYPED, before Enter: a place for each letter and the one that
- * is waiting. The owner, 2026-09-25: "click a letter and replace with keyboard
- * selection if they haven't submitted yet… select the letter and delete keys
- * can clear it… spacebars would clear it too… the concept of focus, so that
- * we know we're on the first letter, or on the 3rd letter".
+ * is waiting.
  *
  * `at` is the place waiting for a letter, or `slots.length` once every place
  * after the last one typed is filled — past the end, where a letter typed does

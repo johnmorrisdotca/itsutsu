@@ -79,7 +79,7 @@ describe("what is not an id at all", () => {
   });
 
   it("refuses an address, which is the whole point of having these", () => {
-    expect(isMemberId("john@spxis.com")).toBe(false);
+    expect(isMemberId("operator@example.test")).toBe(false);
   });
 
   it("refuses a hyphen at either end, or two together", () => {

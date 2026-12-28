@@ -110,8 +110,7 @@ test.describe("the word puzzle", () => {
       await page.keyboard.type(puzzle.solution);
       await page.keyboard.press("Enter");
       await expect(page.getByTestId("puzzle-done")).toContainText("Solved");
-    // The game over, its board stays with its keyboard, and the scrubber replays it guess by guess (the owner: "the ability
-    // to see the keyboard even after the game… replay the words chosen, with the keyboard visible").
+    // The game over, its board stays with its keyboard, and the scrubber replays it guess by guess.
     const replay = page.getByTestId("word-replay");
     await expect(replay).toHaveAttribute("data-last", "2");
     await expect(replay.getByTestId("word-keyboard")).toBeVisible();
@@ -167,9 +166,7 @@ test.describe("the word puzzle", () => {
   });
 
   /*
-   * The owner, 2026-09-26, on a solved PRIOR: "A Keyboard where a Letter was used
-   * twice should show the (2) count superscript badge on the Letter R." Only
-   * what the marks on the board prove: a guess whose two copies of a letter
+   * Only what the marks on the board prove: a guess whose two copies of a letter
    * are both green or yellow, and then the word itself.
    */
   test.describe("on a phone, a letter the guesses prove is in the word twice", () => {
@@ -497,14 +494,14 @@ test.describe("the word puzzle", () => {
       await page.keyboard.press("Enter");
     }
     await expect(page.getByTestId("word-out")).toBeVisible();
-    // The answer is the biggest thing in that part of the screen (the owner, 2026-11-02: "it should be obvious what the word was"):
-    // a card of tiles, a letter each, written in capitals, with a fingertip's height at least and the card in view.
+    // The answer is the biggest thing in that part of the screen: a card of tiles, a letter each, written in capitals,
+    // with a fingertip's height at least and the card in view.
     await expect(page.getByTestId("word-was")).toHaveText(puzzle.solution, { ignoreCase: true });
     const card = page.getByTestId("word-out-card");
     await expect(card).toBeInViewport();
     expect((await page.getByTestId("word-was-word").locator("span").first().boundingBox())!.height).toBeGreaterThanOrEqual(44);
     expect(await page.getByTestId("word-was-word").locator("span").first().evaluate((tile) => parseFloat(getComputedStyle(tile).fontSize))).toBeGreaterThanOrEqual(24);
-    // The line says how many guesses there were (the owner, 2026-09-26: "Text is missing numbers").
+    // The line says how many guesses there were.
     await expect(card).toContainText(/Out of \d+ guesses/);
     await expect(card).toContainText("The word was");
     // A word not found still scores the letters it found, and says where it is kept.

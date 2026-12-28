@@ -3,12 +3,11 @@ import { expect, test } from "@playwright/test";
 import { ready } from "./support";
 
 /**
- * QUIET WHILE PLAYING (`PlayingNow`). The owner, 2026-09-30: "minimal distractions
- * [while playing] a game … For all games." While a game is being played the
- * site's sections, New game, the member's figures, the table's title and the
- * footer go; the wordmark, the account and the trail back stay. The set-up
- * before it and the finished table after it show everything, as every page
- * without a game on it does.
+ * QUIET WHILE PLAYING (`PlayingNow`). While a game is being played the site's
+ * sections, New game, the member's figures, the table's title and the footer go;
+ * the wordmark, the account and the trail back stay. The set-up before it and the
+ * finished table after it show everything, as every page without a game on it
+ * does.
  *
  * Driven on Dots and Boxes, a table kept in this browser, from its set-up by
  * pressing Start, as a table would. Nothing here writes to the database. The

@@ -18,11 +18,8 @@ import { SolveTime } from "./SolveTime";
 import type { PuzzleKind } from "@/lib/puzzles/puzzles.types";
 
 /**
- * TODAY'S WORDS, ONE BUTTON A LENGTH: "Today's 4", "Today's 5" — in kana
- * "Today's 3" as well. The owner, 2026-09-26: "I want a TODAYS 5, TODAYS 4, Todays
- * 3 sort of thing... so users can play N different times daily against their
- * friends. The text should be a button too, and perhaps we need a table to
- * nicely show the 3 buttons."
+ * TODAY'S WORDS, ONE BUTTON A LENGTH: "Today's 4", "Today's 5" — in kana "Today's
+ * 3" as well.
  *
  * A row a length, from the kind's own sizes (`dailyLengths`), so a new size
  * gets its button the day it ships. Each button is a link to that length's

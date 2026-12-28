@@ -101,7 +101,7 @@ export function ResultCard({ gameId, facts, names, headStart, xp, settling, rati
                 : ` · ${say(xp.level.reached ? "result.levelUp" : "result.nextLevel", { name: xp.level.name })}`}
             </p>
           ) : null}
-          {/* What the game did to both ratings at this game, +7 / −7 (the owner, 2026-09-25: "that 1600 thingy like +10, -10"). */}
+          {/* What the game did to both ratings at this game, +7 / −7. */}
           {rating !== null ? (
             <p className="font-mono text-xs font-semibold tabular-nums" data-testid="result-card-rating" data-mine={rating.mine}>
               {say("result.rating", { mine: signed(rating.mine), theirs: signed(rating.theirs) })}

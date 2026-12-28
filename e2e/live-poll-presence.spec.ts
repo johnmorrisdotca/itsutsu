@@ -9,12 +9,11 @@ import { gamesMade, namesPlayedUnder } from "./tidy";
 /**
  * TWO PEOPLE AT TWO PHONES, AND THE MOVE ARRIVING QUICKLY.
  *
- * The owner, 2026-09-26, playing a friend phone to phone: "Waiting 15 seconds is too
- * long." So a board asks every three seconds while the player it waits on has
- * been on the site in the last two minutes, and every fifteen otherwise
- * (`POLL_FAST_MS`, `PRESENT_WITHIN_MS`). The choice between them is held by
- * `pollCadence.test.ts`; this holds that it is REACHED — that presence travels
- * from a real page load, through the game's version, to the other board.
+ * A board asks every three seconds while the player it waits on has been on the site
+ * in the last two minutes, and every fifteen otherwise (`POLL_FAST_MS`,
+ * `PRESENT_WITHIN_MS`). The choice between them is held by `pollCadence.test.ts`;
+ * this holds that it is REACHED — that presence travels from a real page load,
+ * through the game's version, to the other board.
  *
  * TWO IDENTITIES, neither the operator: black is a member made for this file,
  * white is a browser that redeemed an invite the operator minted here, which

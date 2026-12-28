@@ -19,14 +19,10 @@ const EDGE = { black: "#22231f", white: "#fffef9" } as const;
 /**
  * HEX'S BORDER, AS A RING OF TILES ROUND THE RHOMBUS.
  *
- * The owner, 2026-09-22: "I have a better idea than drawing those lines. You would
- * actually just fill out an entire row of hexagons, dark or light and that
- * would simulate the same thing and actually eliminate those issues." The
- * bands were rectangles along the rhombus's edges, painted over the tiles,
- * and where black met white at a corner one lay on the other. So the border
- * is one more row of tiles above and below, in black, and one more column
- * either side, in white — the same tiles as the board, so nothing is painted
- * over anything.
+ * The bands were rectangles along the rhombus's edges, painted over the tiles, and
+ * where black met white at a corner one lay on the other. So the border is one
+ * more row of tiles above and below, in black, and one more column either side, in
+ * white — the same tiles as the board, so nothing is painted over anything.
  *
  * NO CORNER TILES. A real board splits each corner between the two colours,
  * because its two edges have to meet somewhere — but nothing here is in play
@@ -78,17 +74,16 @@ function RhombusBorder({ size }: { size: number }) {
  * this subtracted tan30° of the grid y — too much by 1/cos30°, which is
  * fifteen per cent of the shear.
  *
- * What fifteen per cent of a shear looks like is not a wonky corner. Every
- * cell on every hexagon board came out a regular hexagon put through a further
- * skew of about five degrees: vertices at 31°, 95° and 151° rather than 30°,
- * 90° and 150°, and three different edge lengths where a hexagon has one.
- * The owner, 2026-09-22: "HEXAGONS are slightly tilted in all our hex using
- * boards!" It shipped because nothing had ever looked at the SHAPE —
- * `hexagonFit.test.ts` checks where the lattice sits in its frame and how much
- * of it fills the wood, both of which were right. `latticeCells.test.ts` now
- * pushes these vertices back through the very transform the browser is given
- * and holds the result to six equal edges at six even angles, which is the
- * only claim a reader of the board is making.
+ * What fifteen per cent of a shear looks like is not a wonky corner. Every cell
+ * on every hexagon board came out a regular hexagon put through a further skew
+ * of about five degrees: vertices at 31°, 95° and 151° rather than 30°, 90° and
+ * 150°, and three different edge lengths where a hexagon has one. It shipped
+ * because nothing had ever looked at the SHAPE — `hexagonFit.test.ts` checks
+ * where the lattice sits in its frame and how much of it fills the wood, both
+ * of which were right. `latticeCells.test.ts` now pushes these vertices back
+ * through the very transform the browser is given and holds the result to six
+ * equal edges at six even angles, which is the only claim a reader of the board
+ * is making.
  *
  * Drawn a touch under full size so the strokes of neighbouring cells do not
  * fight: the gap between cells is what makes a honeycomb read as cells at all,
@@ -160,17 +155,14 @@ export function BoardLines({
   if (lattice !== null) {
     const { shape, board, transform } = lattice;
     /*
-     * ONE DRAWING FOR ALL THREE LATTICE BOARDS, since 2026-09-22. The owner, with
-     * the three side by side: "All three boards have ideally the same shape or
-     * movements yet they all look kind of different… can the rhombus look
-     * slightly different to look more like the centre image?" The centre
-     * image was the honeycomb, and its cells are what a board on this lattice
-     * IS: Hex's traditional board is a rhombus of hexagon cells (the triangle
-     * of lines it used to be drawn as is only the dual of that), and a star of
+     * ONE DRAWING FOR ALL THREE LATTICE BOARDS, since 2026-09-22. The centre
+     * image was the honeycomb, and its cells are what a board on this lattice IS:
+     * Hex's traditional board is a rhombus of hexagon cells (the triangle of
+     * lines it used to be drawn as is only the dual of that), and a star of
      * hexagon cells is what a Chinese Checkers board looks like with tiles
-     * instead of holes. So every playable cell is a filled hexagon, the
-     * sealed centre of the honeycomb is a hexagon of frame colour, and the
-     * wood beyond the shape carries the same outline faintly (`LatticeGround`).
+     * instead of holes. So every playable cell is a filled hexagon, the sealed
+     * centre of the honeycomb is a hexagon of frame colour, and the wood beyond
+     * the shape carries the same outline faintly (`LatticeGround`).
      *
      * Hex keeps the one thing that is its rules: a colour on each pair of
      * sides. Drawn as bands under the cells along the rhombus's edges, they

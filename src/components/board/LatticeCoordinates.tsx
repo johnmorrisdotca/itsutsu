@@ -23,9 +23,8 @@ import { borderTiles } from "./latticeBorder";
  * On Hex's black tiles the coordinate colour would vanish, so those take a
  * light one; everywhere else it is `theme.coordinate`, as on the strips.
  *
- * AND NEVER TALLER THAN THE ROW IT SITS ON. 0.65rem is 10.4px; on Hex at 19
- * the rows are 8.8px apart on a phone-sized board, so the labels ran into each
- * other. The owner, 2026-09-22: "19x19 hex board is so small the text is too big".
+ * AND NEVER TALLER THAN THE ROW IT SITS ON. 0.65rem is 10.4px; on Hex at 19 the
+ * rows are 8.8px apart on a phone-sized board, so the labels ran into each other.
  *
  * The ceiling is the row spacing, not a smaller fixed size, because the board
  * is responsive: the same label sits on an 8.8px row at 330px wide and a

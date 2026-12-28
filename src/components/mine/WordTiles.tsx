@@ -7,11 +7,8 @@ import { useTileDrag } from "./useTileDrag";
 import type { WordTilesProps } from "./words.types";
 
 /*
- * THE FOUR BOXES ARE THE HERO OF THE TAB, built like the screen a site shows
- * you a six-digit code on: big boxes, big type, the four of them filling the
- * width. The owner, with the old screen in front of him: "these are just regular
- * site boxes that look like buttons. It has to be prominent buttons like you
- * see in a website that is showing you a 6-digit password ... Big font."
+ * THE FOUR BOXES ARE THE HERO OF THE TAB, built like the screen a site shows you
+ * a six-digit code on: big boxes, big type, the four of them filling the width.
  *
  * One row of four from a tablet up, two by two on a phone. A word on the list
  * is five letters at most, so the type can be as large as the box allows.

@@ -177,11 +177,9 @@ export function BoardFrame({
        * drawn OUTSIDE the board's box, and the grid reserved nothing for it on
        * those two sides — the labels' gutter sat on the left and above, and on
        * a 390-pixel phone the frame's right edge ended two pixels from the
-       * glass while the left had twenty-six. The owner: "all these boards have
-       * proper padding on the left, but seemed to overflow and do not have the
-       * correct padding on the right". The padding is the frame's own width,
-       * so the board keeps every pixel the labels leave it and the frame stays
-       * on the page.
+       * glass while the left had twenty-six. The padding is the frame's own
+       * width, so the board keeps every pixel the labels leave it and the frame
+       * stays on the page.
        */
       className={`${PLAY_SURFACE} grid w-full`}
       style={{

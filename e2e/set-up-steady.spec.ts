@@ -5,12 +5,10 @@ import { openSetUpPage } from "./support";
 /**
  * THE SET-UP SCREEN DOES NOT MOVE WHEN SOMETHING ON IT IS CHOSEN.
  *
- * The owner, 2026-09-24, on /games/new: "We cannot have the heights change in Mobile
- * or Desktop. Note how the games in the family shift up and down based on the
- * content above and the Boards." Measured that day, a phone gave the chooser
- * twenty-one different heights across its families, games and boards, and a
- * desk seven — a family of four games, a game with one board, a caption that
- * wrapped and a puzzle's paragraph under its sizes each moved everything below.
+ * Measured that day, a phone gave the chooser twenty-one different heights across
+ * its families, games and boards, and a desk seven — a family of four games, a game
+ * with one board, a caption that wrapped and a puzzle's paragraph under its sizes
+ * each moved everything below.
  *
  * So this presses every family, and in each the first game and the last, and on
  * each game its first board and its last, at a phone's width, a tablet's and a

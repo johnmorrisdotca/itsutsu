@@ -10,12 +10,11 @@ import { gamesMade } from "./tidy";
 /**
  * SOMEBODY WHO CAME IN WITH AN INVITE CODE HAS A FULL ACCOUNT.
  *
- * The owner chose it: "give them a full account". Redeeming a code used to let a
- * browser in and nothing more — no member row, no address — so everybody he
- * invited could post a seat and nothing else: every challenge, computer game,
- * buddy, ignore, mark and saved board answered 401. Redeeming a code makes a
- * member now, the session carries its id, and everything a member does is keyed
- * by that id.
+ * Redeeming a code used to let a browser in and nothing more — no member row, no
+ * address — so everybody he invited could post a seat and nothing else: every
+ * challenge, computer game, buddy, ignore, mark and saved board answered 401.
+ * Redeeming a code makes a member now, the session carries its id, and
+ * everything a member does is keyed by that id.
  *
  * These specs drive it the way a person does, from the door: a code redeemed at
  * /join, a name chosen on the welcome, then the four things the old session could

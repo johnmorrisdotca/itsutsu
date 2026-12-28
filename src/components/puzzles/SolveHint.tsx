@@ -6,11 +6,11 @@ import { BUTTON_BASE, BUTTON_QUIET, ROOM_FOR_A_WORD } from "@/components/ui/ui.c
 import type { Hinting } from "./useHints";
 
 /**
- * The Hint press, at the other end of the row from Check and Show (the owner:
- * "LHS Check, Show, RHS Hint"). A hint puts one right cell in (`cellHint`).
- * Always drawn; when hints were not chosen it is disabled and says where they
- * are chosen. When they were, it says how many are used from the start, as
- * Check says how many are left, so the first press does not widen it.
+ * The Hint press, at the other end of the row from Check and Show. A hint puts
+ * one right cell in (`cellHint`). Always drawn; when hints were not chosen it
+ * is disabled and says where they are chosen. When they were, it says how many
+ * are used from the start, as Check says how many are left, so the first press
+ * does not widen it.
  */
 export function SolveHint({ hinting, onHint, disabled, racing, without }: { hinting: Hinting; onHint: () => void; disabled: boolean; racing: boolean; without?: string }) {
   // `without` is a puzzle with no hints to choose at all, saying why in its own words (a Suido level: `suido.constants.ts`).

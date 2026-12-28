@@ -5,10 +5,8 @@ import { payGameIp } from "./payGameIp";
 
 /**
  * PRICES EVERY FINISHED GAME THAT HAS NO IP YET: the games decided before IP
- * existed, and any that ended in the deploy window while the old code was
- * still live (AGENTS.md, "The deploy window drifts it"). The owner, 2026-09-25,
- * of games scoring nothing until now: "it's something we should've done from
- * the beginning".
+ * existed, and any that ended in the deploy window while the old code was still
+ * live (AGENTS.md, "The deploy window drifts it").
  *
  * IN PROCESS, ON THIS MACHINE, as every bulk job here is ("Bulk Play Runs Here,
  * Never Through the Site"): one replay a game, on your CPU, and one small

@@ -48,10 +48,8 @@ export const WIN_COVER_MARK = {
 } as const;
 
 /**
- * THE WIN'S TWO BEATS: the winning move lands and the board flashes, once,
- * then the cover comes up. The owner, 2026-09-29, on a Tsunagi solved with only a
- * line under the board to say so: "once the last (winning / completion) move
- * is played, we should 'flash' the screen or something, to indicate the win."
+ * THE WIN'S TWO BEATS: the winning move lands and the board flashes, once, then
+ * the cover comes up.
  *
  * One glow in and out, well under the three a second a photosensitive reader
  * can be hurt by. A reader who asks for less motion is shown no flash at all:

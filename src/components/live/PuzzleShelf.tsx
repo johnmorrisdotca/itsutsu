@@ -13,12 +13,9 @@ import { PickMark } from "./PickMark";
 /**
  * A FAMILY OF PUZZLES ON THE SET-UP SCREEN: its puzzles, one of them chosen.
  *
- * The owner, 2026-09-24, on this screen with no Numbers tile: "where tf is numbers
- * games??? I didn't see them". The first answer made each puzzle a link away
- * to its own set-up and left the rest of the screen as it was, so the heading
- * still named the last board game, the board preview vanished and Begin
- * offered to start a game nobody had chosen. The owner: "There's an error because
- * we don't have a Preview board for the new games."
+ * The first answer made each puzzle a link away to its own set-up and left the
+ * rest of the screen as it was, so the heading still named the last board game,
+ * the board preview vanished and Begin offered to start a game nobody had chosen.
  *
  * So a puzzle is chosen here the way a game is, a card with a mark, and the
  * screen turns to it: `SetUpGame` draws its picture, its size and level, and

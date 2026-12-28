@@ -6,11 +6,10 @@ import { decodeCells } from "../src/lib/puzzles/puzzleCode";
 import { freshPuzzleSeed, ready } from "./support";
 
 /**
- * COMPLETED, NARROWED TO A GAME OR A FAMILY. The owner, 2026-09-30: "Complete games
- * page should list everything together", then "Allow filters. For the game
- * type / family". This solves a Sudoku, narrows Completed to Sudoku by its
- * control, finds only Sudoku rows and the narrowing said in a chip, reloads
- * to the same list, then takes it off by the chip and is back to everything.
+ * COMPLETED, NARROWED TO A GAME OR A FAMILY. This solves a Sudoku, narrows
+ * Completed to Sudoku by its control, finds only Sudoku rows and the narrowing said
+ * in a chip, reloads to the same list, then takes it off by the chip and is back to
+ * everything.
  */
 test("Completed narrows to one game by its control, says so, and comes back", async ({ page }) => {
   const seed = freshPuzzleSeed();

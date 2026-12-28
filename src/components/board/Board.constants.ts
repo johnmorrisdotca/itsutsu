@@ -79,13 +79,11 @@ export const BOARD_THEMES = {
 } as const satisfies Record<string, BoardThemeTokens>;
 
 /**
- * THE FELT A REVERSI BOARD IS COVERED IN. The owner, 2026-09-25: "All Reversi
- * boards: Introduce a beautiful colour patch row, where you can choose from all
- * the known variant colours of green, blue, red". A Reversi board is not wood:
- * it is a flat of cloth ruled in black, green on the classic set and the
- * tournament table, and blue, red and black on the others. Drawn only for a
- * flipping game in the squares (`wearsFelt`); `wood` in `Appearance.felt` puts
- * such a game back on the reader's own board surface.
+ * THE FELT A REVERSI BOARD IS COVERED IN. A Reversi board is not wood: it is a
+ * flat of cloth ruled in black, green on the classic set and the tournament
+ * table, and blue, red and black on the others. Drawn only for a flipping game
+ * in the squares (`wearsFelt`); `wood` in `Appearance.felt` puts such a game
+ * back on the reader's own board surface.
  *
  * Every one is dark and ruled in black. A board in the squares prints its
  * letters and numbers outside the frame, on the page, so their ink is a mid
@@ -332,13 +330,9 @@ const LATTICE_TOP = (1 - HEX_LATTICE.height / HEX_LATTICE.width) / 2;
 /**
  * WHERE HEX'S BOARD SITS: the rhombus AND the ring of border tiles round it.
  *
- * The owner, 2026-09-22, on the black and white edges that were drawn as bands
- * along the rhombus: "I have a better idea than drawing those lines. You
- * would actually just fill out an entire row of hexagons, dark or light and
- * that would simulate the same thing and actually eliminate those issues."
- * So the border is one more row of tiles above and below (dark) and one more
- * column either side (light), in the same tiles as the board, and the fit
- * has to make room for them: the span is the array plus one cell each way.
+ * The border is one more row of tiles above and below (dark) and one more
+ * column either side (light), in the same tiles as the board, and the fit has
+ * to make room for them: the span is the array plus one cell each way.
  *
  * Computed from the size rather than quoted, since the extra cell is a
  * different fraction of every board. Across: a cell at column c of row r has
@@ -481,17 +475,14 @@ export const BOARD_ASPECTS: Record<BoardAspect, string> = {
  * The frame is a box-shadow SPREAD, so it is drawn OUTSIDE the board's box and
  * the strips sit in the space it spreads into. A strip padded by its own few
  * pixels therefore had none of them left: the labels came right up against the
- * wood, and on the thirteen board they touched it. The owner, 2026-09-22: "All
- * boards with the A/1 numbers on the side need 1 or 2 pixels of
- * margin/padding between the numbers as they can be touching."
+ * wood, and on the thirteen board they touched it.
  *
  * So the gap has to clear the frame FIRST and then leave the space. Written as
  * the frame's own width plus the gap, rather than as one number somebody has
  * added up, because the two move for different reasons.
  *
  * One pixel, not two: at two the letters along the top read as floating away
- * from the board. The owner, 2026-09-22: "regarding the top labels, they are too
- * far away and can come down a pixel or two."
+ * from the board.
  */
 export const COORDINATE_GAP = `calc(${BOARD_FRAME} + 1px)`;
 
@@ -519,9 +510,8 @@ export const MARK_STYLE: Record<
 /**
  * THE TURN GUIDE — see turnGuide.ts.
  *
- * How few legal moves a turn has before the board marks them and dims the
- * rest. The owner's own number: "when there's only 1 possible move, or two". Named,
- * so that nobody has to find a 2 in a component to change it.
+ * How few legal moves a turn has before the board marks them and dims the rest.
+ * Named, so that nobody has to find a 2 in a component to change it.
  */
 export const FEW_LEGAL_MOVES = 2;
 

@@ -103,11 +103,10 @@ describe("a record is shown one way", () => {
     /*
      * THE CHECK THAT MAKES THE REST OF THIS FILE WORTH HAVING, and it is new
      * because the old rules only ever guarded the four counts. Every page had
-     * dutifully used `RecordCells` and then built its own table around them —
-     * so the figures agreed and the COLUMNS did not. Five pages, four column
-     * orders, two spellings of the same three counts, and one of them a list
-     * of cards rather than a table at all. The owner: "Stats tables have to look
-     * the same… Make sure we show the same columns in all places."
+     * dutifully used `RecordCells` and then built its own table around them — so
+     * the figures agreed and the COLUMNS did not. Five pages, four column
+     * orders, two spellings of the same three counts, and one of them a list of
+     * cards rather than a table at all.
      *
      * So the headings and the cells may only be drawn by the component that
      * owns the whole table. A page wanting a record table asks for one; a page

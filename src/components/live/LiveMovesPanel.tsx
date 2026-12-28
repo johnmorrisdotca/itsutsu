@@ -9,8 +9,7 @@ import { LiveMoves } from "./LiveMoves";
 import { VisualMoves } from "./VisualMoves";
 
 /**
- * The live game's moves, in the panel beside the board. The owner, 2026-09-23:
- * "Why is Moves list below in a space when RHS has space for it?"
+ * The live game's moves, in the panel beside the board.
  *
  * The side column is drawn by the page, not by the board, so it reads the game
  * from the cache the board keeps: the same key `useLiveGame` polls, with no

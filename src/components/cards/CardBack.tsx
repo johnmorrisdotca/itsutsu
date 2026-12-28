@@ -61,15 +61,13 @@ function Medallion({ x, y, width }: { x: number; y: number; width: number }) {
 /**
  * THE BACK OF EVERY CARD: the Itsutsu mark, tiled.
  *
- * The owner, 2026-09-29: "backs of the cards are probably styliized to have the
- * itsutsu logos in a tiled beautiful pattern." The tile is the logo's own five
- * stones — dark, light, light, light, dark — laid in rows like brickwork, each
- * row half a motif and half a stone along from the last, so the stones pack
- * like a honeycomb, on a field of the brand's charcoal
- * inside an ivory rim. At the centre, on an ivory medallion, the 五つ of the
- * avatar with its stones under it, copied from the brand kit's paths. At a
- * phone's forty-odd pixels the stones read as a fine texture and the
- * medallion as a light square; at a desk every stone is a stone.
+ * The tile is the logo's own five stones — dark, light, light, light, dark —
+ * laid in rows like brickwork, each row half a motif and half a stone along
+ * from the last, so the stones pack like a honeycomb, on a field of the brand's
+ * charcoal inside an ivory rim. At the centre, on an ivory medallion, the 五つ of
+ * the avatar with its stones under it, copied from the brand kit's paths. At a
+ * phone's forty-odd pixels the stones read as a fine texture and the medallion
+ * as a light square; at a desk every stone is a stone.
  */
 export function CardBack({ field = "ink" }: { field?: CardBackField }) {
   const id = useId();

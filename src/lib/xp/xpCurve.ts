@@ -9,14 +9,13 @@
  * somebody rated well above you is worth more XP, which is the one place the
  * rating is READ (`xpUpset.ts`), and nothing ever writes one from the other.
  *
- * **The top is exactly 999,999 XP, and Level 100 is the last rung.** The owner: "you
- * need 999,999 to get to the top level". Every other cost ends in 0 or 5, which
- * reads as a number somebody chose — but that is this generator's rounding, not
- * his rule, and where the two disagree his number wins. So rounding lands the
- * table on 999,995 and LEVEL 100's OWN RUNG takes the last four: it costs
- * 61,404, the one cost here that does not end in 0 or 5. `xpForLevel(100)` is
- * 999,999, `xpLevelFor(999_998)` is 99, and there is no level 101 —
- * `xpForLevel` clamps at the top.
+ * **The top is exactly 999,999 XP, and Level 100 is the last rung.** Every other
+ * cost ends in 0 or 5, which reads as a number somebody chose — but that is this
+ * generator's rounding, not his rule, and where the two disagree his number wins. So
+ * rounding lands the table on 999,995 and LEVEL 100's OWN RUNG takes the last four:
+ * it costs 61,404, the one cost here that does not end in 0 or 5. `xpForLevel(100)`
+ * is 999,999, `xpLevelFor(999_998)` is 99, and there is no level 101 — `xpForLevel`
+ * clamps at the top.
  *
  * **Three parts, and each boundary is a step he named** — "need to get harder
  * after 10, 20 etc":

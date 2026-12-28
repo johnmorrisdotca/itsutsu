@@ -10,10 +10,9 @@ import { freshPuzzleSeed, ready } from "./support";
 /**
  * A CHECK ALLOWANCE IS SPENT, AND RUNS OUT, ON EVERY KIND OF PUZZLE.
  *
- * The owner, 2026-09-24: "they only get 3 CHECKS, or 1 CHECK... or unlimited CHECKS.
- * That should be an option." Chosen on the set-up screen and carried in the
- * address, so the same link is the same puzzle under the same allowance.
- * Running out takes Check away and leaves the puzzle going.
+ * Chosen on the set-up screen and carried in the address, so the same link is the
+ * same puzzle under the same allowance. Running out takes Check away and leaves the
+ * puzzle going.
  */
 // Every puzzle that offers help (`PuzzleSpec.helps`): a Gomoji answers each guess as it is made, and has no Check.
 // Not Mahjong (`checks: false`): nothing on its table can be wrong, only not yet taken, so it has no Check or Show; its Hint is driven in `mahjong.spec.ts`.

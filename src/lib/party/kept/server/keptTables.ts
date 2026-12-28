@@ -10,12 +10,7 @@ import { holderSeat, keptStatusOf } from "../keptReport";
 /*
  * A GAME PLAYED ON ONE DEVICE, FILED WITH THE SITE.
  *
- * The owner, 2026-09-30: "any games that I play that are card games or things like
- * that they don't seem to show up in my history with the other games like
- * Othello", then "Should contain all games ever… Even those that aren't
- * completed or just passed around", "we should be allowed to view, resume",
- * and "Sometimes the games are played off-line". A game on one device used to
- * be kept in that browser and nowhere else.
+ * A game on one device used to be kept in that browser and nowhere else.
  *
  * It is filed on the `PartyTable` rows a table on several devices uses — the
  * game written out whole in its own encoding, the seats, the winners — under

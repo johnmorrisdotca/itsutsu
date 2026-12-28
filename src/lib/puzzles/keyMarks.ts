@@ -42,9 +42,7 @@ export function splitLetterKeyMarks(guesses: readonly string[], words: readonly 
 }
 
 /**
- * Kana: by base (ぱ counts for the は key), green over orange over yellow over
- * grey. The owner, 2026-09-25: "I think the yellow CHI should also be yellow in the
- * keyboard."
+ * Kana: by base (ぱ counts for the は key), green over orange over yellow over grey.
  */
 const KANA_RANK: Record<KanaMark, number> = { hit: 4, near: 3, kin: 2, miss: 1 };
 
@@ -75,11 +73,10 @@ export function withHeadStart<Mark extends string>(known: ReadonlyMap<string, Ma
 }
 
 /**
- * How many times each letter is in the row being typed: its key is ringed at
- * one and carries a count at two or more. The owner, 2026-09-25: "add Count chips
- * on a letter when it is selected more than once." The row being typed only —
- * the guesses already sent are on the board, and the chip is about what is
- * being chosen now. A kana counts by its base, so ぱ and は are two of は.
+ * How many times each letter is in the row being typed: its key is ringed at one
+ * and carries a count at two or more. The row being typed only — the guesses
+ * already sent are on the board, and the chip is about what is being chosen now.
+ * A kana counts by its base, so ぱ and は are two of は.
  */
 export function typedCounts(slots: readonly string[], keyOf: (letter: string) => string = (letter) => letter): Map<string, number> {
   const counts = new Map<string, number>();
@@ -92,11 +89,9 @@ export function typedCounts(slots: readonly string[], keyOf: (letter: string) =>
 }
 
 /**
- * HOW MANY OF A LETTER THE WORD IS KNOWN TO HOLD, read off the marks the
- * board already shows and never off the hidden word, so a key says no more
- * than a player looking at the board could work out. The owner, 2026-09-26, on a
- * solved PRIOR: "A Keyboard where a Letter was used twice should show the (2)
- * count superscript badge on the Letter R."
+ * HOW MANY OF A LETTER THE WORD IS KNOWN TO HOLD, read off the marks the board
+ * already shows and never off the hidden word, so a key says no more than a
+ * player looking at the board could work out.
  *
  * Each copy of a letter marked in its place or in the word elsewhere is a
  * copy the word holds, because a guess's marks never give a letter more

@@ -366,10 +366,9 @@ export function GameStatus({ session }: { session: GameSession }) {
   return (
     /*
       ROOM FOR TWO NOTES WHETHER OR NOT THEY ARE THERE. The outlook and a
-      fatal-move note come and go as the record is stepped through, and every
-      time they did the record and its scrubber moved under the pointer. The owner,
-      2026-09-25: "Using the scrubber sucks when the content above the scrubber
-      changes height." The panel keeps the height two notes take.
+      fatal-move note come and go as the record is stepped through, and every time
+      they did the record and its scrubber moved under the pointer. The panel keeps
+      the height two notes take.
     */
     <section aria-live="polite" className="flex min-h-[14.5rem] flex-col gap-3" data-testid="game-status-panel">
       <div className="flex flex-col gap-1">

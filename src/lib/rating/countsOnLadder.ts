@@ -6,13 +6,12 @@ import { gameRatingRefusal } from "./rateable";
  * Whether the ladder counts this game: asked to be rated, and not refused by
  * the ladder's own rule.
  *
- * THE CONDITION EVERY ENDING APPLIES BEFORE `recordResult`, asked here and
- * nowhere else. Each of the four once wrote its own `!isHotSeat(row) &&
- * row.rated` in front of the writer — four copies of a rule, and not one of
- * them could see a handicap, so a handicap game moved both players' ratings
- * (the owner: "Fine don't"). They ask this now, `standings.coverage.test.ts` fails
- * any call to the writer that does not, and this asks `gameRatingRefusal`, so
- * the pages and the writers cannot drift.
+ * THE CONDITION EVERY ENDING APPLIES BEFORE `recordResult`, asked here and nowhere
+ * else. Each of the four once wrote its own `!isHotSeat(row) && row.rated` in
+ * front of the writer — four copies of a rule, and not one of them could see a
+ * handicap, so a handicap game moved both players' ratings. They ask this now,
+ * `standings.coverage.test.ts` fails any call to the writer that does not, and
+ * this asks `gameRatingRefusal`, so the pages and the writers cannot drift.
  *
  * That function answers null for an UNRATED game with no handicap, because a
  * friendly is not a refusal; so `rated` is checked here too, and a friendly

@@ -6,9 +6,9 @@ import { GAME_ADDED } from "../src/lib/catalogue/gameAdded.data";
 import { ready } from "./support";
 
 /**
- * THE SITE'S NEWS ON THE EVERYONE TAB (the owner, 2026-09-26): a game played for
- * the first time, a new leader, a top computer grade beaten, a first win or
- * loss, a new best time — and the day's new games in one line.
+ * THE SITE'S NEWS ON THE EVERYONE TAB: a game played for the first time, a new
+ * leader, a top computer grade beaten, a first win or loss, a new best time —
+ * and the day's new games in one line.
  *
  * THE AGE RULE, read the way a member meets it. The spec brings its own world:
  * two adults (Ann, Bo), a teenager (Tia) and a child (Kim), two finished games

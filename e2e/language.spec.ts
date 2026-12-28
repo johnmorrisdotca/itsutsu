@@ -143,8 +143,8 @@ test.describe("the language a reader chooses", () => {
 });
 
 /**
- * A member chooses their language once, and every device they sign in on
- * speaks it. The owner: "I think language is another cross device thing."
+ * A member chooses their language once, and every device they sign in on speaks
+ * it.
  *
  * EVERY CASE BRINGS ITS OWN MEMBER, and every "other device" is a browser
  * context of its own with its own sign-in, no language cookie and no `?lang=`

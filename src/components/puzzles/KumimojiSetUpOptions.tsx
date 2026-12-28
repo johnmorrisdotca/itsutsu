@@ -20,13 +20,12 @@ const LENGTH_WORDS: Record<KumimojiLength, PhraseKey> = { short: "pkumi.length.s
  * Each is a row of chips, as every choice on the set-up screen is, and each
  * writes into the address the set-up already builds (`puzzleQuery`).
  *
- * PLAYERS, one to eight (the owner, 2026-09-28: "pass and play with up to eight
- * players… we have to have the number of players as an option"). One is the
- * solo game, as it always was. More pass one device round (`KumimojiParty`),
- * and a bag must deal every hand and a round of draws (`partyFits`): a length
- * or set too small for the players is switched off here, with the reason, and
- * `gameLength` arrives already moved to the shortest that fits. The names are
- * typed on the play page, so this screen keeps one height whatever is chosen.
+ * PLAYERS, one to eight. One is the solo game, as it always was. More pass one
+ * device round (`KumimojiParty`), and a bag must deal every hand and a round of
+ * draws (`partyFits`): a length or set too small for the players is switched
+ * off here, with the reason, and `gameLength` arrives already moved to the
+ * shortest that fits. The names are typed on the play page, so this screen
+ * keeps one height whatever is chosen.
  */
 export function KumimojiSetUpOptions({
   size,
@@ -157,11 +156,10 @@ export function KumimojiSetUpOptions({
         ))}
       </div>
       {/*
-        DIAGONALS, chosen here or not at all (the owner, 2026-09-28: "we could
-        allow people to play diagonally… An option at startup is the right
-        choice"): every diagonal run of three or more tiles must be a word
-        too (`judgeGrid`). Off by default, and part of the game, as the
-        language is: the address, a kept game and a race all carry it.
+        DIAGONALS, chosen here or not at all: every diagonal run of three or
+        more tiles must be a word too (`judgeGrid`). Off by default, and part of
+        the game, as the language is: the address, a kept game and a race all
+        carry it.
       */}
       <div className="grid grid-cols-2 gap-1.5" role="radiogroup" aria-label={say("pkumi.opts.diagonalsAria")} data-testid="kumimoji-diagonals-choice">
         {[false, true].map((each) => (
@@ -180,10 +178,8 @@ export function KumimojiSetUpOptions({
         ))}
       </div>
       {/*
-        HELP, chosen here or not at all (the owner, 2026-09-28: "can only be
-        turned on as an option before you start the game"): the puzzles'
-        own hints switch, which a Kumimoji spends on arranging the hand
-        into a word (`help.ts`).
+        HELP, chosen here or not at all: the puzzles' own hints switch, which a
+        Kumimoji spends on arranging the hand into a word (`help.ts`).
       */}
       <div className="grid grid-cols-2 gap-1.5" role="radiogroup" aria-label={say("pkumi.opts.helpAria")} data-testid="kumimoji-help-choice">
         {[false, true].map((each) => (

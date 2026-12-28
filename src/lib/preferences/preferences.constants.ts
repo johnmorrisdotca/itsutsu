@@ -69,7 +69,6 @@ export const PREFERENCE_SPECS = {
 
   /*
    * The language the site speaks to this member, wherever they sign in.
-   * The owner: "I think language is another cross device thing."
    *
    * THE OPTIONS ARE THE LANGUAGES THE SITE CAN SPEAK, not the ones it knows
    * the name of. `OFFERED_LOCALES` is the list with a dictionary behind it,
@@ -149,13 +148,12 @@ export const PREFERENCE_SPECS = {
   /*
    * The same question as `moveConfirm`, asked only of games against a program.
    *
-   * The owner, 2026-09-22, playing the computer: "some users might want a real time
-   * experience." Preview earns its place against a person — a game played over
-   * days, where a misclick is final and the person opposite waits a day for the
-   * next chance. Against the computer the answer comes back in a second and a
-   * whole game is an evening; a confident player wants the stone to go down on
-   * the touch. So it is its own setting, switched from the board itself in
-   * those games, and a game against a person keeps whatever `moveConfirm` says.
+   * Preview earns its place against a person — a game played over days, where a
+   * misclick is final and the person opposite waits a day for the next chance.
+   * Against the computer the answer comes back in a second and a whole game is an
+   * evening; a confident player wants the stone to go down on the touch. So it is
+   * its own setting, switched from the board itself in those games, and a game
+   * against a person keeps whatever `moveConfirm` says.
    *
    * PREVIEW STAYS THE DEFAULT, so nobody's play changes without their asking;
    * the switch is one press away on every board where it applies.
@@ -184,9 +182,7 @@ export const PREFERENCE_SPECS = {
 
   /*
    * How a game's record writes its moves: ours, one a line, or two a line as
-   * ItsYourTurn and GoldToken print them. See `moveFormats.ts`. The owner,
-   * 2026-09-25: "a tertiary button that offers to display in all the known
-   * formats we support. and save to memory."
+   * ItsYourTurn and GoldToken print them. See `moveFormats.ts`.
    */
   moveFormat: { options: MOVE_FORMAT_CHOICES, fallback: "itsutsu" },
 
@@ -212,10 +208,8 @@ export const PREFERENCE_SPECS = {
   meikyuuInk: { options: INK_LIST, fallback: DEFAULT_LOOK.ink },
 
   /*
-   * How Tsunagi's marbles tell their pairs apart: by colour, or by a number on
-   * a plain stone. The owner, 2026-09-26: "allowing the user to play by connecting
-   * numbers or by connecting colors. All depends on what they prefer." The
-   * level is the same either way. Colours until chosen otherwise.
+   * How Tsunagi's marbles tell their pairs apart: by colour, or by a number on a
+   * plain stone. The level is the same either way. Colours until chosen otherwise.
    */
   tsunagiMarks: { options: ["colours", "numbers"] as const, fallback: "colours" },
 
@@ -228,11 +222,10 @@ export const PREFERENCE_SPECS = {
   tsunagiFill: { options: ["marbles", "lines"] as const, fallback: "marbles" },
 
   /*
-   * How a Tsunagi level with explosions is played: as made, softened (a boom
-   * in place of a blast, and half as often), or with none. The owner's row, filed
-   * from the explosions work: "a set-up option to soften or switch them off".
-   * A solve eased either way is kept as helped (`solveHelp.ts`): solved, no
-   * points, off the fastest tables — and with them off, it opens no block.
+   * How a Tsunagi level with explosions is played: as made, softened (a boom in
+   * place of a blast, and half as often), or with none. A solve eased either way
+   * is kept as helped (`solveHelp.ts`): solved, no points, off the fastest tables
+   * — and with them off, it opens no block.
    */
   tsunagiExplosions: { options: ["on", "soft", "off"] as const, fallback: "on" },
 
@@ -245,23 +238,18 @@ export const PREFERENCE_SPECS = {
   tsunagiCheats: { options: ["off", "allowed"] as const, fallback: "off" },
 
   /*
-   * Whether a finished game's list of moves is open or folded. The owner,
-   * 2026-09-25: "Moves might be collapsed or hidden naturally as some people
-   * might not want it." Open until somebody folds it; folded once, it stays
-   * folded on the next finished game, which is what "people might not want
-   * it" asks of it.
+   * Whether a finished game's list of moves is open or folded. Open until
+   * somebody folds it; folded once, it stays folded on the next finished game,
+   * which is what "people might not want it" asks of it.
    */
   movesShown: { options: ["open", "folded"], fallback: "open" },
 
   /*
    * Whether the OPERATOR sees the site's 1000 simulated test members in every
-   * list, board and count that reads `Member` rows. The owner, 2026-09-25: "In
-   * test mode, all the Test Users are available in all my scoreboards, etc.
-   * And this can also be seen in production... if I have my internal Test
-   * Mode turned on." Off for everybody until an admin turns it on, and even
-   * then it only ever changes what THAT admin sees — see
-   * `src/lib/testMode/testMode.ts`, the one function every surface reads it
-   * through, and `docs/plans/test-mode/README.md` for the whole design. Kept
+   * list, board and count that reads `Member` rows. Off for everybody until an
+   * admin turns it on, and even then it only ever changes what THAT admin sees
+   * — see `src/lib/testMode/testMode.ts`, the one function every surface reads
+   * it through, and `docs/plans/test-mode/README.md` for the whole design. Kept
    * in this registry rather than a store of its own for the same reason every
    * other per-account switch is: it has to follow the admin from device to
    * device, and a JSON column already does that for nothing.
@@ -269,10 +257,8 @@ export const PREFERENCE_SPECS = {
   testMode: { options: [true, false] as const, fallback: false },
 
   /*
-   * Which families this member keeps open on the Families tab of /games, one
-   * row a family. The owner, 2026-09-26: "Allow toggled families to have Memory and
-   * preserve on reload." See `familyFolds.ts` for why a key a family rather
-   * than one list.
+   * Which families this member keeps open on the Families tab of /games, one row a
+   * family. See `familyFolds.ts` for why a key a family rather than one list.
    */
   ...FAMILY_FOLD_SPECS,
 

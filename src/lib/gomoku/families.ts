@@ -78,11 +78,11 @@ export function boardGamesOf(family: GameFamily): RuleVariant[] {
 /**
  * THE MOST GAMES ONE SHELF SHOWS, its own and its guests together.
  *
- * The owner, 2026-09-22: "I want to have MAX 8 items per family". A shelf longer
- * than that is a third line of games on the set-up screen, and a list rather
- * than a choice. A game added to a full family, or a guest listed on one, fails
- * `variants.coverage.test.ts` — so the question "what could be merged or taken
- * out?" is asked the day the ninth arrives, not found on a screen later.
+ * A shelf longer than that is a third line of games on the set-up screen, and a
+ * list rather than a choice. A game added to a full family, or a guest listed on
+ * one, fails `variants.coverage.test.ts` — so the question "what could be merged
+ * or taken out?" is asked the day the ninth arrives, not found on a screen
+ * later.
  */
 export const FAMILY_MOST_GAMES = 8;
 

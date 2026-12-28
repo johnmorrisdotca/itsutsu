@@ -2,12 +2,12 @@
  * What a race is at a moment: each seat's state and, once both are settled,
  * who won. Pure, so the page, the routes and the tests read one answer.
  *
- * A seat is WAITING until its Start, SOLVING from then, FINISHED when a
- * right answer was handed in, and GIVEN UP when a sitting has run out with no
- * finish — decided when the race is read, never by a timer (the owner: "no server
- * calculations"). One sitting is `RACE_SITTING_MS`: the owner asked for a solve
- * "in one sitting", and two hours is longer than any puzzle here takes and
- * shorter than a race left open for a day.
+ * A seat is WAITING until its Start, SOLVING from then, FINISHED when a right
+ * answer was handed in, and GIVEN UP when a sitting has run out with no finish —
+ * decided when the race is read, never by a timer. One sitting is
+ * `RACE_SITTING_MS`: the owner asked for a solve "in one sitting", and two hours
+ * is longer than any puzzle here takes and shorter than a race left open for a
+ * day.
  *
  * The winner is the faster correct solve. One finish against a seat given up
  * is a win; two given up is nothing; a seat still waiting or solving means

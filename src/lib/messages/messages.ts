@@ -10,9 +10,8 @@ import { isIgnoring } from "@/lib/social/ignores";
 import { MESSAGE_TEXT_MAX, THREAD_SHOWN, type MessageRefusal } from "./messages.constants";
 
 /**
- * MESSAGES BETWEEN MEMBERS, off the board (the owner, 2026-09-08): the one place
- * direct messages are written or read, so the ignore list is applied in one
- * place and in full.
+ * MESSAGES BETWEEN MEMBERS, off the board: the one place direct messages are
+ * written or read, so the ignore list is applied in one place and in full.
  *
  * - A member somebody has ignored cannot write to them: `sendMessage` refuses,
  *   in words that say no more than "not from you".

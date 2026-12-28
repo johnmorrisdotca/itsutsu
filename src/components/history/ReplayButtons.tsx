@@ -11,10 +11,8 @@ import { REPLAY_BUTTONS, REPLAY_GLYPHS, REPLAY_STEP_MS } from "./replay.constant
  * FIRST, BACK, PLAY, FORWARD, LAST: the buttons under a scrubber, on one line
  * always — arrows for the four that step, Play in words (`REPLAY_GLYPHS`).
  *
- * The owner, 2026-09-24: "we might want a first and last and autoplay, if it can be
- * done elegantly." A finished game's replay had four of them and no Play; a
- * board on one screen had only the scrubber. Both draw this row now, so the two
- * cannot drift apart.
+ * A finished game's replay had four of them and no Play; a board on one screen had
+ * only the scrubber. Both draw this row now, so the two cannot drift apart.
  *
  * Play steps one position every `REPLAY_STEP_MS` on a timer in the browser. It
  * only moves the index, the way the scrubber does, so it asks the server

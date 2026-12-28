@@ -83,11 +83,10 @@ export default async function Home() {
           })}
         </p>
         {/*
-          THREE NUMBERS, the way Pente.org prints them (the owner, 2026-09-16) —
-          said as what they are: an early release, by invitation, so a small
-          count reads as a place not open yet rather than one people left.
-          People only, and the games number links to exactly those games; see
-          `siteNumbers.ts`.
+          THREE NUMBERS, the way Pente.org prints them — said as what they are:
+          an early release, by invitation, so a small count reads as a place not
+          open yet rather than one people left. People only, and the games
+          number links to exactly those games; see `siteNumbers.ts`.
         */}
         <p className="text-xs text-muted" data-testid="site-numbers">
           {say.rich("home.numbers", {

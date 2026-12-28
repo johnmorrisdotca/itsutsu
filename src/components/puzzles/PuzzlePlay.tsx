@@ -110,12 +110,11 @@ export function PuzzlePlay({ drawnFor, ...drawn }: PuzzlePlayProps) {
 /**
  * Solving a puzzle: the whole of it, in the browser.
  *
- * The puzzle is made here from the seed in the address (`generatePuzzle`),
- * with its answer, and never asked of a server. Each kind has a solve of its
- * own — a grid of numbers, a grid of stones, a grid of black and white — sharing the clock, the
- * handing-in and the card at the end (`solveShared.tsx`). Nothing polls,
- * nothing is timed on a server, and a stranger's solve costs the site
- * nothing at all (the owner: "should cost me nothing, no server calculations").
+ * The puzzle is made here from the seed in the address (`generatePuzzle`), with its answer, and
+ * never asked of a server. Each kind has a solve of its own — a grid of numbers, a grid of
+ * stones, a grid of black and white — sharing the clock, the handing-in and the card at the end
+ * (`solveShared.tsx`). Nothing polls, nothing is timed on a server, and a stranger's solve
+ * costs the site nothing at all.
  *
  * LOADED WITH `ssr: false` (`PuzzlePlayClient`), and that is what keeps the
  * promise: this component generates in render, and a server render of it

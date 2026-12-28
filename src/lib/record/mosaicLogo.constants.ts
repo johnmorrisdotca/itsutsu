@@ -1,11 +1,9 @@
 /**
- * THE WORDMARK ON THE PICTURE'S BAR. The owner, 2026-09-26, on the game as one
- * picture: "Itsutsu Game Viewer branding should be using my Logo, not some
- * random font and text." The picture is one SVG string, drawn with no request
- * and rasterised in the browser, so the logo is carried inside it rather than
- * linked: this is the body of the kit's `public/brand/itsutsu-wordmark-dark.svg`
- * (the light marks for a dark ground), copied exactly — `mosaicLogo.test.ts`
- * fails the day the two differ.
+ * THE WORDMARK ON THE PICTURE'S BAR. The picture is one SVG string, drawn with
+ * no request and rasterised in the browser, so the logo is carried inside it
+ * rather than linked: this is the body of the kit's
+ * `public/brand/itsutsu-wordmark-dark.svg` (the light marks for a dark ground),
+ * copied exactly — `mosaicLogo.test.ts` fails the day the two differ.
  */
 export const MOSAIC_WORDMARK = {
   width: 521.824,

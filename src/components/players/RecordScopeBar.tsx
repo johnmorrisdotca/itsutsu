@@ -9,14 +9,12 @@ import {
 } from "@/lib/rating/recordScope";
 
 /**
- * Which of somebody's playing the figures above are counting: ONE BOX,
- * "Include worldwide", ticked by default. Ticked counts the credit for games
- * played on other sites (the `everywhere` scope); unticked counts this site
- * only (`here`). The owner, 2026-09-26, on /players: "Bad design - we have tabs
- * below tabs... seems like Everywhere / Itsutsu Only under Everyone should
- * just be a checkbox filter called 'Include Worldwide'." It was two tabs, which
- * read as a second choice of view under the first; it is a switch over the
- * same list, like "Settled ratings" and "Seen lately" (`ToggleLink`).
+ * Which of somebody's playing the figures above are counting: ONE BOX, "Include
+ * worldwide", ticked by default. Ticked counts the credit for games played on
+ * other sites (the `everywhere` scope); unticked counts this site only
+ * (`here`). It was two tabs, which read as a second choice of view under the
+ * first; it is a switch over the same list, like "Settled ratings" and "Seen
+ * lately" (`ToggleLink`).
  *
  * Links rather than buttons, the same choice the directory's bar made for the
  * same reason: a narrowed page is an address somebody can send, and the page

@@ -46,13 +46,13 @@ export function useCubeZoom(): { zoom: number; set: (zoom: number) => void } {
 }
 
 /**
- * THE CUBE, ZOOMED INSIDE ITS BOARD. The owner, 2026-10-01: the cube is drawn at
- * one size, so let the player zoom it in and out, on the solve and the replay
- * alike. The board box keeps its size and the page does not move: the cube is
- * scaled inside the box and clipped by it. Pinch on a phone, Alt and the wheel
- * on a desk (a plain wheel and Ctrl turn rows and columns on the solve), and
- * + / − / reset buttons in the board's corner, which a keyboard reaches too.
- * Remembered per device in this browser.
+ * THE CUBE, ZOOMED INSIDE ITS BOARD. The cube is drawn at one size, so let the
+ * player zoom it in and out, on the solve and the replay alike. The board box
+ * keeps its size and the page does not move: the cube is scaled inside the box
+ * and clipped by it. Pinch on a phone, Alt and the wheel on a desk (a plain
+ * wheel and Ctrl turn rows and columns on the solve), and + / − / reset buttons
+ * in the board's corner, which a keyboard reaches too. Remembered per device in
+ * this browser.
  */
 export function CubeZoom({ children }: { children: ReactNode }) {
   const CUBE_COPY = cubeCopy(usePageTranslations().locale);

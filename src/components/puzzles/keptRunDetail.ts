@@ -16,11 +16,10 @@ export type KeptRunLike = Parameters<typeof keptRunAsked>[1] & { elapsedMs: numb
  * A KEPT RUN, NAMED BY WHAT IT IS: "3×3 · Easy · 1:23 so far", in the
  * reader's language.
  *
- * One line for My games' row (`MyPuzzleRuns`) and for the set-up screen's note
- * of the run the reader already has (`SetUpKept`), so the two can never
- * describe the same run differently. The owner, 2026-10-06, pressing Continue on a
- * Cube set-up after choosing a 2×2: "it starts with a 3x3 game." The button
- * said Continue and nothing about which; this is the which.
+ * One line for My games' row (`MyPuzzleRuns`) and for the set-up screen's note of
+ * the run the reader already has (`SetUpKept`), so the two can never describe the
+ * same run differently. The button said Continue and nothing about which; this is
+ * the which.
  */
 export function keptRunDetail(kind: PuzzleKind, run: KeptRunLike, say: Say): string {
   const asked = keptRunAsked(kind, run);

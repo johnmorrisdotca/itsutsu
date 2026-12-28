@@ -2,9 +2,9 @@ import type { VariantCopy } from "../../gomoku/variants.constants";
 import type { PuzzleSpec } from "../puzzles.types";
 
 /*
- * HACHINOSU'S SHARE OF THE PUZZLES' TABLES. One card: a language is a setting of a game, never a game of its own
- * (the owner, 2026-09-28), so English, French and German are the set-up's tiles and the puzzle's size. The name and the
- * look are the site's own, and the words are Kotoba's real dictionaries (`@johnmorrisdotca/kotoba`).
+ * HACHINOSU'S SHARE OF THE PUZZLES' TABLES. One card: a language is a setting of a game, never a game of its own, so
+ * English, French and German are the set-up's tiles and the puzzle's size. The name and the look are the site's own,
+ * and the words are Kotoba's real dictionaries (`@johnmorrisdotca/kotoba`).
  */
 
 export const HACHINOSU_SPEC: PuzzleSpec = {

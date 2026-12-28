@@ -21,12 +21,11 @@ import { SET_UP_SUMMARY } from "./picker.constants";
  * (`PuzzleBoardPreview`), and its size, level and Solve where the opponent,
  * the rules and Begin would be.
  *
- * The owner, 2026-09-24, with Numbers open on this screen: "There's an error
- * because we don't have a Preview board for the new games." The tile had
- * opened its puzzles as links and left the rest of the screen describing the
- * last board game, with no picture at all. A puzzle has no seats, clock or
- * opponent, so none of those are asked; the row of families stays, so a
- * press on a board family goes straight back to the game that was chosen.
+ * The tile had opened its puzzles as links and left the rest of the screen
+ * describing the last board game, with no picture at all. A puzzle has no
+ * seats, clock or opponent, so none of those are asked; the row of families
+ * stays, so a press on a board family goes straight back to the game that was
+ * chosen.
  */
 export function PuzzleHere({
   puzzle,

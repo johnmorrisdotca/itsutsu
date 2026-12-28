@@ -192,14 +192,12 @@ describe("a game on two shelves", () => {
 });
 
 /*
- * THE SET-UP SCREEN KEEPS ONE HEIGHT, AND THESE ARE THE TWO COUNTS IT IS
- * BUILT FOR. The owner, 2026-09-24: "We cannot have the heights change in Mobile or
- * Desktop… We need to plan for 4 boards with predictable height." The rows the
- * games' panel keeps (`PICK_GAMES_PANEL`) are counted for the largest shelf,
- * and the sizes' grid has four places. A ninth game on a shelf or a fifth size
- * would not break the screen — it would make it grow for that one game, which
- * is the fault this was built to end — so either fails here, where the fix is
- * a decision about the catalogue and not a pixel.
+ * THE SET-UP SCREEN KEEPS ONE HEIGHT, AND THESE ARE THE TWO COUNTS IT IS BUILT FOR.
+ * The rows the games' panel keeps (`PICK_GAMES_PANEL`) are counted for the largest
+ * shelf, and the sizes' grid has four places. A ninth game on a shelf or a fifth
+ * size would not break the screen — it would make it grow for that one game, which
+ * is the fault this was built to end — so either fails here, where the fix is a
+ * decision about the catalogue and not a pixel.
  */
 describe("what the set-up screen keeps room for", () => {
   it(`no family shows more than ${MOST_GAMES_ON_A_SHELF} games`, () => {

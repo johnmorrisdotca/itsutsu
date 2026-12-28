@@ -38,11 +38,9 @@ function helpWords(solve: MySolve, say: Say): string | null {
 }
 
 /**
- * ONE PUZZLE A MEMBER HAS SOLVED, with its score: a row of the Completed
- * tab's one list (`completed.ts`), among the games. The owner, 2026-09-25: "where
- * will the completed puzzles go… where are the scores?!" It says what it was
- * worth on the leaderboard, its time and the help it took, and opens the
- * puzzle as it ended.
+ * ONE PUZZLE A MEMBER HAS SOLVED, with its score: a row of the Completed tab's
+ * one list (`completed.ts`), among the games. It says what it was worth on the
+ * leaderboard, its time and the help it took, and opens the puzzle as it ended.
  */
 export async function PuzzleSolveRow({ solve, now }: { solve: MySolve; now: Date }) {
   const say = await currentTranslations();

@@ -87,12 +87,10 @@ export function SolveHeader({
       {help}
       </div>
       {/*
-        THE CLOCK ON THE LEFT, PAUSE ON THE RIGHT, and Pause always there. The owner,
-        2026-09-25: "Pause button and clock should swap, since button has fixed
-        size, and time doesn't." The button is one width for both words and is
-        drawn from the start, switched off until the clock runs, so nothing
-        beside it moves when the first entry starts the clock. Not in a race,
-        whose clock nothing here can stop.
+        THE CLOCK ON THE LEFT, PAUSE ON THE RIGHT, and Pause always there. The button
+        is one width for both words and is drawn from the start, switched off until
+        the clock runs, so nothing beside it moves when the first entry starts the
+        clock. Not in a race, whose clock nothing here can stop.
       */}
       <div className="flex items-center gap-2">
         {clock === "none" ? (

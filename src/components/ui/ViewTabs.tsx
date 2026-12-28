@@ -21,14 +21,12 @@ export type ViewTab = {
 /**
  * THE CHOICES THAT CHANGE WHAT A PAGE LISTS, drawn as tabs.
  *
- * The owner, 2026-09-25, looking at /xp and /players beside My games: "we are using
- * tabs vs buttons... should be tabs everywhere right?" The page's sections were
- * tabs (`Tabs`) and every choice inside them — Everyone, People, Computers;
- * Everywhere or Itsutsu only; Simple or In full; a game's kind; the open
- * seats' pace — was a row of dark pills, which read as buttons that DO
+ * The page's sections were tabs (`Tabs`) and every choice inside them — Everyone,
+ * People, Computers; Everywhere or Itsutsu only; Simple or In full; a game's kind;
+ * the open seats' pace — was a row of dark pills, which read as buttons that DO
  * something rather than a view being chosen. So they are tabs too: the same
- * underline under the open one, a step smaller than the page's own strip, so
- * a page's sections still read above the choices inside one.
+ * underline under the open one, a step smaller than the page's own strip, so a
+ * page's sections still read above the choices inside one.
  *
  * One component for every such row, links and buttons alike, and
  * `viewTabs.coverage.test.ts` fails the build on a new row of filled pills.
@@ -53,7 +51,7 @@ export function ViewTabs({
     <nav aria-label={label} data-testid={testId} className="flex min-w-0 flex-wrap items-end gap-x-1 border-b border-rule select-none">
       {lead === undefined ? null : <span className="self-center pr-1 text-xs text-muted">{lead}</span>}
       {items.map((item) => {
-        // A tab drawn as a button shows the hand as a link does (the owner, 2026-09-26: "some of the Sub-tabs have no pointer on hover.. BUG!!!").
+        // A tab drawn as a button shows the hand as a link does.
         const className = `${FOCUS_RING} -mb-px inline-flex cursor-pointer items-baseline gap-1.5 border-b-2 px-2.5 py-1 text-xs whitespace-nowrap transition-colors sm:text-sm ${
           item.current ? "border-ink font-semibold text-ink" : "border-transparent text-muted hover:border-rule-strong hover:text-ink-soft"
         } ${item.disabled ? "pointer-events-none opacity-30" : ""}`;

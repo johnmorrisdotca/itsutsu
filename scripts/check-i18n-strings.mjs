@@ -2,12 +2,11 @@
 /**
  * ENGLISH TYPED OUTSIDE THE PHRASE TABLE.
  *
- * The owner, 2026-10-06: "we should make sure all apps are EN/JP support." Every
- * word a member reads has to come from `messages/<language>/<topic>.json` through
- * next-intl, or from a table of copy per language that sits beside the data it
- * describes. This is what keeps that true: a new sentence typed straight into
- * a component fails the build, so the site cannot grow English faster than it
- * is translated. Ported from UmaKuma's `check-i18n-strings.mjs`, where it
+ * Every word a member reads has to come from `messages/<language>/<topic>.json`
+ * through next-intl, or from a table of copy per language that sits beside the
+ * data it describes. This is what keeps that true: a new sentence typed straight
+ * into a component fails the build, so the site cannot grow English faster than
+ * it is translated. Ported from UmaKuma's `check-i18n-strings.mjs`, where it
  * started with nothing pending.
  *
  * Itsutsu starts with a great deal pending, because the site was written in

@@ -6,11 +6,10 @@ import { EVERY_GAME_KEY, EVERY_KIND_KEY } from "./gameKeys";
 /**
  * THE NEW-GAMES GATE: every game says the day it arrived.
  *
- * The Everyone feed announces a day's new games (the owner, 2026-09-26: "post a
- * message when a new game is introduced to the site"), and it can only
- * announce a game that is dated. A game added without a date would arrive in
- * silence — the one game the line exists for — so a missing date fails the
- * build. The fix is one command, which reads the date from git:
+ * The Everyone feed announces a day's new games, and it can only announce a
+ * game that is dated. A game added without a date would arrive in silence — the
+ * one game the line exists for — so a missing date fails the build. The fix is
+ * one command, which reads the date from git:
  *
  *   pnpm games:added
  */

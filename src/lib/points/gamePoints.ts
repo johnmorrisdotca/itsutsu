@@ -95,11 +95,11 @@ export const GAME_POINTS_WEIGHT: Record<RuleVariant, Weight> = {
 };
 
 /**
- * THE MOST ANY GAME'S BASE CAN BE, and the most any one result can pay. The owner,
- * 2026-10-05: puzzles and games are priced on one scale, so a Go win on 19×19
- * (200), Canadian checkers (160), Halma on 16×16 (160) and Hex on 19×19 (160)
- * come down to 150, the ceiling of an ordinary puzzle, and an upset over a much
- * stronger player on a big board stops at 200 whatever the multipliers make it.
+ * THE MOST ANY GAME'S BASE CAN BE, and the most any one result can pay. Puzzles
+ * and games are priced on one scale, so a Go win on 19×19 (200), Canadian checkers
+ * (160), Halma on 16×16 (160) and Hex on 19×19 (160) come down to 150, the ceiling
+ * of an ordinary puzzle, and an upset over a much stronger player on a big board
+ * stops at 200 whatever the multipliers make it.
  */
 export const GAME_MAX_BASE = 150;
 export const RESULT_MOST = 200;

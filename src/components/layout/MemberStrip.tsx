@@ -11,11 +11,8 @@ import { StripGames, StripIp } from "./StripGames";
 /**
  * A MEMBER'S OWN FIGURES, ON ONE LINE UNDER THE MASTHEAD, EACH A LINK.
  *
- * The owner, 2026-09-24, beside UmaKuma's sub-header: "we should take advantage of
- * the area below the header and put a row of small data that can be used to
- * quick link to games, etc. and all the items should be links to other
- * places." What is waiting on them, their rated record, their level and their
- * experience, small and quiet on the right, the way UmaKuma shows its XP.
+ * What is waiting on them, their rated record, their level and their experience,
+ * small and quiet on the right, the way UmaKuma shows its XP.
  *
  * NOTHING NEW TO READ. The level and the total come off the member row every
  * page has already read (`memberRowFor` is cached per request), and the games

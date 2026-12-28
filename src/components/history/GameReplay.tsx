@@ -201,11 +201,10 @@ export function GameReplay({
     if (window.location.pathname !== next) window.history.replaceState(null, "", next);
   }, [basePath, index, timeline]);
   /*
-   * Move numbers on the stones: the reader's own board setting, and a press
-   * here changes that setting, kept on the account the way the practice
-   * board keeps it (`useSavedAppearance`). The owner, 2026-09-25: "Show move numbers
-   * needs memory, we lose it on refresh." It started off on every page, whatever
-   * the reader had chosen.
+   * Move numbers on the stones: the reader's own board setting, and a press here
+   * changes that setting, kept on the account the way the practice board keeps it
+   * (`useSavedAppearance`). It started off on every page, whatever the reader had
+   * chosen.
    */
   const [showNumbers, setShowNumbers] = useState(appearance.showMoveNumbers);
   useSavedAppearance({ ...appearance, showMoveNumbers: showNumbers }, savesToAccount);
@@ -281,11 +280,10 @@ export function GameReplay({
           />
         </div>
         {/*
-          Read as just the board, the side column goes and this comes instead:
-          the move it is at and the one-line scrubber, under the board, the same
-          width. The owner: "Maybe a nice simple scrubber with controls at the bottom
-          in this modal mode." Drawn only in that mode (`data-bare-only`), and
-          moved through the same `setIndex` as the one in the column.
+          Read as just the board, the side column goes and this comes instead: the
+          move it is at and the one-line scrubber, under the board, the same width.
+          Drawn only in that mode (`data-bare-only`), and moved through the same
+          `setIndex` as the one in the column.
         */}
         <div className="mx-auto mt-3 w-full max-w-[min(100%,38rem)]" data-bare-only data-bare-board>
           <p className="mb-1 text-sm text-muted">

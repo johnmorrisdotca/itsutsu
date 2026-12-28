@@ -39,11 +39,9 @@ export const dynamic = "force-dynamic";
 /**
  * The games somebody has going, on a page of their own.
  *
- * They used to be halfway down the lobby, under the sentence that starts a
- * game and the board of open seats and the room — a page that did four jobs
- * and grew a section every time somebody played. The owner, with several games on
- * the go: "IYT does this — you play your move, then the next game opens up.
- * We do not. Not very good discoverability. Just that icon up top."
+ * They used to be halfway down the lobby, under the sentence that starts a game
+ * and the board of open seats and the room — a page that did four jobs and grew a
+ * section every time somebody played.
  *
  * So the games you are playing are a place rather than a region of a longer
  * page. Starting a NEW one is its own page too, at /games/new — /games/<slug>/play
@@ -59,13 +57,12 @@ export const dynamic = "force-dynamic";
  * Not a third control on top of those: the bar is on every page, and a page with
  * its own duplicate of a bar row is a page with two answers to one question.
  *
- * AT /play, WHICH WAS /my-games. The owner: "why is it called My-games? really
- * hate that dash... why not just /play?" The stronger reason than the dash
- * is that the navigation already said Play and pointed here, so the label
- * and the address disagreed, and the label was the one that was right: on
- * a correspondence site, "play" means the games waiting on you. No redirect
- * from the old address, by this site's standing rule that an address is
- * right rather than forgiving — a bookmark to /my-games is a 404 now.
+ * AT /play, WHICH WAS /my-games. The stronger reason than the dash is that the
+ * navigation already said Play and pointed here, so the label and the address
+ * disagreed, and the label was the one that was right: on a correspondence
+ * site, "play" means the games waiting on you. No redirect from the old
+ * address, by this site's standing rule that an address is right rather than
+ * forgiving — a bookmark to /my-games is a 404 now.
  */
 export default async function MyGamesPage({ searchParams }: PageProps<"/play">) {
   const say = await currentTranslations();

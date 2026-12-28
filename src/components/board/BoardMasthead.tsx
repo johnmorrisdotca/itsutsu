@@ -3,11 +3,7 @@ import { BrandWordmark } from "@/components/layout/BrandMarks";
 import type { BoardStory } from "./board.types";
 
 /**
- * THE SMALL HEADER OVER A BOARD SHOWN ON ITS OWN. The owner, 2026-09-26, at a
- * finished game read as just the board: "These simple modals lack any Itsutsu
- * branding… shows our logo, explains this is a Game review… we must make sure
- * that we are not taking credit for the games if we're showing another place's
- * stuff… Still needs to be simple, clean, subtle."
+ * THE SMALL HEADER OVER A BOARD SHOWN ON ITS OWN.
  *
  * The wordmark, small; what the view is; the game; and where it came from —
  * "Played on Itsutsu" only for a game that was, and the record's own source,

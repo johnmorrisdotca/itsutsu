@@ -9,11 +9,9 @@ import type { Stone } from "@/lib/gomoku/gomoku.types";
  * ONE SEAT'S LINK, TO SEND: its name, a QR code, the address, Copy and Text.
  *
  * The one way a seat is handed to somebody on this site — a game's seat links
- * (`InvitePanel`) and a puzzle race's other seat (`RaceControls`) draw this.
- * The race first drew a box of its own, a dashed border round the bare path,
- * the same day the puzzles' own size picture was found beside the site's
- * (the owner: "Why does those size boards look different than every other single
- * size board we have ever created").
+ * (`InvitePanel`) and a puzzle race's other seat (`RaceControls`) draw this. The
+ * race first drew a box of its own, a dashed border round the bare path, the
+ * same day the puzzles' own size picture was found beside the site's.
  *
  * `qr` is a data-URL PNG of `url`, made on the server. `message` is what the
  * phone's own messaging app opens with, through `sms:`: no account, no

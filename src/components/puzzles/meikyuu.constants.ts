@@ -114,9 +114,8 @@ export const WAY_UP_COPY = {
 } as const;
 
 /**
- * Finishing a size, in place of locks (the owner, 2026-10-02: "I like the small levels being all playable I think but encouraging
- * people to finish them all"): every level is open, a size shows how many of its levels are solved, and a size that is whole
- * is marked and cheered, in a line and never a window.
+ * Finishing a size, in place of locks: every level is open, a size shows how many of its levels are solved, and a size
+ * that is whole is marked and cheered, in a line and never a window.
  */
 export const PROGRESS_COPY = {
   legend: "Solved",

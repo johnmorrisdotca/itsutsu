@@ -5,11 +5,9 @@ import type { FeedSeatStanding } from "./feed.types";
 /**
  * WHETHER A FINISHED GAME MAY BE SHOWN ON THE EVERYONE TAB.
  *
- * A HARD RULE, NOT A SETTING. The owner, 2026-09-25, on a feed of games everybody
- * can read: "Whatever falls under safe to post. So no 13 year olds then." The
- * stricter reading, which is this site's standing answer for children
- * (`childRules.ts`): a game is shown only when EVERY seat is either a program
- * or a member who has said they are 18 or over.
+ * A HARD RULE, NOT A SETTING. The stricter reading, which is this site's standing
+ * answer for children (`childRules.ts`): a game is shown only when EVERY seat is
+ * either a program or a member who has said they are 18 or over.
  *
  * - A member under 13 or aged 13 to 17: not shown.
  * - A member who has never been asked (`ageBand` null): not shown. Null is not

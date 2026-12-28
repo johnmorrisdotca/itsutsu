@@ -105,10 +105,8 @@ export function BoardPicker({
               /*
                * EVERY BLOCK IS THE ONE TILE (`PICK_TILE`), the families' and the
                * games' box, in a grid of four places — one board or four. A lone
-               * board used to be a fixed 160px block and a board among several
-               * a share of the row, so the same screen drew sizes at three
-               * widths. The owner, 2026-09-24: "The Board size boxes should all have
-               * same height and even same width."
+               * board used to be a fixed 160px block and a board among several a
+               * share of the row, so the same screen drew sizes at three widths.
                */
               className={`${PICK_CARD} ${PICK_TILE} cursor-pointer`}
               data-testid="set-up-size"

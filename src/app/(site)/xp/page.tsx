@@ -114,12 +114,11 @@ export default async function XpPage({ searchParams }: PageProps<"/xp">) {
   const reader = await currentTestModeReader();
   const [board, viewer] = await Promise.all([fetchXpBoardPage({ ...paging, who, scope, reader }), viewerXp()]);
   /*
-   * WHAT EACH ROW GAINED, AND HOW FAR IT TRAILS THE ONE ABOVE. The owner: "XP tables
-   * aren't useful if they don't tell us how much you went up each day... and how
-   * far you are behind the next person." One ledger read for the whole page, and
-   * past page one one primary-key read for the row above — see `xpBoardGains.ts`.
-   * Over the rows the narrowing already chose. Behind next follows the scope; a
-   * gain never includes imported credit under either scope — see `xpGains.ts`.
+   * WHAT EACH ROW GAINED, AND HOW FAR IT TRAILS THE ONE ABOVE. One ledger read for
+   * the whole page, and past page one one primary-key read for the row above — see
+   * `xpBoardGains.ts`. Over the rows the narrowing already chose. Behind next
+   * follows the scope; a gain never includes imported credit under either scope —
+   * see `xpGains.ts`.
    */
   const [gains, above, ip] = await Promise.all([
     fetchXpBoardGains({ rows: board.items }),

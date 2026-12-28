@@ -62,11 +62,10 @@ function markByIndex(
 /**
  * WHICH FIT THIS BOARD'S LATTICE TAKES, and it is one of three.
  *
- * The rhombus is the whole array, so it takes the array's fit. The other two
- * are shapes cut OUT of an array — a hexagon in a (2R+1) square, a hexagram in
- * a (4R+1) one — and fitting the array would leave either of them floating in
- * a frame of cells nobody draws. The owner, on the honeycomb: "Why is there such a
- * border around 13x13? If that's the largest, it shoud fill the page."
+ * The rhombus is the whole array, so it takes the array's fit. The other two are
+ * shapes cut OUT of an array — a hexagon in a (2R+1) square, a hexagram in a
+ * (4R+1) one — and fitting the array would leave either of them floating in a
+ * frame of cells nobody draws.
  *
  * The star was the same fault twice as bad — 51% of its board's width and 58%
  * of its height, which is under a third of the wood — and it is the shape that

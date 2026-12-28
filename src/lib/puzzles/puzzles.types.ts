@@ -60,11 +60,10 @@ export type PuzzleLevel = OrdinaryLevel | "extra-hard";
 
 /**
  * A puzzle's countdown, chosen on its set-up: none (the clock counts up, as it
- * always did), or a Tortoise, Fox or Rabbit counting down from five minutes,
- * three or one (`PUZZLE_CLOCK_DISPLAY`). Part of what a solve was, like its
- * size and level: in the address, the kept run and the kept solve, and a table
- * of fastest solves of its own. The owner, 2026-09-26: "a TURTLE mode, RABBIT mode
- * and some other animal in between… it can be used on ANY of the games".
+ * always did), or a Tortoise, Fox or Rabbit counting down from five minutes, three
+ * or one (`PUZZLE_CLOCK_DISPLAY`). Part of what a solve was, like its size and
+ * level: in the address, the kept run and the kept solve, and a table of fastest
+ * solves of its own.
  */
 export type PuzzleClock = "none" | "tortoise" | "fox" | "rabbit";
 
@@ -75,10 +74,9 @@ export type PuzzleSpec = {
    */
   sizes: readonly number[];
   /**
-   * The sides the set-up screen offers, at most four and all of them in
-   * `sizes`. The owner, 2026-09-24: "We need to plan for 4 boards with predictable
-   * height." A size taken off the screen stays in `sizes`, so a race already
-   * started at it can still be finished and a solve at it still counts.
+   * The sides the set-up screen offers, at most four and all of them in `sizes`. A
+   * size taken off the screen stays in `sizes`, so a race already started at it
+   * can still be finished and a solve at it still counts.
    */
   offered: readonly number[];
   /** The side the set-up opens on. */

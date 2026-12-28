@@ -10,8 +10,7 @@ import { reliefAllowed } from "@/lib/suiteServer";
 
 /**
  * THREE NUMBERS ON THE FRONT PAGE, the way Pente.org prints them — players,
- * games, here now — counted honestly for a site that is small on purpose
- * (the owner, 2026-09-16).
+ * games, here now — counted honestly for a site that is small on purpose.
  *
  * PEOPLE ONLY. A program is not a player and a game two programs played is not
  * a community's game, and they are real rows, which is what makes padding the

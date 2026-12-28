@@ -21,13 +21,11 @@ export type LevelChipsCopy = {
 /**
  * ONE ROW UNDER A LEVEL, FOR ANY GAME THAT HAS FIXED LEVELS: how hard it
  * measured, where it sits in its block's lesson, and a chip for each twist it
- * has. The owner, 2026-09-26, of Tsunagi: "at the bottom of every map, show the
- * obstacles or difficulty level in one row… so the user can see that the level
- * they are on has certain challenges." Drawn like the settings chips beside it,
- * but read-only: the difficulty as five marks, "New: Walls" at a 15th level
- * that brings one, "Block's test" at a 16th, and a chip for each twist on the
- * board. Each chip's line shows on a hover (its title) and on a tap, below the
- * row, one at a time. It wraps rather than run past a phone's edge.
+ * has. Drawn like the settings chips beside it, but read-only: the difficulty
+ * as five marks, "New: Walls" at a 15th level that brings one, "Block's test"
+ * at a 16th, and a chip for each twist on the board. Each chip's line shows on
+ * a hover (its title) and on a tap, below the row, one at a time. It wraps
+ * rather than run past a phone's edge.
  *
  * The game says what its chips are (`copy`, `twists`) and which of its test ids
  * they carry (`prefix`: `tsunagi-chip-bridges`, `suido-chip-walls`); the row,

@@ -5,11 +5,10 @@ import { MOVE_FORMATS, formatsFor, readMoves, siteOf } from "./readMoves";
 /**
  * The corpus is the point of this file.
  *
- * The owner: "be flexible for badly formatted moves." Every ugly case below is a
- * shape a real list comes in — a forum post with move numbers, an email that
- * wrapped, a Japanese keyboard's full-width digits, a typist's letter O for a
- * zero, a result pasted along with the game. A reader that only handles the
- * tidy case is a reader for lists nobody has.
+ * Every ugly case below is a shape a real list comes in — a forum post with move
+ * numbers, an email that wrapped, a Japanese keyboard's full-width digits, a
+ * typist's letter O for a zero, a result pasted along with the game. A reader
+ * that only handles the tidy case is a reader for lists nobody has.
  */
 const COORDS = [MOVE_FORMATS.coordinates, MOVE_FORMATS.sgf];
 

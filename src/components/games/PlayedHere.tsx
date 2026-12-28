@@ -28,9 +28,8 @@ import { closedToReader } from "@/lib/social/childReach";
  * The games people have actually played of one game, beside its rules.
  *
  * A rules page had a staged screenshot in its sidebar and a line of prose, and
- * the real games were a small text link below four blocks of rules. The owner,
- * standing on that page: "where are the played games????" There were four of
- * them, finished and filed, one click away and invisible.
+ * the real games were a small text link below four blocks of rules. There were
+ * four of them, finished and filed, one click away and invisible.
  *
  * A COMPONENT OF ITS OWN because of where it reads from. Every rules page is
  * prerendered at build time — forty of them, static, which is right for pages

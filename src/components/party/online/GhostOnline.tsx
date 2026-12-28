@@ -17,12 +17,12 @@ import { ghostWords, onlineWords } from "@/components/party/partyWords";
 import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 
 /**
- * SUPERGHOST AT A TABLE ON SEVERAL DEVICES: the turn line, the fragment and
- * the keys the table on one device draws, the keys only on the reader's own
- * turn. The word list is loaded in this browser and judges the move here —
- * whether a letter finished a word, whether a word named is one — and that
- * verdict goes with the move: the server takes this browser's word for words
- * and checks the rest (`onlineWordGames.ts`, the owner 2026-09-29).
+ * SUPERGHOST AT A TABLE ON SEVERAL DEVICES: the turn line, the fragment and the
+ * keys the table on one device draws, the keys only on the reader's own turn.
+ * The word list is loaded in this browser and judges the move here — whether a
+ * letter finished a word, whether a word named is one — and that verdict goes
+ * with the move: the server takes this browser's word for words and checks the
+ * rest (`onlineWordGames.ts`).
  */
 export function GhostOnline({ game, canMove, onMove }: OnlineBoardProps<GhostGame, GhostTableMove>) {
   const say = usePageTranslations();

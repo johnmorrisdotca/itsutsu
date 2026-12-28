@@ -136,9 +136,8 @@ export default async function ChampionsPage({ searchParams }: PageProps<"/champi
     <Page>
       <SiteHeader />
       {/*
-        A TAB OF PLAYERS, drawn as one: the same heading and strip as /players,
-        with Champions open. The owner, 2026-09-25: "Champions is a direct descendant
-        of [Players]… yet there is no tab or link to view the Champs".
+        A TAB OF PLAYERS, drawn as one: the same heading and strip as /players, with
+        Champions open.
       */}
       <PageTitle title={say("nav.players")} kanji="対局者" />
       <Tabs tabs={PLAYERS_TABS} active="champions" base="/players" label={say("players.tabsLabel")} />

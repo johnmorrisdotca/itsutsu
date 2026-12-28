@@ -56,9 +56,7 @@ test.describe("the lobby", () => {
     expect(box!.y, "New game sits above the games somebody already has").toBeLessThan((await mine.boundingBox())!.y);
 
     /*
-     * AND THE LIBRARY OPENS ON ITS GAMES. The owner: "Games page has a FULL page of
-     * text before you get down to the different families." The first family is
-     * on the first screen.
+     * AND THE LIBRARY OPENS ON ITS GAMES. The first family is on the first screen.
      */
     await page.goto("/games");
     const family = page.getByTestId("lobby-family").first();

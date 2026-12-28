@@ -31,9 +31,8 @@ export type PencilView = {
  * or a code that do not read, so a page never draws a board that is not one.
  *
  * Kazu's drawing wears its own custom properties (`--kz-paper` and the rest) and
- * falls back to a light paper without them, which is the paper every puzzle's
- * grid is here, in both themes (the owner, 2026-09-24: "the inside of the board could
- * be white because it's a place where people write").
+ * falls back to a light paper without them, which is the paper every puzzle's grid is
+ * here, in both themes.
  */
 export function pencilSvg(kind: PencilKind, size: number, givens: string, code: string, view: PencilView = {}): string | null {
   const selected = view.selected ?? null;

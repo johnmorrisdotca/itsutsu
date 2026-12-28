@@ -105,13 +105,10 @@ export function GamePicker({
    * Drawn straight under the row of families, above the games of the open one:
    * the board and its sizes, on the set-up screen.
    *
-   * THERE BECAUSE THE FAMILY ROW NEVER CHANGES HEIGHT AND THE GAMES DO. The owner,
-   * 2026-09-22: "put the board below the first row. The first row is always one
-   * row. Putting it below the 2nd row causes it to shift up and down, and the
-   * 2nd row has more than 1 row. which then possibly shifts the board out of
-   * view." Under the games, the board sat one line lower for Races than for
-   * Drops' three rows of eight — and moved as the reader clicked from family to
-   * family. Under the families it is always the same distance from the top.
+   * THERE BECAUSE THE FAMILY ROW NEVER CHANGES HEIGHT AND THE GAMES DO. Under the
+   * games, the board sat one line lower for Races than for Drops' three rows of
+   * eight — and moved as the reader clicked from family to family. Under the
+   * families it is always the same distance from the top.
    */
   underFamilies?: ReactNode;
   /**
@@ -208,19 +205,14 @@ export function GamePicker({
     <fieldset className="flex min-w-0 flex-col gap-1.5" data-testid="shared-rules-variant">
       {/*
         From a laptop the heading is drawn over the families' own column instead
-        (below), so it sits on the line the board's "Board" heading sits on. As
-        the fieldset's legend it was above the whole row, and the sizes' heading,
-        which is inside the row, stood a line lower. The owner, 2026-09-24: "RHS Board
-        column starts lower than the LHS Game. That needs to be fixed."
+        (below), so it sits on the line the board's "Board" heading sits on. As the
+        fieldset's legend it was above the whole row, and the sizes' heading, which is
+        inside the row, stood a line lower.
       */}
       <legend className="mb-0.5 text-sm text-ink-soft lg:sr-only">{label}</legend>
 
       {/*
-        ROW ONE, AND ON A DESK IT IS THE BOARD'S ROW TOO. The owner, 2026-09-22:
-        "In Desktop, the Top row can actually be the LHS of the board, in 2
-        columns… LHS is 2 columns of the Game, MIDDLE is the board, and RHS is
-        the Size boards. this can all be FIRST ROW now. since it won't change
-        size. 2nd row is the Game variants that can be chosen."
+        ROW ONE, AND ON A DESK IT IS THE BOARD'S ROW TOO.
 
         The families are the one part of this screen that never changes size —
         eight tiles, whichever is open — so they can stand beside the board
@@ -294,13 +286,12 @@ export function GamePicker({
       {/*
         ROW TWO, AND IT HANGS OFF ROW ONE RATHER THAN SITTING UNDER IT.
 
-        The owner: "The top row group should have some space of differentiation
-        between the games below row." Eleven chips wrap to two lines, so the
-        games were a third line of boxes at the same rhythm and the eye read
-        three rows of one thing. The rule down the left and the indent say
-        these belong to the chip above — an indent costs no height, which
-        matters because the Start button has twenty-one pixels of margin
-        above an iPad's fold and this whole block is new.
+        Eleven chips wrap to two lines, so the games were a third line of boxes
+        at the same rhythm and the eye read three rows of one thing. The rule
+        down the left and the indent say these belong to the chip above — an
+        indent costs no height, which matters because the Start button has
+        twenty-one pixels of margin above an iPad's fold and this whole block is
+        new.
 
         `role="tabpanel"` moved out here with the container, so what the
         family chip controls is the family's description AND its games, which
@@ -320,11 +311,10 @@ export function GamePicker({
         data-testid="set-up-family-games"
       >
         {/*
-          WHAT THIS FAMILY IS. The owner: "Also would be good to see descriptions
-          for these categories of games." The line is the one `SET_UP_FAMILIES`
-          already carries and /games already prints, so there is no second
-          copy of it to drift — and it doubles as the label that makes the
-          indent legible without a heading.
+          WHAT THIS FAMILY IS. The line is the one `SET_UP_FAMILIES` already
+          carries and /games already prints, so there is no second copy of it to
+          drift — and it doubles as the label that makes the indent legible
+          without a heading.
 
           Two lines on this control and no more: what the family is, here,
           and what the chosen game is, under the grid.
@@ -360,12 +350,10 @@ export function GamePicker({
               />
               <GameThumb variant={game} size="regular" />
               {/*
-                THE BOARD AND ITS NAME UNDER IT, as a family's tile has them —
-                the same box, so the games of a family are a row of the same
-                things as the families above them. The owner, 2026-09-24: "redesigned
-                to be as wide as the Family boxes… where we have the icon and the
-                Text below". The name has two lines' room and never makes its
-                tile taller; `title` carries it whole should one ever need more.
+                THE BOARD AND ITS NAME UNDER IT, as a family's tile has them — the
+                same box, so the games of a family are a row of the same things as
+                the families above them. The name has two lines' room and never makes
+                its tile taller; `title` carries it whole should one ever need more.
 
                 A game shown on a second shelf used to say "also under Turn and
                 take" on a line of its own in its card. A tile has no third line

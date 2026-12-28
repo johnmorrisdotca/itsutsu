@@ -187,12 +187,12 @@ function placementTurns(state: GameState, limit: number): BotTurn[] {
 function goTurns(state: GameState, limit: number): BotTurn[] {
   /*
    * NOT INSIDE ITS OWN WALLS. A stone on ground already walled in gains its
-   * owner nothing under area scoring and fills the eyes the group lives by,
-   * and because it changes the count by nothing it tied with passing and was
-   * chosen half the time — so a won game went on until the board was nearly
-   * full, which to somebody new to Go reads as the board running out rather
-   * than the game being over (John, 2026-09-23). With those points gone, a
-   * player with nothing useful left has only the pass.
+   * owner nothing under area scoring and fills the eyes the group lives by, and
+   * because it changes the count by nothing it tied with passing and was chosen
+   * half the time — so a won game went on until the board was nearly full,
+   * which to somebody new to Go reads as the board running out rather than the
+   * game being over. With those points gone, a player with nothing useful left
+   * has only the pass.
    */
   const own = walledIn(state.board as Cell[], state.settings.size, state.toPlay);
   const places = placementTurns(state, limit).filter(

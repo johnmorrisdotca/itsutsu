@@ -6,11 +6,9 @@ import { ready } from "./support";
 /**
  * THE LINE UNDER THE MASTHEAD: a member's own figures, each a link.
  *
- * The owner, 2026-09-24: "put a row of small data that can be used to quick link to
- * games, etc. and all the items should be links to other places." Every case
- * follows a link as a reader would, and the record's numbers are checked to
- * lead to exactly the rated games they count: that member, rated, that
- * outcome. The member and the standing are this file's own.
+ * Every case follows a link as a reader would, and the record's numbers are checked
+ * to lead to exactly the rated games they count: that member, rated, that outcome.
+ * The member and the standing are this file's own.
  */
 test.describe("the member's line under the masthead", () => {
   test("shows a member's record, level and XP, and each leads where it says", async ({ browser, baseURL }) => {

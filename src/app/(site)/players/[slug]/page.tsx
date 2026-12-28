@@ -216,9 +216,9 @@ export default async function PlayerPage({ params, searchParams }: PageProps<"/p
       ? [ITSUTSU_TAB, ...elsewhere]
       : [...elsewhere, ITSUTSU_TAB];
   /*
-   * AND HOW THEIR XP WAS EARNED, last. The owner: "there is NO indication how I got
-   * my XP". A tab rather than another panel down a long page, and only where a
-   * member row exists to have earned anything — a person's or a program's.
+   * AND HOW THEIR XP WAS EARNED, last. A tab rather than another panel down a long
+   * page, and only where a member row exists to have earned anything — a person's
+   * or a program's.
    */
   const earner = member?.id ?? null;
   const tabs: Tab[] = earner === null ? sites : [...sites, XP_HISTORY_TAB_ENTRY];

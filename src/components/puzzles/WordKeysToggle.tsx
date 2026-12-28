@@ -7,9 +7,7 @@ import { useCallback, useEffect, useState } from "react";
 const KEPT = "itsutsu.wordKeys";
 
 /**
- * WHETHER THE LETTER KEYS UNDER A GOMOJI GRID ARE SHOWN. The owner, 2026-09-25:
- * "allow user to toggle the keyboard… Mention you can use your computer
- * keyboard. default ON for mobile, off for computer."
+ * WHETHER THE LETTER KEYS UNDER A GOMOJI GRID ARE SHOWN.
  *
  * Until the player says, the device decides, in CSS: shown where the pointer
  * is a finger (`pointer-coarse`), hidden where it is a mouse. So the page is

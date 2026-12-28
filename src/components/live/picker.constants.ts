@@ -128,13 +128,12 @@ export const PICK_WORD_CHIP =
 export const FAMILY_ROW = "flex flex-col gap-3 lg:grid lg:grid-cols-[1fr_auto_1fr] lg:items-start lg:gap-6";
 
 /*
- * SYMMETRY. The owner, looking at the first version of that row: "Have better
- * symmetry. LHS center and RHS". The families sat against the left edge, the
- * board and its sizes were centred in whatever was left, and the right of the
- * panel was empty. Now the row is three columns, the two outer ones equal: the
- * board in the exact middle of the panel, the families against the left edge,
- * the sizes against the right, and the sizes as wide as the families so the two
- * sides weigh the same.
+ * SYMMETRY. The families sat against the left edge, the board and its sizes
+ * were centred in whatever was left, and the right of the panel was empty. Now
+ * the row is three columns, the two outer ones equal: the board in the exact
+ * middle of the panel, the families against the left edge, the sizes against
+ * the right, and the sizes as wide as the families so the two sides weigh the
+ * same.
  */
 
 /**
@@ -157,16 +156,14 @@ export const PICK_CHIP_SHUT =
 /**
  * The games of the open family, in the columns the families are in.
  *
- * THE ROWS ARE THE LARGEST FAMILY'S, ON EVERY FAMILY. The owner, 2026-09-24: "Note
- * how the games in the family shift up and down based on the content above
- * and the Boards… We cannot have the heights change in Mobile or Desktop."
- * This reverses the decision before it — rows sized to what was in them —
- * which was right about one thing and is kept: a band of empty rows between a
- * family's last game and the line saying what the chosen game is reads as a
- * page that failed to draw. So the rows are not declared on the grid. The
- * PANEL holding the grid, its two lines of words and the room left over is the
- * fixed height (`PICK_GAMES_PANEL`), and any spare room is under the words, at
- * the bottom of the panel, where it reads as the space before the next section.
+ * THE ROWS ARE THE LARGEST FAMILY'S, ON EVERY FAMILY. This reverses the decision
+ * before it — rows sized to what was in them — which was right about one thing and
+ * is kept: a band of empty rows between a family's last game and the line saying
+ * what the chosen game is reads as a page that failed to draw. So the rows are not
+ * declared on the grid. The PANEL holding the grid, its two lines of words and the
+ * room left over is the fixed height (`PICK_GAMES_PANEL`), and any spare room is
+ * under the words, at the bottom of the panel, where it reads as the space before
+ * the next section.
  *
  * Three across below 390px (three rows of the eight), four across from 390px
  * (two rows, the width the board sizes already use: a Mahjong or Cube shelf of
@@ -192,10 +189,9 @@ export const PICK_GAMES_PANEL = "min-h-[31rem] min-[390px]:min-h-[24rem] sm:min-
 /**
  * The boards a game is played on, side by side rather than stacked.
  *
- * FOUR PLACES, WHATEVER THE GAME HAS. The owner, 2026-09-24: "We need to plan for 4
- * boards with predictable height." The columns are four whether a game has one
- * board or four, so a lone board is one tile in the first place rather than a
- * block stretched across the row, and a row of sizes is one row high.
+ * FOUR PLACES, WHATEVER THE GAME HAS. The columns are four whether a game has one
+ * board or four, so a lone board is one tile in the first place rather than a block
+ * stretched across the row, and a row of sizes is one row high.
  *
  * Four across a phone from 390px, where a quarter of the panel still holds the
  * 70px picture; three below that, where it does not, with two rows kept so the
@@ -286,12 +282,10 @@ export const SET_UP_OPTIONS_AND_PLAY = "grid grid-cols-1 gap-4 md:grid-cols-[min
 
 /**
  * THE SET-UP SCREEN'S PLAY COLUMN, TOP ALIGNED — never centred, never left to
- * drift to the bottom. The owner, 2026-09-25, on Gomoji Mot's two big buttons
- * sitting centred at the right, low beside Options: "probably best to always
- * TOP ALIGN TOP RIGHT the PLAY buttons. So they are not near the bottom." It
- * starts level with the board choice on a desk, in the taller of the two
- * columns `SET_UP_OPTIONS_AND_PLAY` stretches to match; a phone keeps its own
- * order, the buttons stacked under the options as they always were.
+ * drift to the bottom. It starts level with the board choice on a desk, in the
+ * taller of the two columns `SET_UP_OPTIONS_AND_PLAY` stretches to match; a
+ * phone keeps its own order, the buttons stacked under the options as they
+ * always were.
  */
 export const SET_UP_PLAY_COLUMN = "flex flex-col justify-start gap-3";
 
@@ -464,11 +458,9 @@ export const RATED_TILES: readonly RatedTile[] = [
  * and the 70 is the one the owner picked for every picture on the site: see
  * `PICTURE_PX` in the games constants, where large is written as twice regular.
  *
- * The owner, with the Checkers doorstep in front of him: "Checkers page, and all
- * pages like it, should use the Board Icon... since this is the last page
- * before the game... perhaps we use new larger icons?" NO SECOND SET OF ICONS,
- * because there is no set: `BoardSizeMark` draws the lattice from the number
- * and scales the numeral from the picture's side, so larger is one word.
+ * NO SECOND SET OF ICONS, because there is no set: `BoardSizeMark` draws the
+ * lattice from the number and scales the numeral from the picture's side, so
+ * larger is one word.
  */
 
 /**

@@ -5,9 +5,7 @@ import { SectionTitle } from "@/components/ui/Controls";
 import { forkOffered } from "@/lib/history/fork";
 
 /**
- * ADVANCED, FOLDED, AT THE BOTTOM OF A FINISHED GAME. The owner, 2026-09-25: "Play
- * from Move 5 button - not sure what it does - might not work well - needs
- * some more testing and might be Advanced Options perhaps at the bottom?"
+ * ADVANCED, FOLDED, AT THE BOTTOM OF A FINISHED GAME.
  *
  * It was a loud button under the scrubber that appeared the moment a reader
  * stepped back, saying only a move number. It is here now, folded, and says

@@ -15,12 +15,8 @@ export async function generateMetadata() {
 /**
  * THE DICE ROLLER, a tab of Games like Learning and Famous.
  *
- * The owner, 2026-09-30: "a really cool random number generator for dice… choose
- * one through five dice… tap the screen to roll and give you information and
- * stats and roll history… used by people that play dungeons and dragons and
- * other games of chance… an open source project… then we will just use that
- * project within this program." So the roller is Korokoro, its own package
- * (`@johnmorrisdotca/korokoro` on npm), and this page only frames it.
+ * The roller is Korokoro, its own package (`@johnmorrisdotca/korokoro` on npm),
+ * and this page only frames it.
  *
  * Open to strangers (`OPEN_PATHS` in proxy.ts): it names nobody and keeps
  * nothing on the server, and a table reaching for dice should not need an

@@ -195,10 +195,9 @@ describe("the practice board resigns through the shared button", () => {
 });
 
 /**
- * A table round one device can be resigned from (the owner, 2026-10-02: "add Resign
- * to the hot-seat tables"). The rule is `lib/party/resign.ts`; the row is
- * `TableEnding`; the kept store reads the resignation back. A table that has
- * no Resign must say why.
+ * A table round one device can be resigned from. The rule is `lib/party/resign.ts`;
+ * the row is `TableEnding`; the kept store reads the resignation back. A table that
+ * has no Resign must say why.
  */
 describe("every table round one device can be resigned", () => {
   const TABLES = FILES.filter((path) => /^src\/components\/party\/(?!online\/)(\w+\/)?\w+\.tsx$/.test(path) && /<AskIfAway/.test(code(read(path))));

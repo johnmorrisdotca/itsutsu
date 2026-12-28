@@ -24,11 +24,10 @@ export function mailLimits(memberId: string, now: Date): MailLimit[] {
 /**
  * THE CAPS ON A STRANGER'S INVITE REQUEST, IN FRONT OF THE SITE'S OWN.
  *
- * The owner, asking for the request form: "Also prevent spam bots making requests
- * and breaking my limits." A form anybody can reach is one a script can fill a
- * thousand times, and every fill that got through would be an email counted
- * against the fifty a day the whole site has — so a flood would refuse the
- * invitations members sent by hand. These caps come first, and they are small:
+ * A form anybody can reach is one a script can fill a thousand times, and every
+ * fill that got through would be an email counted against the fifty a day the
+ * whole site has — so a flood would refuse the invitations members sent by hand.
+ * These caps come first, and they are small:
  *
  *   - one request a day FOR any one email address, so a script cannot repeat
  *     the same one, and a person pressing twice does not write twice;

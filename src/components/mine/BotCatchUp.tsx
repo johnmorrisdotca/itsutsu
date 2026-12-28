@@ -28,13 +28,11 @@ import type { GameState } from "@/lib/gomoku/gomoku.types";
  * That hole used to be filled by the server — the read of a player's games
  * played the move on a paid function. It cost little and it cost SOMETHING, on
  * the one page a member opens daily, and the machine that ought to be doing the
- * work is the one reading the page. The owner: "why can't we do a check in the
- * browser — if there was no move when the user comes back, to do the move
- * again?" So this is that check. The list has already worked out which games
- * are waiting (`unansweredBotTurns`, past its grace); this browser reads each
- * one back, thinks in the same worker the board uses, and posts the move
- * through the same route as any other. Nothing about a bot's move touches a
- * paid function any more.
+ * work is the one reading the page. This is that check. The list has already
+ * worked out which games are waiting (`unansweredBotTurns`, past its grace);
+ * this browser reads each one back, thinks in the same worker the board uses,
+ * and posts the move through the same route as any other. Nothing about a bot's
+ * move touches a paid function any more.
  *
  * IT POSTS WITH THE READER'S OWN SEAT KEY, THE WAY THE BOARD DOES. A seat key
  * is the whole credential for a colour, so where it may be written down is a

@@ -36,12 +36,10 @@ import { useTsunagiCheats, useTsunagiExplosions, useTsunagiFill, useTsunagiMarks
 /**
  * SETTING UP TSUNAGI, at /games/tsunagi/new: a size, then its board of levels.
  *
- * The owner, 2026-09-26: "there's a page with a grid of all the available levels
- * that you've passed and all the available levels that you still have to do".
  * The board of levels stands where every set-up screen's preview stands, with
- * the size tiles beside it; a level on it is a link to play it, and Start
- * plays the next one not yet solved. The options are how the pairs are told
- * apart (colours or numbers) and the board's colour.
+ * the size tiles beside it; a level on it is a link to play it, and Start plays
+ * the next one not yet solved. The options are how the pairs are told apart
+ * (colours or numbers) and the board's colour.
  *
  * MORE SIZES THAN TILES. The set-up screen keeps room for four boards and no
  * more, so the tiles show four at a time — 4 to 7, 8 to 11 and 12 to 15 — and

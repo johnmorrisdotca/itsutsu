@@ -49,17 +49,15 @@ const turnKey = (game: TenkaGame) => `${game.round}:${game.toPlay}`;
  * A GAME OF TENKA BEING PLAYED: the map with the turn over it, the phase bar
  * and the dice under it, and under those the hand and the table.
  *
- * A WIDE BOARD (`data-scale-wide`). The owner, 2026-09-29, at Tenka on a desk:
- * "some games on desktop should have full width/height option. where once
- * play starts the map/board can be wider/bigger." A map of the world is twice
- * as wide as it is tall, so a column beside it takes the width the map needs
- * and gives it nothing it could use. So on a desk nothing sits beside the
- * map: it is as wide as the page at Regular, and past the page at Large and
- * Full (`BoardScale`); what is read at a glance — whose turn, the step of the
- * turn, the dice — is on the lines just above and below it, and the hand and
- * the players are a row of three under those. On a phone it is the column it
- * always was. In just the board the modal is as wide as the map, which is as
- * large as the window's height allows (globals.css).
+ * A WIDE BOARD (`data-scale-wide`). A map of the world is twice as wide as it
+ * is tall, so a column beside it takes the width the map needs and gives it
+ * nothing it could use. So on a desk nothing sits beside the map: it is as wide
+ * as the page at Regular, and past the page at Large and Full (`BoardScale`);
+ * what is read at a glance — whose turn, the step of the turn, the dice — is on
+ * the lines just above and below it, and the hand and the players are a row of
+ * three under those. On a phone it is the column it always was. In just the
+ * board the modal is as wide as the map, which is as large as the window's
+ * height allows (globals.css).
  *
  * Everything a move does is the rules' (`playTenka`): this keeps what the
  * player has chosen on the map (`tenkaTaps.ts`), hands the rules the move,

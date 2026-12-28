@@ -153,12 +153,11 @@ export function SetUpGame({
 }) {
   const say = usePageTranslations();
   /*
-   * EVERY CHOICE STARTS FROM THE ADDRESS AND IS WRITTEN BACK TO IT. The owner: "We
-   * need Memory when viewing Gaming pages... a refresh loses the Checkers
-   * selections". Read here rather than taken from props, because a Back into
-   * this screen is answered from the router's cache, which holds the props of
-   * its first render. See `setUpKept.ts`. The board the address settled seeds
-   * the same state a click on the board picker writes: `?board=19` is a choice.
+   * EVERY CHOICE STARTS FROM THE ADDRESS AND IS WRITTEN BACK TO IT. Read here
+   * rather than taken from props, because a Back into this screen is answered from
+   * the router's cache, which holds the props of its first render. See
+   * `setUpKept.ts`. The board the address settled seeds the same state a click on
+   * the board picker writes: `?board=19` is a choice.
    */
   const query = useSearchParams();
   /*
@@ -342,7 +341,7 @@ export function SetUpGame({
 
   return (
     <section className={`${PANEL_CLASS} flex flex-col gap-3`} data-testid="set-up-game" {...readyMark(ready)}>
-      {/* No heading of its own: the page's "New game" is right above it (the owner, 2026-09-25: "we repeat 'Set up the Game' twice"). */}
+      {/* No heading of its own: the page's "New game" is right above it. */}
       <SetUpNotices
         problem={problem}
         again={again}
@@ -382,13 +381,10 @@ export function SetUpGame({
         the boards they are played on — see `GameAndBoardChooser`, which is
         handed it as `preview` below.
 
-        It used to sit here, above everything, because IYT has shown a sample
-        board on its new-game screen since 1998 and this site showed only a name
-        and a small mark. That put the picture first and the sizes a screen
-        below it, so choosing a board meant scrolling away from the board. The owner,
-        2026-09-22: "you can see the board and sizes side by side, rather than
-        like now, where the board sizes are lower and almost off screen… I also
-        think the Game list might be top row with the Board below it."
+        It used to sit here, above everything, because IYT has shown a sample board
+        on its new-game screen since 1998 and this site showed only a name and a
+        small mark. That put the picture first and the sizes a screen below it, so
+        choosing a board meant scrolling away from the board.
 
         The board is still the first thing on the screen that is a board; what
         comes above it is the row of games, which is what changes it. You choose

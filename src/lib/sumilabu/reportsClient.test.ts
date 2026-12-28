@@ -124,20 +124,20 @@ describe("the operator's list and moves", () => {
 
   it("moves a report with the reports token and names who moved it", async () => {
     answers({ status: 200, body: { ok: true } });
-    expect(await moveReport(reports, "c1", "closed", "John")).toEqual({ ok: true });
+    expect(await moveReport(reports, "c1", "closed", "Mika")).toEqual({ ok: true });
     expect(calls[0]).toMatchObject({ url: `${BASE}/reports/c1`, method: "PATCH" });
-    expect(header(0, "x-board-actor")).toBe("John");
+    expect(header(0, "x-board-actor")).toBe("Mika");
     answers({ status: 409, body: { ok: false, error: "illegal" } });
-    expect((await moveReport(reports, "c1", "read", "John")).ok).toBe(false);
+    expect((await moveReport(reports, "c1", "read", "Mika")).ok).toBe(false);
   });
 
   it("files a report with the BOARD token, never the reports one", async () => {
     answers({ status: 200, body: { ok: true, ticketId: "t1" } });
-    expect(await fileReport(board, "c1", "John")).toEqual({ ok: true });
+    expect(await fileReport(board, "c1", "Mika")).toEqual({ ok: true });
     expect(calls[0]).toMatchObject({ url: `${BASE}/reports/c1/file`, method: "POST" });
     expect(header(0, "authorization")).toBe("Bearer dev-board-secret");
     answers({ status: 409, body: { ok: false, error: "not_fileable" } });
-    expect(await fileReport(board, "c1", "John")).toEqual({ ok: false, problem: "That report cannot be filed from where it stands." });
+    expect(await fileReport(board, "c1", "Mika")).toEqual({ ok: false, problem: "That report cannot be filed from where it stands." });
   });
 });
 

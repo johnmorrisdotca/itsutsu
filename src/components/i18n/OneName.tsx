@@ -18,12 +18,10 @@ import { usePageTranslations } from "./LocaleProvider";
  *
  * `wrap` is the one exception, for the set-up screen's tiles (`PICK_TILE`), which
  * are one fixed size so that nothing on that screen moves when something is
- * chosen (the owner, 2026-09-24: "The Board size boxes should all have same height
- * and even same width. Game boxes should also be consistent"). A tile as wide as
- * a family's cannot hold "International Draughts" on one line, and cutting the
- * name short is the thing this component exists not to do — so there the name
- * may take a second line, in room the tile keeps for it whatever it holds. It
- * is still one language.
+ * chosen. A tile as wide as a family's cannot hold "International Draughts" on one
+ * line, and cutting the name short is the thing this component exists not to do —
+ * so there the name may take a second line, in room the tile keeps for it whatever
+ * it holds. It is still one language.
  */
 export function OneName({ en, kanji, className = "", wrap = false }: { en: string; kanji: string; className?: string; wrap?: boolean }) {
   const text = usePageTranslations().pairName(en, kanji).text;

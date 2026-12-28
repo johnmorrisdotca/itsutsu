@@ -16,12 +16,10 @@ export function playerSlug(name: string): string {
  * /players/<id> for a member, /players/<slug> for a record with nobody behind
  * it. **The id is the point of this function.**
  *
- * A link used to be built from the name, and that quietly defeated the whole
- * of `shownName`. The screen printed "Sakura S." and the href underneath it
- * read /players/sakura-sample, so a twelve-year-old's surname sat in the
- * markup of every page that named her — including pages a stranger may read.
- * The owner, on the same day he asked for first names only: "links can still be
- * full name but maybe links to people might need to be the guids?"
+ * A link used to be built from the name, and that quietly defeated the whole of
+ * `shownName`. The screen printed "Sakura S." and the href underneath it read
+ * /players/sakura-sample, so a twelve-year-old's surname sat in the markup of
+ * every page that named her — including pages a stranger may read.
  *
  * The rule it enforces, in the words of the ticket that settled it: **a name
  * shown publicly must be the name the site means to show, in the links as

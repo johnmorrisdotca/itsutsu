@@ -9,11 +9,9 @@ import type { PhraseKey } from "@/lib/i18n/messages.types";
 /**
  * ONE WORD FOR OFFERING SOMEBODY A GAME: PLAY (`mine.play`).
  *
- * The same link, to the same set-up screen against the same person, was
- * "Challenge" on the members list and the people here now, "Ask for a game" on
- * a player's page, and "Play" beside a computer and a buddy. The owner, 2026-09-24:
- * "does Challenge and Play mean the same thing??? If so, why use 2 different
- * words. Play is shorter. Test for this!"
+ * The same link, to the same set-up screen against the same person, was "Challenge"
+ * on the members list and the people here now, "Ask for a game" on a player's page,
+ * and "Play" beside a computer and a buddy.
  *
  * So this fails the build on two things:
  *

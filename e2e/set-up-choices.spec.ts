@@ -24,8 +24,7 @@ const tidyAway = gamesMade();
 /**
  * THE OPENING, THE RATING AND THE OPPONENT, AS TILES.
  *
- * The owner, on the set-up screen: "UGLY dropdown… much better than a dropdown." The
- * game and the board went first; these three were the selects left. Every case
+ * The game and the board went first; these three were the selects left. Every case
  * here CLICKS the tile a reader clicks — never a form value — and never reloads,
  * because a reload throws away exactly the client state a picker's bugs live in.
  *

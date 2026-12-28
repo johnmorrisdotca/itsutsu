@@ -109,14 +109,12 @@ async function Account({ className }: { className: string }) {
 /**
  * THE BAR, AND WHERE THE ACCOUNT SITS IN IT.
  *
- * The owner, 2026-09-28, at a phone header four rows deep: "In mobile, the User
- * Name dropdown should flow to the top right of the page, rather than below
- * the first row." So below `sm` the wrapper is `contents`: the sections and
- * the account become the masthead's own items, the account is ordered onto
- * the logo's row at its right (or pinned to the hero's top right corner on the
- * front page), and the sections take the full row under it. At `sm` and up
- * the wrapper is the one flex row it always was — sections, New game, account
- * — and wraps as one, so the desktop header is unchanged.
+ * Below `sm` the wrapper is `contents`: the sections and the account become the
+ * masthead's own items, the account is ordered onto the logo's row at its right
+ * (or pinned to the hero's top right corner on the front page), and the
+ * sections take the full row under it. At `sm` and up the wrapper is the one
+ * flex row it always was — sections, New game, account — and wraps as one, so
+ * the desktop header is unchanged.
  */
 function Bar({ hero }: { hero: boolean }) {
   return (
@@ -174,9 +172,7 @@ export async function SiteHeader({
       {/*
         The masthead and the member line under it, as one block, so the line is
         the same distance from the rule on every page. Apart, the page's own gap
-        came between them, and that gap is not the same on every page (the owner,
-        2026-09-24: "some pages there is more space between the bar and the
-        subheader").
+        came between them, and that gap is not the same on every page.
       */}
       <div className="flex flex-col gap-2.5">
         <header data-chrome className="flex flex-wrap items-center justify-between gap-x-4 gap-y-2 border-b border-rule pb-5 sm:items-end sm:gap-y-4">

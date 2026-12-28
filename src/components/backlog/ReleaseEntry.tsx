@@ -13,15 +13,13 @@ import { readyMark, useHydrated } from "@/lib/ui/hydrated";
  * the `--summary` the release tool was given — on a line of its own, so a
  * phone never cuts the title to fit it beside the number.
  *
- * THE DATE OPENS ONTO ITS TIME. The owner, 2026-09-30: "Allow times to be revealed
- * when the user touches the date… add a row below and display nice full
- * date." The date is a button; touching it adds a row under the number with
- * the date and time written out in the reader's own zone and the site's
- * language (`LocalTime` in its `full` style, only ever drawn after a click, so
- * never in a render the server shares), and touching it again takes the row
- * away. A release dated to the day alone (0.222.0 to 0.225.0, see
- * `Release.at`) has no time to reveal, so its date stays plain text rather
- * than a button that opens onto nothing.
+ * THE DATE OPENS ONTO ITS TIME. The date is a button; touching it adds a row under
+ * the number with the date and time written out in the reader's own zone and the
+ * site's language (`LocalTime` in its `full` style, only ever drawn after a click,
+ * so never in a render the server shares), and touching it again takes the row
+ * away. A release dated to the day alone (0.222.0 to 0.225.0, see `Release.at`)
+ * has no time to reveal, so its date stays plain text rather than a button that
+ * opens onto nothing.
  *
  * THE NOTES OPEN ONLY WHEN THERE IS MORE TO READ. The owner asked why an Itsutsu
  * release cannot be opened when an UmaKuma one can: most of ours are one

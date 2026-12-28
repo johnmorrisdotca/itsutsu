@@ -168,16 +168,13 @@ export function RulesForm({
    * The answer each group already holds, drawn on its closed row — and the
    * thing that decides whether these groups are folded at all.
    *
-   * WHY THE HANDICAP GROUP FOLDS NOW, HAVING DELIBERATELY NOT FOLDED BEFORE.
-   * It used to be open always, because the owner could not find it when everything
-   * sat behind one grey line, and the note here said a fold over a fold would
-   * hide it again. That reasoning was about a fold whose closed row said
-   * NOTHING. The owner, 2026-09-21, on the screen as a whole: "ideally, one
-   * viewport/screen should be all the info, when collapsed. i dont like the
-   * user scrolling to the bottom a lot to have to click next or play." A row
-   * reading "No head start · No handicap · CHANGE" is the group in plain
-   * sight, in one line instead of eleven; the two instructions only conflict
-   * for a fold that hides what it holds, and this one prints it.
+   * WHY THE HANDICAP GROUP FOLDS NOW, HAVING DELIBERATELY NOT FOLDED BEFORE. It
+   * used to be open always, because the owner could not find it when everything
+   * sat behind one grey line, and the note here said a fold over a fold would hide
+   * it again. That reasoning was about a fold whose closed row said NOTHING. A row
+   * reading "No head start · No handicap · CHANGE" is the group in plain sight, in
+   * one line instead of eleven; the two instructions only conflict for a fold that
+   * hides what it holds, and this one prints it.
    *
    * Undefined leaves both groups open, which is the rules panel beside a board
    * — a narrow column where these are already behind one disclosure.
@@ -434,13 +431,11 @@ export function RulesForm({
         </>
       ) : (
         /*
-         * THE RULES AND THE HANDICAP, ONE ROW OF TWO. The owner, 2026-09-22: "Same
-         * with Rules and Handicap - can probably be 1 row with 2 columns." Each
-         * is a folded answer — "Free opening · No clock · Rated", "No head
-         * start, no handicap" — and at a desk each was a band of the whole
-         * panel holding one line. Side by side from a tablet up, each keeping
-         * its column when opened, with its choices on a line under both: see
-         * `answerRow.ts`. The owner: "Should keep that column!!!"
+         * THE RULES AND THE HANDICAP, ONE ROW OF TWO. Each is a folded answer —
+         * "Free opening · No clock · Rated", "No head start, no handicap" — and at
+         * a desk each was a band of the whole panel holding one line. Side by side
+         * from a tablet up, each keeping its column when opened, with its choices
+         * on a line under both: see `answerRow.ts`.
          *
          * One rule above the pair rather than one above each, since they are
          * one row now; open as headings (`folded` undefined) they stack as

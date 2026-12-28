@@ -70,11 +70,11 @@ function padStep(tile: number, width: number, height: number): number {
 const PICTURE_LEAST = 6;
 
 /**
- * THE TABLE A KUMIMOJI IS BUILT ON: no board, no edge, no coordinates. The owner,
- * 2026-09-26: "there is no board in the real world game." What is drawn is the
- * tiles' own extent and two empty squares all round (`tableArea`), on the
- * player's board colour, and it fits itself to the screen as the grid grows
- * (`fitView`) — never drawing a tile smaller than a thumb, past which it pans.
+ * THE TABLE A KUMIMOJI IS BUILT ON: no board, no edge, no coordinates. What is
+ * drawn is the tiles' own extent and two empty squares all round (`tableArea`),
+ * on the player's board colour, and it fits itself to the screen as the grid
+ * grows (`fitView`) — never drawing a tile smaller than a thumb, past which it
+ * pans.
  *
  * Pinch or wheel to zoom, drag the empty table to pan, all confined to this
  * box (`touch-action: none` here and nowhere else, so the page itself never
@@ -395,10 +395,8 @@ export function KumimojiTable({
       )}
       {readOnly ? null : (
         /*
-         * FIT AND THE PAD (`ViewPad`, shared with Tsunagi's big boards). The owner,
-         * 2026-09-26: "the mouse wheel zooms the table nicely, but there are no
-         * controls on the page". A press is a gesture like any other, so the
-         * view is the player's own until Fit.
+         * FIT AND THE PAD (`ViewPad`, shared with Tsunagi's big boards). A press is
+         * a gesture like any other, so the view is the player's own until Fit.
          */
         <ViewPad fitted={fitted} onFit={() => setFitted(true)} onPress={press} onTurn={onTurn === undefined ? undefined : turnOnce} label={say("pmaze.pad.moveZoomTable")} testId="kumimoji" />
       )}

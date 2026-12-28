@@ -6,13 +6,11 @@ import { describe, expect, it } from "vitest";
 /**
  * A CHOICE OF WHAT A PAGE SHOWS IS DRAWN AS TABS, never as a row of filled pills.
  *
- * The owner, 2026-09-25, at /xp and /players beside My games: "we are using tabs vs
- * buttons... should be tabs everywhere right?" Seven rows of dark pills chose
- * what a page listed — who, which XP, which view of the champions, a game's
- * letter and kind, the open seats' pace, rating and penalty, the backlog's
- * status, the record's format — and each had its own copy of the classes. They
- * are `ViewTabs` now, and this fails the build when a file draws the filled pill
- * again beside a selected state.
+ * Seven rows of dark pills chose what a page listed — who, which XP, which view of
+ * the champions, a game's letter and kind, the open seats' pace, rating and
+ * penalty, the backlog's status, the record's format — and each had its own copy of
+ * the classes. They are `ViewTabs` now, and this fails the build when a file draws
+ * the filled pill again beside a selected state.
  *
  * The files below draw the same fill for a reason that is not a view switch,
  * each with the reason beside it.

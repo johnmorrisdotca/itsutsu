@@ -309,12 +309,11 @@ export const XP_EVENT_SPECS: Record<XpEventType, XpEventSpec> = {
     kanji: "解決",
     cap: 6,
   },
-  /* A word played out to its last guess without being found. The owner,
-     2026-09-25: "losing the game should give you 0 points... and you probably
-     get at least 1 XP or something." A fifth of `puzzleSolved`, so trying is
-     worth something and finding is worth far more; keyed on the grid like the
-     solve, so one word pays once, and under the same daily allowance. A
-     puzzle whose countdown ran out (`puzzleClock.ts`) is played out too. */
+  /* A word played out to its last guess without being found. A fifth of
+     `puzzleSolved`, so trying is worth something and finding is worth far more;
+     keyed on the grid like the solve, so one word pays once, and under the same
+     daily allowance. A puzzle whose countdown ran out (`puzzleClock.ts`) is
+     played out too. */
   puzzleEnded: {
     points: 5,
     kanji: "挑戦",

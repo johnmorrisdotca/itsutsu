@@ -32,12 +32,11 @@ export const ANYONE = "anyone";
 /**
  * A COMPUTER PLAYER DRAWN AT RANDOM, from the programs that play the chosen game.
  *
- * The owner: "or a Bot, a random Bot or whatever other options the site has." A choice
- * of its own rather than a hidden default, and a word rather than an id, because
- * nobody has been drawn yet: the draw is made once, when Begin creates the game
- * (`drawnCreation`), and the doorstep names the programs it will be drawn from.
- * So the address carries "random" through a reload and back from the doorstep,
- * rather than pinning whichever program a first draw happened to pick.
+ * A choice of its own rather than a hidden default, and a word rather than an id,
+ * because nobody has been drawn yet: the draw is made once, when Begin creates the
+ * game (`drawnCreation`), and the doorstep names the programs it will be drawn from.
+ * So the address carries "random" through a reload and back from the doorstep, rather
+ * than pinning whichever program a first draw happened to pick.
  */
 export const RANDOM_COMPUTER = "random-computer";
 const MEMBER = "m:";

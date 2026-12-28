@@ -8,12 +8,11 @@ import { XP_EVENTS } from "@/lib/xp/xp.constants";
 /**
  * THE FAMILIES THAT WERE MERGED, AND THE ONE THING A MERGE CAN BREAK.
  *
- * Eleven families became eight on 2026-09-22 (the owner: "Less categories"), and
- * eight became seven on 2026-09-24 when the races joined Territory to make
- * room for a family of number puzzles. The
- * table itself is easy and nothing here guards the taste of it — which games
- * belong together is the site owner's call, and the titles are display and
- * free to be reworded.
+ * Eleven families became eight on 2026-09-22, and eight became seven on
+ * 2026-09-24 when the races joined Territory to make room for a family of number
+ * puzzles. The table itself is easy and nothing here guards the taste of it —
+ * which games belong together is the site owner's call, and the titles are
+ * display and free to be reworded.
  *
  * What is guarded is the KEY, because a key is a thing somebody has already
  * been paid under. `firstOfFamily` writes the family's key into the XP ledger,

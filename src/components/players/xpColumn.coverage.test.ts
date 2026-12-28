@@ -273,10 +273,9 @@ describe("a person's own page shows their standing where a stranger reads it", (
 
   it("draws it for a program too, so nothing hands the rule an engine name to refuse on", () => {
     /*
-     * The owner, on the live site: "i still don't see Levels for all equally and
-     * bots don't have XP". A program's page draws the block like anyone's, so
-     * the page passes the total and nothing that says what kind of member it
-     * is — and `MemberLevel` takes nothing of the sort.
+     * A program's page draws the block like anyone's, so the page passes the
+     * total and nothing that says what kind of member it is — and `MemberLevel`
+     * takes nothing of the sort.
      */
     const page = code(readFileSync("src/app/(site)/players/[slug]/page.tsx", "utf8"));
     expect(page).not.toMatch(/<MemberLevel[^>]*botTier/);

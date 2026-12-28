@@ -39,16 +39,14 @@ export const dynamic = "force-dynamic";
  * BOTS IS ITS OWN TAB RATHER THAN A SECTION OF MEMBERS. The computer players
  * were in that list among the people, and to an operator they are a different
  * kind of row: nothing to shut, no name to take off, nobody to write to, and
- * four facts the members list does not carry. The owner: "A Bots tab is good to
- * split up Members from Bots." It sits beside the members rather than after
- * the work, because it answers the same question one category along.
+ * four facts the members list does not carry. It sits beside the members rather
+ * than after the work, because it answers the same question one category along.
  */
 /*
- * Short, plain names (the owner, 2026-09-26: "more concise or tech friendly tab
- * titles. Some are weird.") — and the addresses say the same ("You should make
- * the URLs match though"): /admin/settings, /admin/tickets. No redirect from
- * the old ones, as this site keeps none. Access is the codes and tokens,
- * Tickets the board and the releases; not "Board", which here means a game's.
+ * Short, plain names — and the addresses say the same ("You should make the
+ * URLs match though"): /admin/settings, /admin/tickets. No redirect from the
+ * old ones, as this site keeps none. Access is the codes and tokens, Tickets
+ * the board and the releases; not "Board", which here means a game's.
  */
 const TABS: Tab[] = [
   { key: "access", label: "Access", kanji: "門" },

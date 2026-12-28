@@ -128,10 +128,9 @@ for (const path of PAGES) {
 /**
  * AND EVERY CONTROL IS BIG ENOUGH TO PRESS.
  *
- * The owner, 2026-09-21: "in mobile, the buttons are small, targets are hard to
- * hit." Measured before this: every button on the site stood 30 pixels, every
- * select 30, every text box 34 — and the members table carried forty-nine of
- * those buttons in its rows, which is where you challenge somebody.
+ * Measured before this: every button on the site stood 30 pixels, every select
+ * 30, every text box 34 — and the members table carried forty-nine of those
+ * buttons in its rows, which is where you challenge somebody.
  *
  * FORTY-FOUR is the number, from the platform guidelines both phones ship,
  * and `TAP_HEIGHT` is how it is applied: below `sm` only, so a pointer is left

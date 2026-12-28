@@ -11,11 +11,9 @@ import type { PartyRaceRules } from "./partyRace.types";
 /**
  * CHINESE CHECKERS FOR TWO TO SIX, PASSED ROUND ONE DEVICE.
  *
- * The owner, 2026-09-28: "the Chinese checkers is a game for six people I believe
- * and we should also allow people to play that in a pass and play sort of
- * way." The rated game is for two and stays exactly as it is; this is the
- * same board and the same moves for a table of friends, kept in the browser
- * and never written anywhere.
+ * The rated game is for two and stays exactly as it is; this is the same board
+ * and the same moves for a table of friends, kept in the browser and never
+ * written anywhere.
  *
  * NOTHING ABOUT HOW A PIECE MOVES IS WRITTEN HERE. The star, its six points
  * and the step-or-chain-of-jumps are the two-player game's own functions in

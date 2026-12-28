@@ -83,7 +83,7 @@ const WORDS = ["acid", "zebra", "mango", "flock"];
 beforeEach(() => {
   rows = [
     member({ id: SAKURA, name: "Sakura S.", email: null }),
-    member({ id: "j0hnjdxxxxxxxxxx", name: "John", email: "john@spxis.com" }),
+    member({ id: "j0hnjdxxxxxxxxxx", name: "John", email: "operator@example.test" }),
   ];
   writes = [];
   create.mockClear();
@@ -343,11 +343,9 @@ describe("clearPhrase", () => {
 
 describe("four words given at a seat", () => {
   /*
-   * The half that was missing, and the whole point of the feature. The owner: "We
-   * don't sign in. She is signed in. We are providing the words to be
-   * associated with my account. That's the point." Verification alone could
-   * only serve somebody who had already set words from a device signed in as
-   * them — which is the one thing this exists to avoid needing.
+   * The half that was missing, and the whole point of the feature. Verification
+   * alone could only serve somebody who had already set words from a device
+   * signed in as them — which is the one thing this exists to avoid needing.
    *
    * WHO IS TAPPED, NOT TYPED, so every case here claims by member id — the shape
    * the seat actually sends, off the list in `seatPick.ts`. The name shape is

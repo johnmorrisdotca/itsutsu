@@ -227,9 +227,8 @@ export function FinishedPuzzle({
   // A Kumimoji is its crossword, laid out on its table and fitted to the box; it keeps no steps to replay.
   /*
    * A Tsunagi board drawn as Tsunagi draws it, never as paper: its marbles, and its
-   * lines where the answer is shown; the marbles alone where it is kept back.
-   * It had no branch here, so a solve's page drew an empty white square (the owner,
-   * 2026-09-26: "How is this a solved puzzle?").
+   * lines where the answer is shown; the marbles alone where it is kept back. It
+   * had no branch here, so a solve's page drew an empty white square.
    */
   if (kind === "tsunagi") {
     const layout = decodeLayout(givens, size);

@@ -1,9 +1,9 @@
 import { expect, test } from "@playwright/test";
 
 /**
- * A GAME MADE OF ITS OWN GAMES (the owner, 2026-09-10): the final positions of the
- * last games played out, on the game's page, each leading to its game — for
- * members; a visitor is shown what the panel is and the way to ask in.
+ * A GAME MADE OF ITS OWN GAMES: the final positions of the last games played out,
+ * on the game's page, each leading to its game — for members; a visitor is shown
+ * what the panel is and the way to ask in.
  *
  * It asserts the SHAPE rather than a count: the tiles are kept for an hour
  * (`realGames.ts`), so what a run sees depends on which games existed when the

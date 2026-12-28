@@ -34,11 +34,10 @@ export function partyAddress(game: PartyGame): string {
 
 /**
  * WHO IS PLAYING, before the deal: a name for each seat, or none for "Player
- * 2", or a computer — "Computer 1", which plays its own turns (the owner,
- * 2026-09-28: "Also you can add computer bots"). At least one seat is a
- * person's. Typed here, on the play page, rather than on the set-up screen,
- * so the set-up screen keeps one height whatever number is chosen; kept only
- * in this browser, the names filled from the last game's.
+ * 2", or a computer — "Computer 1", which plays its own turns. At least one
+ * seat is a person's. Typed here, on the play page, rather than on the set-up
+ * screen, so the set-up screen keeps one height whatever number is chosen; kept
+ * only in this browser, the names filled from the last game's.
  */
 export function KumimojiPartyNames({
   count,

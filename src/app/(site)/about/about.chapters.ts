@@ -44,10 +44,9 @@ export type AboutChapter = (typeof ABOUT_CHAPTERS)[keyof typeof ABOUT_CHAPTERS];
  * The first is the bare address, so a link to /about is still a link to the
  * page's opening rather than to a query string.
  *
- * ONE WORD A TAB. The owner, 2026-09-26: "About page Tabs are too long and
- * scroll." With the chapters' full names the strip ran past the page's width
- * and scrolled sideways on a desktop. A tab is the way to a chapter, not its
- * title: each section's heading inside the page keeps its full name.
+ * ONE WORD A TAB. With the chapters' full names the strip ran past the page's
+ * width and scrolled sideways on a desktop. A tab is the way to a chapter, not
+ * its title: each section's heading inside the page keeps its full name.
  */
 export const ABOUT_TABS: Tab[] = [
   { key: ABOUT_CHAPTERS.story, label: "Story", kanji: "由来" },

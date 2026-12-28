@@ -2,9 +2,8 @@
 import type { KeptReport } from "./kept.types";
 
 /**
- * THE DEVICE'S QUEUE OF GAMES TO FILE, so a game played with no connection
- * still reaches its player's history. The owner, 2026-09-30: "Sometimes the games
- * are played off-line not sure that once you get back online then you post".
+ * THE DEVICE'S QUEUE OF GAMES TO FILE, so a game played with no connection still
+ * reaches its player's history.
  *
  * One entry a game, by the id its browser gave it, holding the latest report
  * of it: a newer report of the same game replaces an older one, since the

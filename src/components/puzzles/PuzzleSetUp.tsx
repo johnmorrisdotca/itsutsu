@@ -209,9 +209,7 @@ export function PuzzleSetUp({
       {/*
         THE BOARD AND ITS SIZES SIDE BY SIDE, as a game's set-up draws them
         (`GameAndBoardChooser`): the live preview at the size and level chosen,
-        and, where the puzzle is drawn on the board itself, its colours under
-        it. The owner, 2026-09-25: "we aren't showing the Preview Board. Show the
-        Preview Board too. And the Board colour options."
+        and, where the puzzle is drawn on the board itself, its colours under it.
       */}
       {sized === undefined ? (
         <PuzzleBoardAndSizes kind={kind} size={size} onSize={setOwnSize} level={level} appearance={{ ...appearance, felt }} onFelt={chooseFelt} words={count} jirai={jiraiWay} suido={kind === "suido" ? { pipes: suido.pipes, squares: suido.squares } : undefined} />
@@ -219,11 +217,9 @@ export function PuzzleSetUp({
 
       {/*
         THE PUZZLE'S OWN SETTINGS, UNDER A HEADING, BELOW THE CHOICE OF PUZZLE —
-        where a game's opponent and rules are. The owner, 2026-09-24: "Numbers
-        introduced Difficulty which takes up space that the others didn't.
-        Probably should just go with the rest of customization / settings later
-        below." What each size is for goes here too: it was a paragraph under
-        the size tiles, and made that column a different height for every puzzle.
+        where a game's opponent and rules are. What each size is for goes here
+        too: it was a paragraph under the size tiles, and made that column a
+        different height for every puzzle.
       */}
       {/*
         OPTIONS ON THE LEFT, THE TWO PLAY BUTTONS BIG ON THE RIGHT, from a
@@ -277,8 +273,7 @@ export function PuzzleSetUp({
           {levelBlurbIn(kind, level, say.locale)}
         </p>
         {/*
-          ONE WORD OR TWO: a Gomoji's Futago (`futago.ts`). The owner, 2026-09-26:
-          "a Gomoji mode with two hidden words at once… Use our own name."
+          ONE WORD OR TWO: a Gomoji's Futago (`futago.ts`).
         */}
         {spec.wordGrid === undefined ? null : <FutagoChips kind={kind} size={size} level={level} chosen={words} onChoose={(chosen) => { setWords(chosen); if (chosen > 1) setWay("find"); }} />}
         {/*
@@ -289,10 +284,8 @@ export function PuzzleSetUp({
         */}
         {spec.wordGrid === undefined ? null : <PlayWayChips kind={kind} size={size} level={level} offered={offersDodge(kind)} chosen={played} onChoose={(chosen) => { setWay(chosen); if (chosen !== "find") setWords(1); }} />}
         {/*
-          STRICT, a choice at every level. The owner, 2026-09-25: "have an option
-          strict mode for Hard where you have to play the Green items on the same
-          location like you have now. right now there are no real options for the
-          game." It was hard itself until then; now hard is the count of guesses.
+          STRICT, a choice at every level. It was hard itself until then; now
+          hard is the count of guesses.
         */}
         {spec.strict === true ? (
           <div className="grid grid-cols-3 gap-1.5 pt-1 sm:flex sm:flex-wrap" role="radiogroup" aria-label={say("pset.strict")}>
@@ -317,11 +310,9 @@ export function PuzzleSetUp({
           </p>
         ) : null}
         {/*
-          HEAD START, easy only (`headStart.ts`). The owner, 2026-09-26: "add another
-          game option for easy mode… a random N chars based on word size, will
-          already be eliminated for you on the keyboard." Drawn at every level so
-          the screen never changes height when the level does; at medium and
-          hard its chips are switched off and the line under them says why.
+          HEAD START, easy only (`headStart.ts`). Drawn at every level so the screen
+          never changes height when the level does; at medium and hard its chips are
+          switched off and the line under them says why.
         */}
         {offersHeadStart(kind, "easy") ? (
           <HeadStartChips kind={kind} size={size} level={level} chosen={headStart} onChoose={setHeadStart} words={count} dodge={dodging} backwards={turned} />
@@ -384,10 +375,8 @@ export function PuzzleSetUp({
         </div>
         )}
         {/*
-          HINT, chosen here or not at all. The owner, 2026-09-24: "when a user wants a
-          HINT button they can add as an option for these games... and when
-          pressed, we highlight what's wrong." Off by default; the button is
-          always on the puzzle, disabled with its reason when it was not chosen.
+          HINT, chosen here or not at all. Off by default; the button is always on the
+          puzzle, disabled with its reason when it was not chosen.
         */}
         <div className="grid grid-cols-3 gap-1.5 pt-1 sm:flex sm:flex-wrap" role="radiogroup" aria-label={say("pset.hints")}>
           {[false, true].map((each) => (

@@ -9,7 +9,7 @@ import { PUZZLE_CLOCK, PUZZLE_COUNTDOWN, PUZZLE_COUNTDOWN_URGENT } from "./puzzl
 
 /**
  * A COUNTDOWN WHERE THE CLOCK IS, counting down: the animal it is, and the time
- * left. The owner, 2026-09-26: "a real-time race against a ticking clock".
+ * left.
  *
  * Seen: the last ten seconds are vermilion, bold and ringed, so the hurry is
  * not in the colour alone. Heard: the visible figure is a `timer`, which a

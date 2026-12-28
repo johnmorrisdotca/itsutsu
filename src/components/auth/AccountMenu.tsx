@@ -26,7 +26,7 @@ import { useSitePathname } from "@/lib/stranger/useSitePathname";
 const MENU_WIDTH_PX = 256;
 const MENU_EDGE_PX = 16;
 
-// `py-1.5` for the desk, where `TAP_HEIGHT` gives no height and the items sat touching (the owner, 2026-09-24: "compressed").
+// `py-1.5` for the desk, where `TAP_HEIGHT` gives no height and the items sat touching.
 const ITEM = `flex items-center rounded-lg px-2 py-1.5 text-ink-soft hover:bg-rule/40 hover:text-ink ${TAP_HEIGHT}`;
 const DIVIDER = "my-1.5 border-t border-rule";
 
@@ -34,12 +34,9 @@ const DIVIDER = "my-1.5 border-t border-rule";
  * Who is signed in, in the header — one control that opens everything about
  * the reader's own account.
  *
- * The owner, 2026-09-23: "The Profile (name) Inbox and SIgnout can all be one
- * menu item. Where you click on the Name to get a menu … that way the header is
- * always the same regardless of role." So the bar holds the sections of the
- * site and then this, and nothing else: the Admin link that used to sit in the
- * bar for the operator alone lives in here, which is what keeps the bar the
- * same for everybody.
+ * The bar holds the sections of the site and then this, and nothing else: the
+ * Admin link that used to sit in the bar for the operator alone lives in here,
+ * which is what keeps the bar the same for everybody.
  *
  * A stranger sees the way in. Anybody signed in sees their picture (or their
  * initial) and name; the popup holds, between dividers, who they are, their
@@ -187,8 +184,9 @@ export function AccountMenu({
           className={`absolute top-full z-50 mt-2 rounded-2xl border border-rule-strong/70 bg-paper p-2 text-sm shadow-lg ${alignLeft ? "left-0" : "right-0"}`}
           style={{ width: MENU_WIDTH_PX, maxWidth: `calc(100vw - ${MENU_EDGE_PX * 2}px)` }}
           data-testid="account-menu-panel"
-          // A language chosen here does not close it on a page with one address (the owner, 2026-09-24); on an open page it goes to another address.
-          // Any link followed from here closes it — `/admin/tickets` from `/admin` keeps the path, so the address alone would not.
+          // A language chosen here does not close it on a page with one address; on an open page it goes to another
+          // address. Any link followed from here closes it — `/admin/tickets` from `/admin` keeps the path, so the
+          // address alone would not.
           onClick={(event) => {
             const target = event.target as HTMLElement;
             // A link is a departure and shuts the menu; a language is not, and does not.

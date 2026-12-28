@@ -173,10 +173,7 @@ export const PUZZLE_LEVEL_DISPLAY: Record<PuzzleLevel, { label: string; kanji: s
 };
 
 /**
- * HOW MANY TIMES CHECK MAY BE PRESSED: no limit, three, or one. The owner,
- * 2026-09-24: "We should have difficulty or game ending rules where, should
- * they choose this level, they only get 3 CHECKS, or 1 CHECK... or unlimited
- * CHECKS. That should be an option."
+ * HOW MANY TIMES CHECK MAY BE PRESSED: no limit, three, or one.
  *
  * Running out takes the help away and does NOT end the puzzle. Sudoku.com
  * ends a game at three mistakes, but there every wrong entry is marked the
@@ -201,11 +198,9 @@ export function isCheckAllowance(value: unknown): value is number | null {
 }
 
 /**
- * THE COUNTDOWNS, slowest first, as the set-up offers them. The owner, 2026-09-26,
- * reading about Speed Wordle: "we could have a TURTLE mode, RABBIT mode and
- * some other animal in between... fast one being like 1 minute counter.
- * turtle being 5 minutes". Called Tortoise here, as the fable has it. `ms` is
- * null for none: the clock counts up and nothing runs out.
+ * THE COUNTDOWNS, slowest first, as the set-up offers them. Called Tortoise here,
+ * as the fable has it. `ms` is null for none: the clock counts up and nothing runs
+ * out.
  */
 export const PUZZLE_CLOCKS = { none: "none", tortoise: "tortoise", fox: "fox", rabbit: "rabbit" } as const satisfies Record<PuzzleClock, PuzzleClock>;
 
@@ -226,13 +221,12 @@ export function offersClock(kind: PuzzleKind): boolean {
 
 /**
  * Hidden Stones is made at eight sides and offered at four — Beginner, Standard,
- * Long and Longest — because the set-up screen keeps room for four boards and
- * no more (see `offered`). The owner, 2026-09-26: "is it possible to add a 12x12
- * game? and a beginner 4x4 game?" The two new ones took the ends, and 9×9
- * stayed between the everyday 7×7 and the 12×12 as the step up; 5×5, 6×6,
- * 8×8 and 10×10 stay in `sizes` for anything already made at them. A 4×4 is
- * made easy only (`levelsAt`): it has two possible answers, and looking
- * always tells them apart.
+ * Long and Longest — because the set-up screen keeps room for four boards and no
+ * more (see `offered`). The two new ones took the ends, and 9×9 stayed between
+ * the everyday 7×7 and the 12×12 as the step up; 5×5, 6×6, 8×8 and 10×10 stay in
+ * `sizes` for anything already made at them. A 4×4 is made easy only
+ * (`levelsAt`): it has two possible answers, and looking always tells them
+ * apart.
  */
 /** The longest answer a word puzzle can hand in: every guess its most generous level gives, of its longest word. */
 const WORD_ANSWER_MOST = MOST_GUESSES * LONGEST_WORD;
@@ -1395,11 +1389,10 @@ export const PUZZLE_DISPLAY: Record<PuzzleKind, VariantCopy> = {
       "1 suit plays both decks as eight sets of spades, and is the gentle game; 2 suits is spades and hearts; 4 suits is the full two decks, and hard. Every deal is one our solver has already won, so every one can be won.",
   },
   /*
-   * MAHJONG SOLITAIRE, the tile-matching patience game (the owner, 2026-09-29:
-   * "MahJong game where you match up piles of those CHIPS things"). The name
-   * is the generic one it is searched for by; the names it is sold under
-   * belong to their owners and are not used here. The set is the Japanese
-   * one, drawn for this site (`MahjongTileFace`). 牌合わせ, "matching tiles".
+   * MAHJONG SOLITAIRE, the tile-matching patience game. The name is the generic
+   * one it is searched for by; the names it is sold under belong to their
+   * owners and are not used here. The set is the Japanese one, drawn for this
+   * site (`MahjongTileFace`). 牌合わせ, "matching tiles".
    */
   mahjong: {
     label: "Mahjong Solitaire",

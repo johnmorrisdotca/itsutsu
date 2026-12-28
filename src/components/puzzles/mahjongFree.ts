@@ -54,11 +54,8 @@ export const useMahjongFree = free.use;
 export const writeMahjongFree = free.write;
 
 /**
- * FIND: pointing at or choosing a tile lights every tile that matches it.
- * The owner, 2026-10-01: "Add Find mode... when on, anything you highlight/select
- * will help find and highlight (in a slightly different colour right?) the
- * matching pair, if valid." Off unless turned on, since it gives away what
- * the game asks a player to look for.
+ * FIND: pointing at or choosing a tile lights every tile that matches it. Off
+ * unless turned on, since it gives away what the game asks a player to look for.
  */
 const find = deviceChoice(MAHJONG_FIND_STORAGE_KEY, "itsutsu:mahjong-find", false);
 export const useMahjongFind = find.use;

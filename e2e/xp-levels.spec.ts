@@ -157,9 +157,8 @@ test("a level the ladder does not have is not found", async ({ page }) => {
 
 test("a rung the reader is not on says which one they are on, and leads there", async ({ page }) => {
   /*
-   * The owner, 2026-09-25, on the page for 73 while standing on 74: "If I'm level
-   * 74, why do I not show up in the list???" The top rung is one nobody in the
-   * suite stands on, so the reader here is somewhere below it.
+   * The top rung is one nobody in the suite stands on, so the reader here is
+   * somewhere below it.
    */
   await page.goto(`/xp/levels/${XP_LEVELS}`);
   const line = page.getByTestId("level-you-are-link");

@@ -51,15 +51,13 @@ function headingOf(game: string, title: string, say: Say): string {
 /**
  * A GAME FOR THE WHOLE TABLE, ON ONE DEVICE, at /games/<slug>/pass-and-play.
  *
- * Chinese Checkers for two, three, four or six, passed round one phone or
- * tablet (the owner, 2026-09-28), Pair Go: Go for two teams of two, taking
- * turns, Halma for four racing corner to corner, and Block Five for four
- * laying shapes out from their corners. Beside `/play`, the practice board for two: this is its own address
- * because it is its own game — more players than the two seats a board has —
- * and only the games in `PARTY_PLAY_GAMES` answer here, each through its row
- * in `PARTY_TABLES`. And every party game (`PartyKind`: Dots and Boxes for
- * two to six, Mancala for two), for which this table is the only way to
- * play, through its row in `PARTY_KIND_TABLES`.
+ * Chinese Checkers for two, three, four or six, passed round one phone or tablet, Pair Go: Go for two teams
+ * of two, taking turns, Halma for four racing corner to corner, and Block Five for four laying shapes out
+ * from their corners. Beside `/play`, the practice board for two: this is its own address because it is its
+ * own game — more players than the two seats a board has — and only the games in `PARTY_PLAY_GAMES` answer
+ * here, each through its row in `PARTY_TABLES`. And every party game (`PartyKind`: Dots and Boxes for two
+ * to six, Mancala for two), for which this table is the only way to play, through its row in
+ * `PARTY_KIND_TABLES`.
  *
  * Playing is for members, as every board is: the gate lets nobody in here
  * without an invite, and the game's own page, which a stranger can read, is

@@ -33,10 +33,9 @@ describe("the standing worth printing beside a name", () => {
   it("puts a program where its total puts it, like anyone — the owner: bots have XP", () => {
     /*
      * This used to answer null for a member with an engine name, and `awardXp`
-     * refused to pay one. The owner, on the live site: "i still don't see Levels
-     * for all equally and bots don't have XP". A program earns from its games
-     * and stands on the same ladder; there is no second question here about
-     * WHO, so the type no longer carries an engine name at all.
+     * refused to pay one. A program earns from its games and stands on the same
+     * ladder; there is no second question here about WHO, so the type no longer
+     * carries an engine name at all.
      */
     expect(levelShown({ xp: 0 })).toBe(1);
     expect(xpShown({ xp: 0 })).toBe(0);

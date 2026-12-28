@@ -349,9 +349,9 @@ test.describe("Tsunagi's next level", () => {
 });
 
 /*
- * CHECK: WHICH PAIRS ARE NOT JOINED YET. The owner, 2026-09-26: a button that
- * flashes the colours whose lines are not complete, for somebody who overlooks
- * a pair that only looks connected. It says which pairs, never where a line goes.
+ * CHECK: WHICH PAIRS ARE NOT JOINED YET. A button that flashes the colours whose
+ * lines are not complete, for somebody who overlooks a pair that only looks
+ * connected. It says which pairs, never where a line goes.
  */
 test.describe("Tsunagi's Check", () => {
   test.use({ viewport: { width: 1280, height: 1100 } });
@@ -383,9 +383,9 @@ test.describe("Tsunagi's Check", () => {
 
 /*
  * A SOLVED LEVEL OPENS SOLVED; RESTART PLAYS IT AGAIN; ATTEMPTS ARE COUNTED.
- * The owner, 2026-09-26: opening a completed level shows it solved, not a fresh
- * board; only Restart starts it again; the attempts at each level are kept
- * and shown beside it. Counted on the account, so they survive leaving.
+ * Opening a completed level shows it solved, not a fresh board; only Restart
+ * starts it again; the attempts at each level are kept and shown beside it.
+ * Counted on the account, so they survive leaving.
  */
 test.describe("a Tsunagi level already solved", () => {
   test.use({ viewport: { width: 1280, height: 1100 } });
@@ -525,13 +525,11 @@ for (const width of [390, 820, 1024, 1280]) {
 }
 
 /*
- * CHOOSING A LEVEL NEVER MOVES THE PAGE. The set-up's preview is the chosen
- * level's own board (the owner, 2026-09-26: "the board should be a preview that
- * changes with each choice"), and like every set-up, nothing on it changes
- * height as something is chosen (the owner, 2026-09-24: "We cannot have the heights
- * change in Mobile or Desktop"). Chosen in turn: a plain level, a block's
- * lesson and its test, one solved and one locked — the preview, its caption,
- * Start and the chips under it each keep the room their longest takes.
+ * CHOOSING A LEVEL NEVER MOVES THE PAGE. The set-up's preview is the chosen level's
+ * own board, and like every set-up, nothing on it changes height as something is
+ * chosen. Chosen in turn: a plain level, a block's lesson and its test, one solved
+ * and one locked — the preview, its caption, Start and the chips under it each keep
+ * the room their longest takes.
  */
 for (const width of [390, 1280]) {
   test(`choosing levels never changes the set-up's height, at ${width}px`, async ({ page }) => {

@@ -81,41 +81,41 @@ describe("session signing", () => {
 
 describe("the operator allowlist", () => {
   it("recognises an allowed email whatever its casing", () => {
-    withEnv({ ADMIN_EMAILS: "john@spxis.com" });
-    expect(isAdminEmail("john@spxis.com")).toBe(true);
-    expect(isAdminEmail("  John@SPXIS.com ")).toBe(true);
+    withEnv({ ADMIN_EMAILS: "operator@example.test" });
+    expect(isAdminEmail("operator@example.test")).toBe(true);
+    expect(isAdminEmail("  Operator@EXAMPLE.test ")).toBe(true);
   });
 
   it("recognises nobody when the list is unset", () => {
     withEnv({ ADMIN_EMAILS: undefined });
-    expect(isAdminEmail("john@spxis.com")).toBe(false);
+    expect(isAdminEmail("operator@example.test")).toBe(false);
   });
 
   it("does not treat an empty email as allowed", () => {
-    withEnv({ ADMIN_EMAILS: "john@spxis.com" });
+    withEnv({ ADMIN_EMAILS: "operator@example.test" });
     for (const value of ["", "   ", null, undefined]) {
       expect(isAdminEmail(value)).toBe(false);
     }
   });
 
   it("accepts several operators", () => {
-    withEnv({ ADMIN_EMAILS: "john@spxis.com, someone@else.com" });
+    withEnv({ ADMIN_EMAILS: "operator@example.test, someone@else.com" });
     expect(isAdminEmail("someone@else.com")).toBe(true);
   });
 });
 
 describe("operator sign-in", () => {
   it("needs both the right email and the right token", () => {
-    withEnv({ ADMIN_EMAILS: "john@spxis.com", ADMIN_TOKEN: "correct-horse" });
+    withEnv({ ADMIN_EMAILS: "operator@example.test", ADMIN_TOKEN: "correct-horse" });
 
-    expect(isOperatorLogin("john@spxis.com", "correct-horse")).toBe(true);
-    expect(isOperatorLogin("john@spxis.com", "wrong")).toBe(false);
+    expect(isOperatorLogin("operator@example.test", "correct-horse")).toBe(true);
+    expect(isOperatorLogin("operator@example.test", "wrong")).toBe(false);
     expect(isOperatorLogin("someone@else.com", "correct-horse")).toBe(false);
   });
 
   it("lets nobody in when no token is configured", () => {
-    withEnv({ ADMIN_EMAILS: "john@spxis.com", ADMIN_TOKEN: undefined });
-    expect(isOperatorLogin("john@spxis.com", "")).toBe(false);
-    expect(isOperatorLogin("john@spxis.com", "anything")).toBe(false);
+    withEnv({ ADMIN_EMAILS: "operator@example.test", ADMIN_TOKEN: undefined });
+    expect(isOperatorLogin("operator@example.test", "")).toBe(false);
+    expect(isOperatorLogin("operator@example.test", "anything")).toBe(false);
   });
 });

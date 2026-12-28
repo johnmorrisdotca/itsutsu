@@ -14,11 +14,7 @@ import { loadEveryWordList } from "./wordLists";
 test.beforeAll(loadEveryWordList);
 
 /**
- * A FINISHED PUZZLE IS WATCHED AGAIN, NOT JUST LOOKED AT. The owner, 2026-09-26:
- * "viewing past game shows no scrubber and doesn't have the option to View As
- * a Modal", "this game doesn't even look solved and it was in completed
- * games", and on Gomoji's standings "more tabular… the points they got… I
- * can't view the games that were played!"
+ * A FINISHED PUZZLE IS WATCHED AGAIN, NOT JUST LOOKED AT.
  *
  * Each case drives what a reader drives — solving by pressing cells and keys,
  * a time or a Replay on a board, the ⤢ in the board's corner — and brings its

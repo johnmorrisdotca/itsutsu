@@ -10,11 +10,8 @@ import { languageOf } from "./code";
 import { hiddenWordsOf } from "./futago";
 
 /**
- * GOMOJI'S HEAD START (先手, the name and kanji a game's head start has on
- * this site). The owner, 2026-09-26: "add another game option for easy mode: start
- * seed chars (pick name), when selected a random N chars based on word size,
- * will already be eliminated for you on the keyboard. Like a free word guess
- * without taking up size on the board."
+ * GOMOJI'S HEAD START (先手, the name and kanji a game's head start has on this
+ * site).
  *
  * Chosen on the set-up screen, at easy only, off unless chosen. With it on the
  * keyboard opens with as many keys grey as the word has letters (or kana) —

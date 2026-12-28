@@ -4,9 +4,7 @@ import type { ResultMarkProps } from "./resultMark.types";
 /**
  * HOW ONE GAME ENDED, AT A GLANCE: a tick for a win or a solve, a cross for a
  * loss, a give-up or a clock run out, a bar for a draw or a game nobody
- * finished. The owner, 2026-09-29: "let's show a checkmark for success/win/ an
- * appropriate icon for loss/fail/quit any other icon for othe rste?
- * incomlete/abanoned/something? if we need a third state I'm ok with it".
+ * finished.
  *
  * Beside the words, never instead of them: the mark is hidden from a screen
  * reader, which reads the words it stands beside. Drawn in SVG with no text,

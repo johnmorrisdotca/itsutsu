@@ -90,9 +90,8 @@ test.describe("the game record", () => {
   });
 
   /*
-   * The owner, 2026-09-25: "Player Search Names input is 2nd row... should all be
-   * ONE row." On a wide screen the search box and every select beside it share
-   * one line: the box used to sit under its own label, a line below the rest.
+   * On a wide screen the search box and every select beside it share one line:
+   * the box used to sit under its own label, a line below the rest.
    */
   test("the filters sit on one row on a wide screen, the player search included", async ({ page }) => {
     await page.setViewportSize({ width: 1280, height: 900 });

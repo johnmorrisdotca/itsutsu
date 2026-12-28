@@ -300,13 +300,11 @@ export type SeatPhraseOutcome =
  * Four words given at a seat: checked against the account if it has words, and
  * BOUND to it if it has none.
  *
- * THIS IS THE POINT OF THE FEATURE AND IT WAS THE HALF THAT WAS MISSING. The owner:
- * "We don't sign in. She is signed in. We are providing the words to be
- * associated with my account. That's the point." What shipped could only ever
- * verify words that already existed, which meant they had to be set from a
- * device already signed in as you — the one thing the feature exists to avoid.
- * Arriving at somebody else's tablet with no words and no other device left you
- * stuck, which is exactly the case it was built for.
+ * THIS IS THE POINT OF THE FEATURE AND IT WAS THE HALF THAT WAS MISSING. What
+ * shipped could only ever verify words that already existed, which meant they had
+ * to be set from a device already signed in as you — the one thing the feature
+ * exists to avoid. Arriving at somebody else's tablet with no words and no other
+ * device left you stuck, which is exactly the case it was built for.
  *
  * So an account with no words yet takes the four it is given. **First words
  * win**, and the risk of that is one the owner has weighed and accepted in terms

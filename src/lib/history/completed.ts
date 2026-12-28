@@ -5,14 +5,11 @@ import type { HistoryEntry } from "./everyGame.types";
 import type { MyGame } from "./myGames.types";
 
 /**
- * THE COMPLETED TAB IS ONE LIST. The owner, 2026-09-30: "Complete games page should
- * list everything together. Right now it's grouped so need to go down low to
- * see some stuff. We don't want things buried." It was the finished games,
- * then the finished tables under them, with the puzzles in a column beside
- * (below, on a phone). Now every kind of finished game is one row in one list,
- * newest first by when it ended: games between two seats, tables on several
- * devices, games passed round one screen, and puzzles, each drawn by its own
- * row so nothing it said before is lost.
+ * THE COMPLETED TAB IS ONE LIST. It was the finished games, then the finished
+ * tables under them, with the puzzles in a column beside (below, on a phone). Now
+ * every kind of finished game is one row in one list, newest first by when it
+ * ended: games between two seats, tables on several devices, games passed round one
+ * screen, and puzzles, each drawn by its own row so nothing it said before is lost.
  *
  * Paged by time: each kind is read a page deep strictly before the page's
  * start, the four are merged and cut to a page, and the next page starts

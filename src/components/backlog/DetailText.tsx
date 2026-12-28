@@ -5,13 +5,11 @@ import { useState } from "react";
 /**
  * A request's detail, shown short until somebody wants the whole of it.
  *
- * The owner, reading the board: "where is the simple ticket about showing only part
- * of the text and click to expand???" There was no ticket — he had asked and
- * it had lived in a chat window — but the need is plain the moment you open
- * the page. A detail here is a summary of a conversation nobody else was in,
- * so the gate requires it to say more than its title, and the good ones run to
- * several paragraphs. Thirty of those in a column is a board you scroll past
- * rather than read.
+ * There was no ticket — he had asked and it had lived in a chat window — but the
+ * need is plain the moment you open the page. A detail here is a summary of a
+ * conversation nobody else was in, so the gate requires it to say more than its
+ * title, and the good ones run to several paragraphs. Thirty of those in a column
+ * is a board you scroll past rather than read.
  *
  * A summary/details pair rather than a clamp and a button: it opens without
  * script, it is one element rather than a height guess, and the browser

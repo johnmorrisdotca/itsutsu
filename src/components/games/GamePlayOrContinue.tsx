@@ -14,14 +14,14 @@ import { goingAt } from "@/lib/history/goingAt";
  * in progress stays where it is (`GameInProgressOffer`, the same for every
  * game, as a puzzle's door has it).
  *
- * The owner, 2026-10-02: every game with one in progress offers Continue and New
- * game, not a lone Play. A game between members is kept on the server and
- * waits in My games, so New game is a plain link to the set-up screen, and the
- * others the member has at this game are named in a quiet line that leads to
- * My games. Read at request time in its own Suspense section with the plain
- * Play as its fallback, so the page's shell stays prerendered and a stranger,
- * or a member with nothing going, costs no more than one session read and
- * sees Play exactly as before. A signed-in view costs `goingAt`'s one read.
+ * Every game with one in progress offers Continue and New game, not a lone Play.
+ * A game between members is kept on the server and waits in My games, so New
+ * game is a plain link to the set-up screen, and the others the member has at
+ * this game are named in a quiet line that leads to My games. Read at request
+ * time in its own Suspense section with the plain Play as its fallback, so the
+ * page's shell stays prerendered and a stranger, or a member with nothing going,
+ * costs no more than one session read and sees Play exactly as before. A
+ * signed-in view costs `goingAt`'s one read.
  */
 export async function GamePlayOrContinue({ variant }: { variant: string }) {
   const memberId = await currentMemberId();

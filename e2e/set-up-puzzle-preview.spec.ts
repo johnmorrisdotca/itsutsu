@@ -5,11 +5,9 @@ import { ready } from "./support";
 /**
  * A PUZZLE'S OWN SET-UP SCREEN SHOWS ITS BOARD, AS A GAME'S DOES.
  *
- * The owner, 2026-09-25: "Board Game Setup pages look a little different from other
- * games... we aren't showing the Preview Board. Show the Preview Board too. And
- * the Board colour options." A game's set-up draws the live board with its
- * sizes beside it and, for a Reversi, the colour patches under it; a puzzle's
- * drew the sizes and the options and no board at all.
+ * A game's set-up draws the live board with its sizes beside it and, for a Reversi,
+ * the colour patches under it; a puzzle's drew the sizes and the options and no
+ * board at all.
  *
  * So: the preview is there, it is the puzzle at the size chosen, it stays one
  * box whatever size or level is pressed, and where the puzzle is drawn on the

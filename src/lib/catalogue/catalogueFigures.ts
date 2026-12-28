@@ -4,12 +4,10 @@ import type { RatingPool } from "@/lib/rating/pools";
  * What the games index says about each game and each family, decided without
  * a database.
  *
- * The owner, looking at /games: "we see there are 2 captures games in this
- * family... but don't see links to the leaderboards or extended stats. The Top
- * Winner of these leaderboards." Every figure the index prints is chosen here,
- * by value, so the choice can be tested with ties, empty games and programs in
- * it — and so there is ONE definition of "top player" for three views of the
- * catalogue rather than one per view.
+ * Every figure the index prints is chosen here, by value, so the choice can be
+ * tested with ties, empty games and programs in it — and so there is ONE
+ * definition of "top player" for three views of the catalogue rather than one
+ * per view.
  */
 
 /** One standing on one game's ladder in one pool, as the index reads it. */

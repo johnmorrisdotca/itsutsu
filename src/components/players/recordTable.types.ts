@@ -62,11 +62,10 @@ export type RecordColumns = {
    */
   xp?: boolean;
   /**
-   * IP, directly after XP. The owner, 2026-09-26: "Entire Site, tables where we show
-   * XP should probably also show IP." On wherever XP is, by the same default
-   * and for the same reason; off with `ip: false` only where XP is off, since
-   * the rows are games or sites and not people. `ipColumn.coverage.test.ts`
-   * holds the two switches together.
+   * IP, directly after XP. On wherever XP is, by the same default and for the same
+   * reason; off with `ip: false` only where XP is off, since the rows are games or
+   * sites and not people. `ipColumn.coverage.test.ts` holds the two switches
+   * together.
    */
   ip?: boolean;
   /** The heading over the actions column; absent means there are no actions. */

@@ -13,10 +13,9 @@ import { forgetLanguage, freshPuzzleSeed, ready } from "./support";
 import { loadEveryWordList } from "./wordLists";
 
 /**
- * WHAT A KANA GUESS MEANS, said quietly (the owner, 2026-11-02: "the user should be able to see what each guess means. Has to
- * be so subtle as to not ruin the UX."). A guessed row tapped puts "word: meaning" in the status line, which keeps its place
- * and its height; the hidden word's meaning is on the end card only once the round is over; a word with nothing quiet
- * to say shows nothing; and the dictionary is fetched, one small piece, only when somebody taps.
+ * WHAT A KANA GUESS MEANS, said quietly. A guessed row tapped puts "word: meaning" in the status line, which keeps its
+ * place and its height; the hidden word's meaning is on the end card only once the round is over; a word with nothing
+ * quiet to say shows nothing; and the dictionary is fetched, one small piece, only when somebody taps.
  *
  * Driven as a person does it: a tap on the row, the keys typed after it, on a phone's width and a desk's. The meanings
  * are worked out here from the same dictionary and the same rules the page uses, so the spec says what is expected

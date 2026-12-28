@@ -101,8 +101,7 @@ export function useSolve(
   const [now, setNow] = useState(0);
   const [done, setDone] = useState<Done | null>(null);
   /*
-   * PAUSE. The owner, 2026-09-24: "Also a Game Pause, since I notice there is a
-   * clock." The time paused so far, and when the pause now running began (null
+   * PAUSE. The time paused so far, and when the pause now running began (null
    * while solving). A pause stops the clock AND covers the grid (`SolvePaused`),
    * so it cannot be spent looking for free. Not in a race: a race's clock is the
    * server's, started at Start and stopped at the finish, and nothing in this

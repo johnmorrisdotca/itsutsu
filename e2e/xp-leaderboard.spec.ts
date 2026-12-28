@@ -288,14 +288,12 @@ test("an order the board does not have gives the board, and says so", async ({ p
 /**
  * TODAY AND 7 DAYS: EARNED HERE, UNDER EITHER SCOPE.
  *
- * The owner: "XP tables aren't useful if they don't tell us how much you went up each
- * day". The member and every award are this spec's own: 20 won here today, 30
- * of another site's credit today, 100 three days ago, and 400 ten days ago that
- * neither column may count. The imported 30 is never a gain — it is in the
- * Everywhere total, not in how much somebody went up by playing — so it is +20
- * and +120 under Everywhere AND under Itsutsu only. The scope is changed by
- * pressing its chip, and pressed back again so the operator's remembered scope
- * is left as the spec found it.
+ * The member and every award are this spec's own: 20 won here today, 30 of another
+ * site's credit today, 100 three days ago, and 400 ten days ago that neither column
+ * may count. The imported 30 is never a gain — it is in the Everywhere total, not in
+ * how much somebody went up by playing — so it is +20 and +120 under Everywhere AND
+ * under Itsutsu only. The scope is changed by pressing its chip, and pressed back
+ * again so the operator's remembered scope is left as the spec found it.
  */
 test("each row says what it earned here today and over seven days, never imported credit, under either scope", async ({ page }) => {
   const gainer = await seedXpMember(30, "gains", `Xpgain-${RUN}`);

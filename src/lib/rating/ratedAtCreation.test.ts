@@ -43,10 +43,8 @@ describe("ratedAtCreation", () => {
   });
 
   /*
-   * AND FOR A GAME WITH A HANDICAP, FOR THE SAME REASON. The owner, asked whether a
-   * handicap game should move both players' ratings: "Fine don't". Stored rated,
-   * it would be listed among the games a ladder's count links to, a count it is
-   * never in.
+   * AND FOR A GAME WITH A HANDICAP, FOR THE SAME REASON. Stored rated, it would be
+   * listed among the games a ladder's count links to, a count it is never in.
    */
   it("refuses a rating for a game with a handicap on either colour, whoever asks", () => {
     const onBlack = { ...NO_HANDICAP, stone: STONES.black, doubleThree: true };

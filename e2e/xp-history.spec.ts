@@ -321,10 +321,8 @@ test.describe("a member's own XP", () => {
     baseURL,
   }) => {
     /*
-     * The owner's rule: "empty tables are fine! show the table. Show nothing has been
-     * played yet… and that's a change to have a link saying - be the first to
-     * play!" Every member on the site has an empty ledger today, so this is the
-     * state the tab is in for almost everybody who opens it.
+     * Every member on the site has an empty ledger today, so this is the state the
+     * tab is in for almost everybody who opens it.
      */
     const email = `${STAMP}-new@example.test`;
     const context = await memberContext(browser, baseURL ?? "", {

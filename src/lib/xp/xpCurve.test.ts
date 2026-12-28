@@ -57,10 +57,10 @@ describe("the shape of the curve", () => {
   });
 
   it("gets harder after 10, and again after 20, in steps a player can feel", () => {
-    // The owner: "need to get harder after 10, 20 etc". `XP_LEVEL_COST[level - 2]`
-    // is the price of reaching `level`, so [8] is level 10, [9] level 11, [18]
-    // level 20 and [19] level 21. Setting the parts independently is how UmaKuma
-    // once produced a level 10 costing 250 followed by a level 11 costing 83.
+    // `XP_LEVEL_COST[level - 2]` is the price of reaching `level`, so [8] is level
+    // 10, [9] level 11, [18] level 20 and [19] level 21. Setting the parts
+    // independently is how UmaKuma once produced a level 10 costing 250 followed
+    // by a level 11 costing 83.
     const reach = (level: number) => XP_LEVEL_COST[level - 2];
     for (let level = 3; level <= 10; level += 1) {
       expect(reach(level) - reach(level - 1), `the ramp at ${level}`).toBe(50);
@@ -86,10 +86,9 @@ describe("the shape of the curve", () => {
   });
 
   it("reaches Level 100 at exactly 999,999 XP, and Level 100 is the last rung", () => {
-    // The owner: "you need 999,999 to get to the top level". `XP_LEVEL_COST` holds the
-    // price of EACH rung; `xpForLevel` is the running total, and it is the running
-    // total that must be his number. If this moves, the climb table in
-    // XP_DESIGN.md is no longer true and has to be recomputed.
+    // `XP_LEVEL_COST` holds the price of EACH rung; `xpForLevel` is the running total,
+    // and it is the running total that must be his number. If this moves, the climb
+    // table in XP_DESIGN.md is no longer true and has to be recomputed.
     expect(XP_LEVELS).toBe(100);
     expect(xpForLevel(100)).toBe(999_999);
     expect(xpLevelFor(999_999)).toBe(100);

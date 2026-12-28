@@ -1,11 +1,9 @@
 /**
  * One name on the list a person taps at a seat.
  *
- * Two fields and deliberately no more. The owner, when asked what to show beside a
- * name so two people called the same thing could be told apart: "If we pick the
- * wrong user, obviously it's not going to work." The four words are the check —
- * a wrong tap costs one attempt and nothing else — so a picture, a country, a
- * rating or a last-played date would be information printed for no decision.
+ * Two fields and deliberately no more. The four words are the check — a wrong tap
+ * costs one attempt and nothing else — so a picture, a country, a rating or a
+ * last-played date would be information printed for no decision.
  */
 export type SeatPickMember = {
   /**

@@ -10,11 +10,9 @@ import { asWordCount } from "./wordsSeed";
 import { innerBackwardsGivens } from "./backwardsSeed";
 
 /**
- * FUTAGO 双子, "twins": a Gomoji with two hidden words at once. The owner's ticket,
- * 2026-09-26: "a Gomoji mode with two hidden words at once. Every guess goes
- * to both boards, and each keyboard key is split into two halves showing each
- * board's colour." Our version of Dordle, in every Gomoji language — English,
- * French, German and kana — at every size and level the one-word game has.
+ * FUTAGO 双子, "twins": a Gomoji with two hidden words at once. Our version of
+ * Dordle, in every Gomoji language — English, French, German and kana — at every
+ * size and level the one-word game has.
  *
  * A MODE OF EACH GOMOJI, NOT A GAME OF ITS OWN. It has the Gomoji's words, its
  * marks, its keyboard and its addresses; only the number of words differs. So

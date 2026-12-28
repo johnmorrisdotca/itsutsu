@@ -31,13 +31,11 @@ const SEAT_COOKIE_DAYS = 30;
  * look up. Who you are is not a secret and costs nothing to say; the words are
  * what prove it.
  *
- * AND "WHO" IS AN ID, TAPPED OFF A LIST, NEVER A TYPED NAME. The owner: "let them find
- * their name. Once they find their name, the four words will match up with them.
- * And everyone doesn't have to type anything when finding their name." A tap
- * carries the member's own id, so this route never has to work out which account
- * a string meant — which display names cannot say, being neither unique nor
- * indexed — and a child claiming her seat on a borrowed iPad meets no keyboard at
- * all. `seatPick.ts` builds the list; `SitAsPanel` is where it is tapped.
+ * AND "WHO" IS AN ID, TAPPED OFF A LIST, NEVER A TYPED NAME. A tap carries the
+ * member's own id, so this route never has to work out which account a string meant —
+ * which display names cannot say, being neither unique nor indexed — and a child
+ * claiming her seat on a borrowed iPad meets no keyboard at all. `seatPick.ts` builds
+ * the list; `SitAsPanel` is where it is tapped.
  *
  * THE GATE IS NOT TOUCHED. This is a new way to prove who somebody is, and
  * `src/proxy.ts` still decides entirely on its own whether a request gets in at

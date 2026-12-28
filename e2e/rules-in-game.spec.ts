@@ -5,8 +5,6 @@ import { freshPuzzleSeed, ready } from "./support";
 /**
  * RULES OVER THE BOARD, NOT A PAGE AWAY FROM IT.
  *
- * The owner, 2026-09-25, in the middle of a puzzle: "if you're in a Game, pressing
- * the Rules shouldn't take you out of the game... A Modal of just the Rules".
  * On a puzzle and on a game's board, Rules opens the four parts over the page,
  * with no Play in it, and closing it leaves the reader where they were.
  */

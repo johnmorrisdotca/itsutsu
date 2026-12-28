@@ -12,9 +12,9 @@ import { removeTables } from "./tables";
  * end. A move is made on the device whose turn it is, and the other sees it
  * arrive by its own poll.
  *
- * Superghost's words are judged in the browser — the list is loaded there —
- * and the server takes that word for them (the owner, 2026-09-29); the spec plays
- * a round to its end by a challenge and a concession, which needs no word.
+ * Superghost's words are judged in the browser — the list is loaded there — and
+ * the server takes that word for them; the spec plays a round to its end by a
+ * challenge and a concession, which needs no word.
  */
 
 const PHONE = { width: 390, height: 844 };

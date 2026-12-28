@@ -131,13 +131,13 @@ describe("every game is finished, not just playable", () => {
   });
 
   /*
-   * IN JAPANESE TOO. The owner, 2026-10-06: every word on the site in English and
-   * Japanese. A game's own words (tagline, origin, every rule bullet, the board
-   * advice) are `VARIANT_COPY_JA`, a sibling row typed `Record<RuleVariant, …>`,
-   * so a game with none does not compile; this holds what the type cannot see:
-   * a Japanese line for each English one, a literal English back-translation for
-   * each (so a reader who cannot read Japanese can see what ships), a stamp for
-   * who read it, and a rules page that reads in Japanese from top to bottom.
+   * IN JAPANESE TOO. Every word on the site in English and Japanese. A game's own
+   * words (tagline, origin, every rule bullet, the board advice) are
+   * `VARIANT_COPY_JA`, a sibling row typed `Record<RuleVariant, …>`, so a game
+   * with none does not compile; this holds what the type cannot see: a Japanese
+   * line for each English one, a literal English back-translation for each (so a
+   * reader who cannot read Japanese can see what ships), a stamp for who read it,
+   * and a rules page that reads in Japanese from top to bottom.
    */
   it.each(VARIANTS)("%s has full Japanese copy, read and back-translated", (variant) => {
     const english = RULE_VARIANT_DISPLAY[variant];
@@ -190,9 +190,9 @@ describe("every game is finished, not just playable", () => {
 
   /*
    * A game may also be shown on another family's shelf, for discovery
-   * (`ALSO_LISTED_IN`): the same game, never a copy, with a reason, and never
-   * twice on one shelf. The owner, 2026-09-15: a family is a way of finding a game,
-   * not a filing cabinet — and a shelf, not a complete list.
+   * (`ALSO_LISTED_IN`): the same game, never a copy, with a reason, and never twice
+   * on one shelf. A family is a way of finding a game, not a filing cabinet — and a
+   * shelf, not a complete list.
    */
   it("lists a game on another shelf only with a reason, on a real family that is not its home", () => {
     const keys = new Set(GAME_FAMILIES.map((family) => family.key));

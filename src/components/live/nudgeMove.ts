@@ -6,11 +6,9 @@ import { pendingMove, type PendingMove } from "./pendingMove";
 /**
  * MOVING A PLACED STONE ONE POINT AT A TIME, BEFORE IT IS SENT.
  *
- * The owner, 2026-09-21: "in mobile, the buttons are small, targets are hard to
- * hit." A 19×19 go board on a 390-pixel phone gives cells 17.6 pixels across,
- * against the 44 a finger wants, and no amount of layout changes that: the
- * board is already the width of the screen and nineteen into 390 is what it
- * is.
+ * A 19×19 go board on a 390-pixel phone gives cells 17.6 pixels across, against
+ * the 44 a finger wants, and no amount of layout changes that: the board is
+ * already the width of the screen and nineteen into 390 is what it is.
  *
  * So the answer is not a bigger target, it is a CORRECTABLE one. The stone is
  * already placed and not yet sent — that flow shipped in 0.225.0 — and this

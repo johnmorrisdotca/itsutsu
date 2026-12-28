@@ -202,12 +202,11 @@ export type OfferedSeats<T> = {
 /**
  * A GAME PROPOSED TO A PERSON IS AN OFFER, NOT A BINDING.
  *
- * The creation route settles both seats first — a challenge, a rematch and a
- * fork against a known person are one case there, and all three used to write
- * the other person's member id straight onto their seat. That is how somebody
- * came to be in a game they had never agreed to, on a board chosen by somebody
- * else, with their name on it if it was ever played out. The owner: "the opponent
- * should get the option to refuse the game… no penalties for refusing."
+ * The creation route settles both seats first — a challenge, a rematch and a fork
+ * against a known person are one case there, and all three used to write the
+ * other person's member id straight onto their seat. That is how somebody came to
+ * be in a game they had never agreed to, on a board chosen by somebody else, with
+ * their name on it if it was ever played out.
  *
  * So this LIFTS the other seat's member id off and puts it on the offer, and
  * that is the entire mechanism: every query on this site that means "a person

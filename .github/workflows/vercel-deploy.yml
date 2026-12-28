@@ -41,12 +41,11 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       fail-fast: false
-      # MEASURED 2026-09-25 (the owner: "what takes a deployment so long???"): the
-      # run took 10.7 minutes and the deploy waited on one unit-test job of 8.7.
-      # So the unit tests are three legs of a third each (vitest --shard), and
-      # lint, types and audit, a minute each, share one leg to pay for them:
-      # still five legs, and five legs plus fourteen browser shards is nineteen
-      # jobs, inside GitHub's twenty at once on a free account.
+      # MEASURED 2026-09-25: the run took 10.7 minutes and the deploy waited on
+      # one unit-test job of 8.7. So the unit tests are three legs of a third each
+      # (vitest --shard), and lint, types and audit, a minute each, share one leg
+      # to pay for them: still five legs, and five legs plus fourteen browser
+      # shards is nineteen jobs, inside GitHub's twenty at once on a free account.
       #
       # The gate on English typed outside the phrase table (2026-10-06) is a
       # step of `static`, not a leg: it reads source files for about a second,
@@ -130,13 +129,11 @@ jobs:
       SUMILABU_SETTINGS_DEV_TOKEN: ${{ secrets.SUMILABU_SETTINGS_DEV_TOKEN }}
 
   deploy:
-    # THE BROWSER GATE IS ON. The owner, 2026-09-22, asked whether a deploy should
-    # wait for the browser suite: "Yes, gate deploys on it." A push now takes
-    # about eighteen minutes to reach the site instead of six, and a red suite
-    # stops it — which it would have done twice that day, for two specs left
-    # stale by a rename and a new measurement, with the site itself fine. That
-    # is the trade taken on purpose: a deploy that cannot ship a broken click is
-    # worth more than a fast one that can.
+    # THE BROWSER GATE IS ON. A push now takes about eighteen minutes to reach the
+    # site instead of six, and a red suite stops it — which it would have done
+    # twice that day, for two specs left stale by a rename and a new measurement,
+    # with the site itself fine. That is the trade taken on purpose: a deploy that
+    # cannot ship a broken click is worth more than a fast one that can.
     #
     # `e2e` is in `needs`, so it is not merely checked in the `if`: a job whose
     # need fails is SKIPPED whatever the condition says, unless the condition

@@ -21,12 +21,10 @@ export const PLAYERS_TABS: Tab[] = [
   { key: "buddies", label: "Buddies", kanji: "仲間" },
   { key: "ladder", label: "Ladder", kanji: "番付" },
   /*
-   * WHO IS BEST AT EACH GAME, a Players tab with a page of its own. The owner,
-   * 2026-09-25: "Champions is a direct descendant of that, as it's a subset
-   * of Players... yet there is no tab or link to view the Champs... bad
-   * design." /champions draws this same strip with Champions open.
+   * WHO IS BEST AT EACH GAME, a Players tab with a page of its own. /champions
+   * draws this same strip with Champions open.
    */
-  // Short, so the strip fits a phone (the owner, 2026-09-26: "Champs, Bots, HONORS… use shorter names where possible"); each page keeps its full heading.
+  // Short, so the strip fits a phone; each page keeps its full heading.
   { key: "champions", label: "Champs", kanji: "名人", href: "/champions" },
   { key: "bots", label: "Bots", kanji: "コンピュータ" },
   { key: "honors", label: "Honors", kanji: "偲ぶ" },

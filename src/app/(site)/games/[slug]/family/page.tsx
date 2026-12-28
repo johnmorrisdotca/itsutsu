@@ -98,11 +98,9 @@ async function GameFamilyPage({ params }: PageProps<"/games/[slug]/family">) {
       <FamilyShelf shelf={shelf} current={variant} />
 
       {/*
-        THE FAMILY'S IP BOARD: who has won the most across all its games, this
-        month and all time. The owner, 2026-09-25: "EVERY game in every family is also
-        going to have a Leaderboard. So IP matters." The family's home games only,
-        the way its counts and its XP are read (AGENTS.md, a family is a game's
-        one HOME).
+        THE FAMILY'S IP BOARD: who has won the most across all its games, this month
+        and all time. The family's home games only, the way its counts and its XP are
+        read (AGENTS.md, a family is a game's one HOME).
       */}
       {scopeOfFamily(family.key) === null ? null : (
         <Suspense fallback={null}>

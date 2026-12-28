@@ -10,10 +10,9 @@ const tidyAway = gamesMade();
 /**
  * THE PEOPLE YOU PLAY, ON A PAGE OF THEIR OWN.
  *
- * The owner, 2026-09-21: "We need Buddy LIst page." There was a buddy list before
- * this — folded into a tab of the account screen, beside the ignore roll and
- * the invitations — and no page anywhere whose subject was the handful of
- * people somebody actually plays.
+ * There was a buddy list before this — folded into a tab of the account screen,
+ * beside the ignore roll and the invitations — and no page anywhere whose subject
+ * was the handful of people somebody actually plays.
  *
  * It is held to the rule the same message set: "no game or process should take
  * 3 screens/clicks." From this page to a board against a buddy is one press on

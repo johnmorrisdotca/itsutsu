@@ -6,11 +6,9 @@ function plainCell(row: Locator): Locator {
 }
 
 /**
- * A TABLE ROW'S BUTTONS FLOAT OVER ITS END, AND ONLY ON HOVER. The owner,
- * 2026-09-29, on /players at a desk: "The play and stars don't fit well in the
- * RHS column. We should only show these buttons on Hover… and it should float
- * over the space, not take up the space/column." The actions column had held
- * to the table's right edge over the XP figures, which read "23…" and "1,…".
+ * A TABLE ROW'S BUTTONS FLOAT OVER ITS END, AND ONLY ON HOVER. The actions
+ * column had held to the table's right edge over the XP figures, which read
+ * "23…" and "1,…".
  *
  * With a mouse the column takes no room, every XP figure is whole, and a row's
  * Play shows when that row is hovered. And on a phone, which has no hover:

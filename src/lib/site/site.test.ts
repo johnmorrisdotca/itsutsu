@@ -100,10 +100,10 @@ describe("reading a stored value", () => {
   it("falls back per setting, leaving the others exactly as they were", () => {
     const settings = siteSettingsFrom([
       { key: "registration", value: "everybody-welcome" },
-      { key: "joinNotice", value: "Beta — ask John for a code" },
+      { key: "joinNotice", value: "Beta — ask the host for a code" },
     ]);
     expect(settings.registration).toBe("invite-only");
-    expect(settings.joinNotice).toBe("Beta — ask John for a code");
+    expect(settings.joinNotice).toBe("Beta — ask the host for a code");
   });
 
   it("never reads an unrecognised mode as an open door", () => {
@@ -140,11 +140,11 @@ describe("reading a stored value", () => {
         key: "registration",
         value: "open",
         updatedAt: new Date("2026-09-12T10:00:00Z"),
-        updatedBy: "john@spxis.com",
+        updatedBy: "operator@example.test",
       },
     ]);
     expect(registration.chosen).toBe(true);
-    expect(registration.updatedBy).toBe("john@spxis.com");
+    expect(registration.updatedBy).toBe("operator@example.test");
     expect(registration.updatedAt).toBe("2026-09-12T10:00:00.000Z");
   });
 });
@@ -373,10 +373,9 @@ describe("the registry is complete", () => {
 });
 
 /*
- * How often a live board asks, set on the panel. The owner, 2026-09-26: "Can we make
- * that an admin site level config tweak? So have a default that admin can
- * change live?" A value that cannot be used falls back to THAT setting's
- * default, never to a bound — "1" is not a request for two seconds.
+ * How often a live board asks, set on the panel. A value that cannot be used falls
+ * back to THAT setting's default, never to a bound — "1" is not a request for two
+ * seconds.
  */
 describe("the live board's two intervals", () => {
   it("default to the site's own numbers, three seconds and fifteen", () => {

@@ -42,12 +42,11 @@ import { XP_SCOPE_DEFAULT, xpAboveWhere, xpOnBoardWhere, xpTotalIn } from "./xpS
  * and stands where its total puts it. Whether a reader wants people, programs
  * or everyone is the page's filter to offer, never this query's to decide.
  *
- * **Everywhere or Itsutsu only is the page's to offer too.** The owner: "we will show
- * filters, that show worldwide XP ... and the Itsutsu only XP as well". Under
- * Everywhere the board ranks by `Member.xpEverywhere`, which carries the credit
- * for another site's kept record; under Itsutsu only, by `Member.xp`. The scope
- * is part of the where, the order, the cursor and the rank, so every number the
- * page prints is about the board the reader is looking at.
+ * **Everywhere or Itsutsu only is the page's to offer too.** Under Everywhere the
+ * board ranks by `Member.xpEverywhere`, which carries the credit for another site's
+ * kept record; under Itsutsu only, by `Member.xp`. The scope is part of the where,
+ * the order, the cursor and the rank, so every number the page prints is about the
+ * board the reader is looking at.
  *
  * **And a total above nought, which is the same judgement `ladder.ts` makes
  * about an unplayed rating.** A member who has never earned a point has a true

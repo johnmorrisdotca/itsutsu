@@ -37,14 +37,10 @@ import { CountryMark } from "./CountryMark";
  * address still carries the whole name, and that is a separate decision he has
  * flagged and not yet made — see `shownName`.
  *
- * AND WHAT THEY ARE, BESIDE IT, THE SAME ON EVERY PAGE. The owner, 2026-09-25, at
- * an XP board naming programs with no mark while the players page marked them:
- * "if it's a bot, it NEEDS the bot tag after the name… All names should be
- * code reuse… the name shows the name, flag, role, etc… we can't be
- * inconsistent in pages." So the flag and the kind badge are drawn here, not
- * by each list. A program is known by its id alone (`botNames.ts`), so its
- * BOT badge and flag cost no read anywhere; a person's flag is their
- * `country`, which the list passes when it has it.
+ * AND WHAT THEY ARE, BESIDE IT, THE SAME ON EVERY PAGE. The flag and the kind
+ * badge are drawn here, not by each list. A program is known by its id alone
+ * (`botNames.ts`), so its BOT badge and flag cost no read anywhere; a person's
+ * flag is their `country`, which the list passes when it has it.
  */
 export function PlayerName({
   name,
@@ -100,11 +96,10 @@ export function PlayerName({
    */
   kind?: MemberKind;
   /**
-   * THE MARKS EVERY LIST DRAWS AFTER A NAME: flag, kind badge and level, read
-   * for the whole page at once (`nameTagsOf`). The owner, 2026-09-26: "Buddies has
-   * totally different name formatting… Ladder also is weird since it doesn't
-   * have Flag." A table that says the level in a column of its own passes the
-   * tag `withoutLevel`. `nameMarks.coverage.test.ts` holds every list to it.
+   * THE MARKS EVERY LIST DRAWS AFTER A NAME: flag, kind badge and level, read for
+   * the whole page at once (`nameTagsOf`). A table that says the level in a column
+   * of its own passes the tag `withoutLevel`. `nameMarks.coverage.test.ts` holds
+   * every list to it.
    */
   tag?: NameTag;
   /**

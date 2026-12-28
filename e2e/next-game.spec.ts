@@ -7,10 +7,8 @@ import { gamesMade, namesPlayedUnder } from "./tidy";
 /**
  * After a move, on to the next game that is waiting.
  *
- * The owner, on playing several correspondence games at once: "IYT does this — you
- * play your move, then the next game opens up... We do not. Not very good
- * discoverability." The badge beside Play was the only signal, and a count
- * asks the reader to go looking.
+ * The badge beside Play was the only signal, and a count asks the reader to go
+ * looking.
  *
  * Driven the way a player drives it, for the reason AGENTS.md gives: the move
  * is CLICKED on the board, and where the browser ends up afterwards is the

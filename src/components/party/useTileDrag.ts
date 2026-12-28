@@ -17,8 +17,8 @@ function trainAt(x: number, y: number): number | null {
 }
 
 /**
- * DRAG AND TAP FOR A HAND OF TILES, with pointer events so a mouse and a
- * finger are one code path. The owner: "the cards are all draggable".
+ * DRAG AND TAP FOR A HAND OF TILES, with pointer events so a mouse and a finger
+ * are one code path.
  *
  *  - A press that moves further than `TRAIN_DRAG_PX` is a drag: the tile
  *    follows the finger (`floating`), the table lights where it may go, and

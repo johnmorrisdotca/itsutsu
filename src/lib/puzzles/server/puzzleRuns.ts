@@ -6,10 +6,8 @@ import type { PuzzleClock, PuzzleKind, PuzzleLevel } from "../puzzles.types";
 import type { KumimojiLanguage, KumimojiLength } from "../kumimoji/kumimoji.types";
 
 /**
- * The puzzles somebody has going: started on their own, not finished, kept
- * when they paused or left the page. The owner, 2026-09-24: "I started Numbers
- * game, paused it, then clicked away... why is it not showing up in my current
- * games list?" A puzzle lived only in its tab until then.
+ * The puzzles somebody has going: started on their own, not finished, kept when
+ * they paused or left the page. A puzzle lived only in its tab until then.
  *
  * One row per member per grid, rewritten each time it is kept; the oldest past
  * `RUNS_KEPT` go, so a member who starts puzzles and never finishes them holds

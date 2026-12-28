@@ -5,11 +5,8 @@ import { playAt, ready } from "./support";
 /**
  * NOTHING ON THE GAME PAGE MOVES WHILE THE RECORD IS STEPPED THROUGH.
  *
- * The owner, 2026-09-25: "Using the scrubber sucks when the content above the
- * scrubber changes height… Same with the board. We have the title above the
- * board sometimes and sometimes not… I HATE MOVING OBJECTS in the page." The
- * banner over the board is drawn at every position, and the status panel keeps
- * the height its notes take, so the board and the scrubber stay put.
+ * The banner over the board is drawn at every position, and the status panel
+ * keeps the height its notes take, so the board and the scrubber stay put.
  */
 /** Where the element sits on the PAGE, not in the window: a press scrolls the window to what it presses. */
 async function top(locator: Locator): Promise<number> {

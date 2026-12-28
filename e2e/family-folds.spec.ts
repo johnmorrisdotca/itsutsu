@@ -4,11 +4,10 @@ import { memberContext, removeMember } from "./members";
 import { forgetFamilyFolds, openFamily } from "./support";
 
 /*
- * THE FAMILIES TAB REMEMBERS WHICH FAMILIES ARE OPEN. The owner, 2026-09-26: "Games
- * page, families tab: Allow toggled families to have Memory and preserve on
- * reload." Driven the way a reader does it — pressing a family's heading, then
- * reloading — and both ways: there and back, since a remembered answer that
- * cannot be taken back is a different fault from one that is never kept.
+ * THE FAMILIES TAB REMEMBERS WHICH FAMILIES ARE OPEN. Driven the way a reader does
+ * it — pressing a family's heading, then reloading — and both ways: there and back,
+ * since a remembered answer that cannot be taken back is a different fault from one
+ * that is never kept.
  */
 
 const FIRST = "five-in-a-row";

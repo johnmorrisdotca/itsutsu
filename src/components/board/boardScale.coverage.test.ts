@@ -8,10 +8,9 @@ import { PUZZLE_CAGE_SUM, PUZZLE_MARK_RIGHT, PUZZLE_TOWER_CLUE, puzzleCellText }
 /**
  * EVERY BOARD A PERSON PLAYS ON OFFERS REGULAR, LARGE AND FULL.
  *
- * The owner, 2026-09-28: "Desktop sizing must be offered for ALL games (unless
- * there's an issue)." A size chooser added to one page and not the next is the
- * shape this site has met with every column and every link, so the rule is
- * held here, from the source, the way the dead-end and XP gates hold theirs:
+ * A size chooser added to one page and not the next is the shape this site has
+ * met with every column and every link, so the rule is held here, from the
+ * source, the way the dead-end and XP gates hold theirs:
  *
  * - every file that lays out a play — the practice and hot-seat board
  *   (`GameViewClient`), a live game (`SharedGame`), a puzzle's solve and a
@@ -149,14 +148,11 @@ describe("every board a person plays on offers Regular, Large and Full", () => {
 /**
  * EVERY BOARD A PERSON PLAYS ON OFFERS JUST THE BOARD, BESIDE ITS SIZE.
  *
- * The owner, 2026-09-28: "we also have the standing rule that all games should
- * offer the standalone modal option/mode where it's in a modal with just bare
- * minimum stuff (like scrubber) and a few buttons." The switch is `BareBoard`,
- * drawn by the play itself beside the size chooser (`BoardScale`) on a page
- * that says `board="play"`, so the two ways of viewing a board sit together
- * and the page draws no second one at its foot. A board read rather than
- * played (NOT_A_PLAY above) keeps the page's own switch where it has one — a
- * finished game's replay and the famous games do, as `board`.
+ * The switch is `BareBoard`, drawn by the play itself beside the size chooser
+ * (`BoardScale`) on a page that says `board="play"`, so the two ways of viewing
+ * a board sit together and the page draws no second one at its foot. A board
+ * read rather than played (NOT_A_PLAY above) keeps the page's own switch where
+ * it has one — a finished game's replay and the famous games do, as `board`.
  */
 describe("every board a person plays on offers just the board", () => {
   it("draws the switch beside the size, once, on every play", () => {

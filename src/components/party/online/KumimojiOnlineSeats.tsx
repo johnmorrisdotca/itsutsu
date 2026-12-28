@@ -15,10 +15,9 @@ import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 /**
  * KUMIMOJI'S SEATS ON SEVERAL DEVICES, where its names screen would be: the
  * reader in seat 1, and each other seat a buddy, a link or a computer. The
- * table is set on the server from the bag this browser dealt from the
- * address's seed — the server checks it is a bag of the game's, and takes this
- * browser's word for its letters, as it does for the words (the owner,
- * 2026-09-29).
+ * table is set on the server from the bag this browser dealt from the address's
+ * seed — the server checks it is a bag of the game's, and takes this browser's
+ * word for its letters, as it does for the words.
  */
 export function KumimojiOnlineSeats({ offer, count, setup }: { offer: OnlineOffer; count: number; setup: { settings: PartySettings; bag: string } }) {
   const say = usePageTranslations();

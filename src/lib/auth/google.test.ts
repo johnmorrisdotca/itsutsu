@@ -14,7 +14,7 @@ import { authOptions } from "./google";
 const original = process.env.ADMIN_EMAILS;
 
 beforeEach(() => {
-  process.env.ADMIN_EMAILS = "john@spxis.com";
+  process.env.ADMIN_EMAILS = "operator@example.test";
 });
 
 afterEach(() => {
@@ -45,7 +45,7 @@ function signIn(args: {
 
 describe("google sign-in", () => {
   it("lets a verified Google account complete the sign-in", () => {
-    expect(signIn({ provider: "google", email: "john@spxis.com", verified: true })).toBe(true);
+    expect(signIn({ provider: "google", email: "operator@example.test", verified: true })).toBe(true);
   });
 
   it("lets a stranger's verified account sign in too — the door decides membership, not this", () => {
@@ -57,15 +57,15 @@ describe("google sign-in", () => {
   });
 
   it("refuses an unverified address", () => {
-    expect(signIn({ provider: "google", email: "john@spxis.com", verified: false })).toBe(false);
+    expect(signIn({ provider: "google", email: "operator@example.test", verified: false })).toBe(false);
   });
 
   it("refuses a provider that is not google", () => {
-    expect(signIn({ provider: "credentials", email: "john@spxis.com", verified: true })).toBe(false);
+    expect(signIn({ provider: "credentials", email: "operator@example.test", verified: true })).toBe(false);
   });
 
   it("refuses a sign-in that carries no account at all", () => {
-    expect(signIn({ email: "john@spxis.com", verified: true })).toBe(false);
+    expect(signIn({ email: "operator@example.test", verified: true })).toBe(false);
   });
 
   it("refuses a sign-in that carries no profile", () => {

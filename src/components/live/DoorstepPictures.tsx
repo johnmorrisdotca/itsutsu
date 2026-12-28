@@ -26,14 +26,12 @@ import { openingsOffered } from "./rulesDraft";
  * that was chosen and the picture that is confirmed cannot come apart. Its
  * name is one language on one line, like every label under a picture.
  *
- * AND NO SIZE LINE, for the rule the set-up screen already keeps. The owner: "I
- * don't want the 9x9 size under every board... i want consistency. Like
- * checkers, just the big number now. easier to read". The number is in the
- * picture; `words="none"` names it "13 by 13 board" for anybody who cannot see
- * it, and nothing printed beside it says the size again.
- * `boardSizeMark.coverage.test.ts` holds this file to that rule. (The
- * paragraph above the table says "on a 13×13 board", and the table has a Board
- * row: both are sentences about the game, not a caption under the picture.)
+ * AND NO SIZE LINE, for the rule the set-up screen already keeps. The number is
+ * in the picture; `words="none"` names it "13 by 13 board" for anybody who
+ * cannot see it, and nothing printed beside it says the size again.
+ * `boardSizeMark.coverage.test.ts` holds this file to that rule. (The paragraph
+ * above the table says "on a 13×13 board", and the table has a Board row: both
+ * are sentences about the game, not a caption under the picture.)
  *
  * The board that will be DRAWN, not the number on the draft — the engine snaps
  * a size a game does not offer, and `describeGameProse` makes the same choice

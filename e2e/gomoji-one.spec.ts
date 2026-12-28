@@ -18,12 +18,10 @@ test.beforeAll(loadEveryWordList);
 test.beforeAll(prepareEveryPuzzle);
 
 /**
- * ONE GOMOJI, ITS LANGUAGE AND WORD LIST CHOSEN ON ITS SET-UP. The owner,
- * 2026-09-28, at five Gomoji cards on one shelf: "just have 1 and allow
- * language selection". Driven as a reader drives it: the one set-up, a
- * language pressed, Start, and a guess typed in that language — every
- * language, and the Pop culture list — with the set-up standing still under
- * every choice, and the old addresses leading here.
+ * ONE GOMOJI, ITS LANGUAGE AND WORD LIST CHOSEN ON ITS SET-UP. Driven as a
+ * reader drives it: the one set-up, a language pressed, Start, and a guess
+ * typed in that language — every language, and the Pop culture list — with the
+ * set-up standing still under every choice, and the old addresses leading here.
  */
 const SET_UP = "/games/gomoji/new";
 const PHONE = { width: 390, height: 844 };

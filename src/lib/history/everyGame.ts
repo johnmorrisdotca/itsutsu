@@ -20,10 +20,8 @@ import type { HistoryEntry, HistoryPage, HistoryPlayer, HistoryState } from "./e
 import { NOT_A_REFUSED_OFFER } from "./offers";
 
 /**
- * EVERY GAME A MEMBER HAS PLAYED, OF EVERY KIND, IN ONE LIST — the History tab
- * of My games. The owner, 2026-09-30: "Should contain all games ever. Card. Maps.
- * Reversi. All games. Even those that aren't completed or just passed around",
- * and "we should be allowed to view, resume".
+ * EVERY GAME A MEMBER HAS PLAYED, OF EVERY KIND, IN ONE LIST — the History tab of
+ * My games.
  *
  * Five places a game is kept, read side by side and merged newest first by
  * the last thing that happened in each:

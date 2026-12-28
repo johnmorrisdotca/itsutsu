@@ -18,10 +18,9 @@ import type { PhraseKey } from "../../lib/i18n/i18n.constants";
  * Every ask is a function call on a paid account. With the numbers these
  * replaced — every 2.5 seconds in front, every 30 behind, for an hour after the
  * last move — one board left open made 1,440 asks an hour while looked at and
- * 120 while hidden, counted by `e2e/live-poll-cadence.spec.ts`. The owner,
- * 2026-09-15: "we have to stop doing things like that that will eat up CPU
- * time." Since 2026-09-26 there are two cadences rather than one — see
- * `POLL_FAST_MS`, which is the owner's own narrow exception.
+ * 120 while hidden, counted by `e2e/live-poll-cadence.spec.ts`. Since
+ * 2026-09-26 there are two cadences rather than one — see `POLL_FAST_MS`, which
+ * is the owner's own narrow exception.
  */
 
 /**
@@ -41,15 +40,11 @@ export const POLL_MS = 15_000;
  * How often a board asks while the player it is waiting on is on the site —
  * the one exception to "no polling faster than about fifteen seconds".
  *
- * The owner, 2026-09-26, playing a friend phone to phone: "Waiting 15 seconds is too
- * long." Then, having seen what a faster board costs: "don't you know if
- * they've accessed the site within the past minute or two? That tells you they
- * are active." So the fast cadence is for exactly that case and nothing wider:
- * a game in play, a board being looked at and awake, and the seat it is
- * waiting on held by a member seen within `PRESENT_WITHIN_MS`. Two people
- * playing across a table see a move within three seconds, a second and a half
- * on average; a board waiting on somebody who is not here asks at `POLL_MS`,
- * as before.
+ * The fast cadence is for exactly that case and nothing wider: a game in play, a
+ * board being looked at and awake, and the seat it is waiting on held by a member
+ * seen within `PRESENT_WITHIN_MS`. Two people playing across a table see a move
+ * within three seconds, a second and a half on average; a board waiting on somebody
+ * who is not here asks at `POLL_MS`, as before.
  *
  * THREE SECONDS, the owner's number: offered five, and shown that three is about a
  * second and a half's wait on average for about 1,200 asks an hour from a board
@@ -253,12 +248,10 @@ export const setUpCopy = (say: Say) => {
    * - something smart." So it became Continue, to a page that stated the game
    * and began it on a press of its own.
    *
-   * That page was saying what this one had just said. The owner, 2026-09-21: "our
-   * game signup and starting process seems to have one too many screens… too
-   * much repeat info on the multi-screens." This screen states the game now —
-   * every rule on its own folded row, the seating in a sentence over the
-   * button — so the press is Begin again, and it is honest: the whole game is
-   * on the screen above it.
+   * That page was saying what this one had just said. This screen states the game
+   * now — every rule on its own folded row, the seating in a sentence over the
+   * button — so the press is Begin again, and it is honest: the whole game is on
+   * the screen above it.
    *
    * `continueToSeat` is still Continue, and still true: that press leads to
    * the doorstep, because the rules being agreed to there are somebody else's.
@@ -459,7 +452,7 @@ export const doorstepCopy = (say: Say) => {
  *
  * Both end by saying it can happen again: a decline is not the end of anything,
  * and "ask again whenever you like" is the difference between a refusal and a
- * rebuff. The owner: "no penalties for refusing."
+ * rebuff.
  */
 /** The panel beside a game that is one of a match; see `MatchPanel`. */
 export const matchPanelCopy = (say: Say) => ({
@@ -605,13 +598,10 @@ export const moveNoteCopy = (say: Say) => ({
 });
 
 /**
- * The box a set-up preview is drawn in: the board of a game (`BoardPreview`)
- * and the grid of a puzzle (`PuzzleBoardPreview`) alike, so choosing Numbers
- * after a board game leaves the page where it was. The owner, 2026-09-24: "The
- * effect of having the same size and look is that when the user clicks at
- * anything the board and page doesn't shift and move up." Full width on a
- * phone (the owner, 2026-09-26: "Board Sizes shouldn't be small on Mobile! … Why
- * aren't we using full width in mobile?"), capped beside the sizes from sm up.
+ * The box a set-up preview is drawn in: the board of a game (`BoardPreview`) and
+ * the grid of a puzzle (`PuzzleBoardPreview`) alike, so choosing Numbers after a
+ * board game leaves the page where it was. Full width on a phone, capped beside
+ * the sizes from sm up.
  */
 export const SET_UP_PREVIEW_BOX = "pointer-events-none w-full sm:max-w-[22rem]";
 
@@ -628,12 +618,7 @@ export const SET_UP_PREVIEW_BOX = "pointer-events-none w-full sm:max-w-[22rem]";
 export const SET_UP_PREVIEW_CAPTION = "min-h-[calc(3lh+0.5rem)] text-center text-xs text-muted";
 
 /**
- * THE TWO WORDS THAT START ANYTHING, AND WHICH PRESS SAYS WHICH. The owner,
- * 2026-09-25, at a game's set-up saying Begin 開始 and a puzzle's saying Play
- * alone, at two sizes: "I told you to only use one set of terms… one is
- * actually a button to go to the Settings / Configure and the other is to
- * actually Start… so perhaps it should always be PLAY and START. Use the same
- * font sizes."
+ * THE TWO WORDS THAT START ANYTHING, AND WHICH PRESS SAYS WHICH.
  *
  * So Play, on a game's page (`PlayButton`), leads to its set-up screen and
  * writes nothing; Start, on the set-up screen and the doorstep, is the one

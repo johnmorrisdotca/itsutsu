@@ -109,13 +109,11 @@ export function HiddenStonesGrid({
 }
 
 /**
- * LINES, FROM EVERY STONE TO THE EDGE. The owner, 2026-09-26: "When toggled on, we
- * show lasers (or lines) from each stone in all 4 directions, thus revealing
- * all the places where contact with other tiles will be made." Each line
- * starts just outside its own stone, so the stone stays whole; where it runs
- * over another stone, that stone shares a row or column with it, which is
- * the thing the line is there to show. One unit a cell, and two pixels wide
- * at any size (`non-scaling-stroke`), so a 4×4 and a 12×12 draw the same line.
+ * LINES, FROM EVERY STONE TO THE EDGE. Each line starts just outside its own
+ * stone, so the stone stays whole; where it runs over another stone, that stone
+ * shares a row or column with it, which is the thing the line is there to show.
+ * One unit a cell, and two pixels wide at any size (`non-scaling-stroke`), so a
+ * 4×4 and a 12×12 draw the same line.
  */
 function StoneLines({ size, marks }: { size: number; marks: readonly StoneMark[] }) {
   const stones = marks.flatMap((mark, index) => (mark === "stone" ? [index] : []));

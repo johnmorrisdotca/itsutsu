@@ -22,12 +22,9 @@ import type { RulesDraft } from "./rulesDraft";
  * straight to a board — "settle the rules before the game exists" reads as one
  * screen and is two — so this gate pinned the press to `Doorstep.tsx`.
  *
- * What it pinned was the LOCATION rather than the promise, and the location
- * turned out to cost a screen. The owner, 2026-09-21: "our game signup and starting
- * process seems to have one too many screens… too much repeat info on the
- * multi-screens… ideally, one viewport/screen should be all the info, when
- * collapsed." The two screens were stating the same rules a press apart: the
- * set-up screen's folded rows say every rule and the board picture sits above
+ * What it pinned was the LOCATION rather than the promise, and the location turned
+ * out to cost a screen. The two screens were stating the same rules a press apart:
+ * the set-up screen's folded rows say every rule and the board picture sits above
  * them, and the doorstep then said all of it again and made the game.
  *
  * So the set-up screen states the game and writes it, and the promise is

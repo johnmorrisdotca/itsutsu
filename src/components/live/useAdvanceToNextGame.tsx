@@ -22,11 +22,9 @@ import { advanceHold, NOTHING_HELD, type AdvanceHold } from "./advanceHold";
 /**
  * After a move, on to the next game that is waiting.
  *
- * The owner, playing a dozen correspondence games at once: "IYT does this — you
- * play your move, then the next game opens up... We do not. Not very good
- * discoverability." The count beside Play was the only signal, and a count
- * asks the reader to go looking. Being carried along is what makes a dozen
- * games playable in one sitting rather than a list to work through by hand.
+ * The count beside Play was the only signal, and a count asks the reader to go
+ * looking. Being carried along is what makes a dozen games playable in one
+ * sitting rather than a list to work through by hand.
  *
  * It reads the queue the badge already reads, so nothing new is asked of the
  * server: which games are waiting on somebody is a question the site answers

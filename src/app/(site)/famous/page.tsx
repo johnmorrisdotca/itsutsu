@@ -22,9 +22,8 @@ export async function generateMetadata() {
 }
 
 /**
- * FAMOUS GAMES: championship and historic games from published records,
- * replayed through this site's own rules. The owner, 2026-09-23: "here's a visual
- * interesting thing of a world champion at the … championships."
+ * FAMOUS GAMES: championship and historic games from published records, replayed
+ * through this site's own rules.
  *
  * No database: the games are a data file, so the page is built once and every
  * view of it is a static file. Each card's final position is worked out then;

@@ -10,12 +10,8 @@ import { communitiesSaid } from "@/lib/thanks/testers";
  * HOW TO HELP TEST, AND HOW TO ASK TO JOIN: one wording for every page that
  * recruits.
  *
- * It was the body of the front page's beta panel. The owner, 2026-09-24, when the
- * Beta badge began leading to /thanks: "those thanks pages should also have any
- * information that we had on the main page that asks for them to contact us…
- * so the page isn't just about thanks but about getting more beta testers." So
- * the front page and the thank-you page draw the same words from here, and
- * cannot drift apart.
+ * It was the body of the front page's beta panel. The front page and the
+ * thank-you page draw the same words from here, and cannot drift apart.
  *
  * A member is already in, so they are asked to say what they find. A stranger
  * is offered the one way to ask for an invite, the form on /join opened by

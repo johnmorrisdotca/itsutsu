@@ -65,11 +65,10 @@ test.describe("a finished game offers to be played again", () => {
      * AND THEY HAVE TO ACCEPT IT BEFORE ANYBODY CAN PLAY IT.
      *
      * A challenge is an OFFER now — the other person accepts or declines, and
-     * declining costs nothing (the owner: "the opponent should get the option to
-     * refuse the game"). So the game above has one seat bound and one offered,
-     * and the moves route answers 409 to either token until the question is
-     * answered. That is the feature working, and the two lines below are what a
-     * spec about a REMATCH has to do to get past it.
+     * declining costs nothing. So the game above has one seat bound and one
+     * offered, and the moves route answers 409 to either token until the
+     * question is answered. That is the feature working, and the two lines below
+     * are what a spec about a REMATCH has to do to get past it.
      *
      * Answered through the route rather than by writing the row, because that
      * is what the button on their queue does. `e2e/offers.spec.ts` is where

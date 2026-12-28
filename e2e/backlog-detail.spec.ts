@@ -5,12 +5,11 @@ import { skipWhenSumilabuRefusesTheToken } from "./sumilabuTestToken";
 /**
  * A long request shows its opening and offers the rest.
  *
- * The owner: "where is the simple ticket about showing only part of the text and
- * click to expand???" There was no ticket — he had asked and it lived in a
- * chat window — and the need is plain on the page: a detail here is a summary
- * of a conversation nobody else was in, the gate requires it to say more than
- * its title, and the good ones run to several paragraphs. Thirty of those in a
- * column is a board you scroll past rather than read.
+ * There was no ticket — he had asked and it lived in a chat window — and the
+ * need is plain on the page: a detail here is a summary of a conversation nobody
+ * else was in, the gate requires it to say more than its title, and the good
+ * ones run to several paragraphs. Thirty of those in a column is a board you
+ * scroll past rather than read.
  */
 test.describe("a long request on the board", () => {
   skipWhenSumilabuRefusesTheToken();

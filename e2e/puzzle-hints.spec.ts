@@ -17,10 +17,9 @@ import { loadEveryWordList } from "./wordLists";
 test.beforeAll(loadEveryWordList);
 
 /**
- * CHECK, SHOW AND HINT, ON EVERY KIND OF PUZZLE. The owner, 2026-09-25: "Keeping
- * simple, should be CHECK and SHOW… so LHS Check, Show, RHS Hint." Show marks
- * which cells are wrong (what Hint did until then) and is paid for from the
- * checks; Hint, chosen at set-up, puts one right cell in.
+ * CHECK, SHOW AND HINT, ON EVERY KIND OF PUZZLE. Show marks which cells are
+ * wrong (what Hint did until then) and is paid for from the checks; Hint, chosen
+ * at set-up, puts one right cell in.
  *
  * Each case makes one wrong entry the way a reader does. Show finds that cell
  * marked, and the mark goes when the cell is changed; Hint leaves one more cell

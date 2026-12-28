@@ -28,13 +28,12 @@ import type { BoardDay, BoardGame, BoardStone } from "./fullBoard.types";
  * THE THREE FACTS, AND WHY EACH IS FAIR
  * ─────────────────────────────────────────────────────────────────────────
  *
- * **A FULL BOARD** is twenty games at one moment of the day in which an
- * opponent — not yourself, and not an empty seat — has made at least one move.
- * A game counts from that opponent's first move until it ends. So a pile of
- * posted seats nobody took is not a full board, nor is a hot-seat game or one
- * against yourself; a computer opponent counts (the owner: "probably full"). "At any
- * moment of the day" means a game finishing normally does not break a day, as
- * long as the board was full at some point in it.
+ * **A FULL BOARD** is twenty games at one moment of the day in which an opponent —
+ * not yourself, and not an empty seat — has made at least one move. A game counts
+ * from that opponent's first move until it ends. So a pile of posted seats nobody
+ * took is not a full board, nor is a hot-seat game or one against yourself; a
+ * computer opponent counts. "At any moment of the day" means a game finishing
+ * normally does not break a day, as long as the board was full at some point in it.
  *
  * **KEPT UP** is judged on the member's own turns only, which is the fairness
  * the owner asked for: at the day's end, no game had been waiting on this member's

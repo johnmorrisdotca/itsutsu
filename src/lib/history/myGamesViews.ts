@@ -15,18 +15,13 @@ import type { MyGameGroup } from "./myGames";
  * So views of one page. Going is the plain address, because it is what the
  * page is for.
  *
- * AND HISTORY, EVERY GAME IN ONE LIST. The owner, 2026-09-30, finding his card
- * games nowhere: "Should contain all games ever. Card. Maps. Reversi. All
- * games. Even those that aren't completed or just passed around." The other
- * tabs sort games by what they wait on; this one is everything the member has
- * played, of every kind, newest first, each opening to be carried on with or
- * looked at (`everyGame.ts`).
+ * AND HISTORY, EVERY GAME IN ONE LIST. The other tabs sort games by what they
+ * wait on; this one is everything the member has played, of every kind, newest
+ * first, each opening to be carried on with or looked at (`everyGame.ts`).
  *
- * THREE, NOT FOUR. There was a Puzzles tab, and a finished puzzle was then in
- * two places at once. The owner, 2026-09-26: "All completed should be in ONE tab,
- * and perhaps differentiated in there... maybe 2 columns Left and Right for
- * games and puzzles... but not two areas." So a puzzle left part way is under
- * Going and a finished one under Completed, each beside the games.
+ * THREE, NOT FOUR. There was a Puzzles tab, and a finished puzzle was then in two
+ * places at once. A puzzle left part way is under Going and a finished one under
+ * Completed, each beside the games.
  */
 export const MY_GAMES_VIEWS = ["going", "completed", "pass-and-play", "history"] as const;
 export type MyGamesView = (typeof MY_GAMES_VIEWS)[number];

@@ -45,9 +45,8 @@ async function pickFrom(page: Page, family: string, note: string | null): Promis
   await expect(tile).toHaveAttribute("data-open", "true");
 
   /*
-   * Where it lives is said on the line under the games, for the game chosen:
-   * a tile is one fixed box with no third line to give it (the owner, 2026-09-24: "Game
-   * boxes should also be consistent").
+   * Where it lives is said on the line under the games, for the game chosen: a tile is
+   * one fixed box with no third line to give it.
    */
   const line = page.getByTestId("set-up-variant-hint");
   await expect(line).toBeVisible();

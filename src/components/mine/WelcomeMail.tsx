@@ -9,11 +9,10 @@ import { readyMark, useHydrated } from "@/lib/ui/hydrated";
 import { MailChoices } from "./MailChoices";
 
 /**
- * THE EMAIL CHOICE, ASKED AS SOMEBODY JOINS. The owner, 2026-09-16: "options to NOT
- * receive email too. on signup and in profile". The welcome asks one question
- * — a name — so this sits under it rather than in its way, already set to the
- * defaults, and each switch is kept the moment it is pressed: one write a
- * press, nothing to save and nothing lost by going straight to a game.
+ * THE EMAIL CHOICE, ASKED AS SOMEBODY JOINS. The welcome asks one question — a name
+ * — so this sits under it rather than in its way, already set to the defaults, and
+ * each switch is kept the moment it is pressed: one write a press, nothing to save
+ * and nothing lost by going straight to a game.
  *
  * Only for a member with an address. An account made by an invite code has
  * none to write to, and a child is never emailed (childRules.ts); the page

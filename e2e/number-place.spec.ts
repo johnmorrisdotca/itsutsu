@@ -116,10 +116,8 @@ test.describe("the first puzzle", () => {
   });
 
   /*
-   * The owner, 2026-09-24: "allow the user to click through the 1, 2, 3, 4, 5, X, 1,
-   * 2, 3.... so they can just keep tapping". The first tap chooses the cell and
-   * writes nothing; every tap after it steps the cell on, and past the largest
-   * number it empties. A given does not step.
+   * The first tap chooses the cell and writes nothing; every tap after it steps the
+   * cell on, and past the largest number it empties. A given does not step.
    */
   test("the 16×16 Giant is written 1 to 9 then A to G, and typing the letters finishes it", async ({ page }) => {
     // A fresh seed: a finished puzzle is not kept, but a run that stops half way would be, and would meet the next.
@@ -170,8 +168,7 @@ test.describe("the first puzzle", () => {
   });
 
   /*
-   * The owner, 2026-09-24: "Also a Game Pause, since I notice there is a clock." A
-   * pause stops the clock and covers the grid, so it cannot be spent looking;
+   * A pause stops the clock and covers the grid, so it cannot be spent looking;
    * Resume uncovers it and the clock goes on from where it stopped.
    */
   test("Pause stops the clock and covers the grid, and Resume brings both back", async ({ page }) => {

@@ -191,9 +191,7 @@ export function HistoryFilters({
         {/*
           THE SAME SHAPE AS THE FILTERS BESIDE IT: its name to the left of the
           box, through `Field`. It had its name above the box, so on a wide
-          screen the box sat a line lower than every select beside it. The owner,
-          2026-09-25: "Player Search Names input is 2nd row... should all be ONE
-          row."
+          screen the box sat a line lower than every select beside it.
         */}
         <div className="sm:col-span-2 lg:col-span-1">
           <Field label={say("filter.player")}>

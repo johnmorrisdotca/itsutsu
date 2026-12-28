@@ -10,10 +10,9 @@ import { xpForLevel } from "../src/lib/xp/xpCurve";
 /**
  * THE WAITING ROOM: WHO IS WAITING, AT WHAT, AND HOW STRONG THEY ARE.
  *
- * The owner, pointing at ItsYourTurn's: "We don't have a specific waiting room do
- * we?" One table across every game, sorted by game name, with the game and its
- * rules, the time limit, and each player's rating, XP, level and country — and a
- * way to sit down at exactly that seat, through the page that states its game.
+ * One table across every game, sorted by game name, with the game and its rules,
+ * the time limit, and each player's rating, XP, level and country — and a way to
+ * sit down at exactly that seat, through the page that states its game.
  *
  * Its own world: a poster made here with a rating row, a total and a country,
  * posting a seat through the route a person uses, and all of it taken away

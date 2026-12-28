@@ -37,11 +37,7 @@ import { PlayingNow } from "@/components/layout/PlayingNow";
 
 /**
  * KUMIMOJI PASS AND PLAY: two to eight people round one device, at
- * `/games/kumimoji/play?…&players=N`. The owner, 2026-09-28: "after you finish your
- * move, you say you're done and in the screen, the screen will cover until the
- * next person comes… Then they say they're there and then they click on it
- * and then they can see their tiles and they play the game and then it
- * rotates… for now just local play is fine."
+ * `/games/kumimoji/play?…&players=N`.
  *
  * Screen by screen: who is playing (names, `KumimojiPartyNames`); the pass
  * screen naming the player to pass to, over a table anybody may swipe through

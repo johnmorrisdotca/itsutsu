@@ -15,10 +15,8 @@ import { MosaicWindow } from "./MosaicWindow";
 export const WALLPAPER_BOARD = "[data-wallpaper-board]";
 
 /**
- * A FINISHED GAME'S BOARD AS A WALLPAPER, for every game that is not a board
- * game — a puzzle, a party table, a card game. The owner, 2026-09-29, on a finished
- * Solitaire: "where is the option to see the Desktop / Mobile image of the
- * game?"
+ * A FINISHED GAME'S BOARD AS A WALLPAPER, for every game that is not a board game —
+ * a puzzle, a party table, a card game.
  *
  * The board games' own control and window, reused: `MosaicWindow` (the quiet
  * press, the window with the logo and the name, Close and Esc) and

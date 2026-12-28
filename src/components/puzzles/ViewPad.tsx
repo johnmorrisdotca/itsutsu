@@ -25,14 +25,12 @@ const PAD = [
 export type PadKey = "in" | "out" | "up" | "down" | "left" | "right";
 
 /**
- * FIT AND THE PAD: the one way a board too big to press comfortably is zoomed
- * and moved by buttons, in the corner of the box it looks into. Made for
- * Kumimoji's table (the owner, 2026-09-26: "the mouse wheel zooms the table nicely,
- * but there are no controls on the page") and shared with Tsunagi's big boards,
- * so there is one pad on the site, not two that drift. Buttons, so a finger and
- * a keyboard both reach them. Fit shows the whole again; `fitted` says whether
- * it is showing now. `testId` names the game: `<testId>-fit`, `<testId>-pad`,
- * `<testId>-pad-in` and so on.
+ * FIT AND THE PAD: the one way a board too big to press comfortably is zoomed and
+ * moved by buttons, in the corner of the box it looks into. Made for Kumimoji's
+ * table and shared with Tsunagi's big boards, so there is one pad on the site, not
+ * two that drift. Buttons, so a finger and a keyboard both reach them. Fit shows
+ * the whole again; `fitted` says whether it is showing now. `testId` names the
+ * game: `<testId>-fit`, `<testId>-pad`, `<testId>-pad-in` and so on.
  *
  * THE ARROWS ARE OUT OF SIGHT until asked for. The owner, 2026-09-28: a phone is
  * dragged and pinched and a desk has a mouse and a wheel, so the pad is "really

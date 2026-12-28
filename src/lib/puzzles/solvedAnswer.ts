@@ -22,12 +22,9 @@ import type { PuzzleKind, PuzzleLevel } from "./puzzles.types";
  * THE ANSWER A FINISHED GRID MUST HAVE HAD, WORKED OUT FROM ITS GIVENS, in the
  * code a solve's answer is kept in (`PuzzleSolve.answer`).
  *
- * The owner, 2026-09-26, on a 4×4 Number Place solved two days before, whose page
- * drew the grid as it was dealt: "this game doesn't even look solved and it
- * was in completed games… this is a bug." A solve kept before its grid was has
- * no answer to draw — but every grid made here has exactly one answer, and a
- * solve that was paid was checked against it, so the answer is the puzzle's
- * own, found again by the solver that made it.
+ * A solve kept before its grid was has no answer to draw — but every grid made
+ * here has exactly one answer, and a solve that was paid was checked against it,
+ * so the answer is the puzzle's own, found again by the solver that made it.
  *
  * Refuses rather than guesses: null for a word puzzle (a word's answer is the
  * guesses, which nothing can work out afterwards), for givens that do not

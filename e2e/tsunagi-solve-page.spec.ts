@@ -10,12 +10,11 @@ import { ready } from "./support";
 /**
  * A Tsunagi solve's own page draws Tsunagi's board.
  *
- * The owner, 2026-09-26, on another member's solve: "How is this a solved puzzle? buggy?"
- * The page had no Tsunagi branch and drew a blank white square, and it said the
- * answer was kept back "until tomorrow", which is not true of a level: a level
- * is the same board for good. Now somebody else's answer to a level the reader
- * has not solved shows the board as it is dealt, marbles and all, and says it
- * stays kept back until they solve it; the solver's own page shows the lines.
+ * The page had no Tsunagi branch and drew a blank white square, and it said the answer
+ * was kept back "until tomorrow", which is not true of a level: a level is the same board
+ * for good. Now somebody else's answer to a level the reader has not solved shows the
+ * board as it is dealt, marbles and all, and says it stays kept back until they solve it;
+ * the solver's own page shows the lines.
  */
 const prisma = new PrismaClient();
 

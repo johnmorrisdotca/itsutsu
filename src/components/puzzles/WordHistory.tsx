@@ -27,10 +27,9 @@ import { SolveTime } from "./SolveTime";
 import { guessesTaken, guessesText } from "@/lib/puzzles/gomoji/guessesTaken";
 
 /**
- * EVERY GOMOJI WORD A MEMBER HAS PLAYED, newest first: the word, whether it
- * was found and on which guess, what it scored, and the guesses themselves as
- * small stones in their colours. The owner, 2026-09-25: "shouldn't we show the
- * history of guesses/words that the user has ever played? with score?"
+ * EVERY GOMOJI WORD A MEMBER HAS PLAYED, newest first: the word, whether it was
+ * found and on which guess, what it scored, and the guesses themselves as small
+ * stones in their colours.
  *
  * A word not found is here too, with what it scored for the letters it found.
  * A word found before its guesses were kept shows the word and its score, and

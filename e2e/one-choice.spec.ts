@@ -5,12 +5,10 @@ import { chooseGame, openChoice, openMoreSettings, openSetUpPage } from "./suppo
 /**
  * ONE CHOICE IS STILL CHOSEN.
  *
- * The owner, with screenshots of the set-up screen: "BUG: Checkers, if there is
- * only one board, it should be checked... like boards with > 1 game type."
  * Checkers' single 8×8 block had no check mark beside Go's checked 19×19, and
- * the same shape had just shipped for a sole opening: Reversi's one opening
- * was a plain card with no radio. A sole option is drawn as a chosen option
- * is — the chosen style, the check, a radio of one that is checked.
+ * the same shape had just shipped for a sole opening: Reversi's one opening was
+ * a plain card with no radio. A sole option is drawn as a chosen option is —
+ * the chosen style, the check, a radio of one that is checked.
  *
  * Driven the way a reader meets it: the generic set-up screen, the game with
  * one board chosen from its picker, then a game with several, then back; the
@@ -32,10 +30,8 @@ function sizeTiles(page: Page): Locator {
 }
 
 /**
- * A board tile is the big number and the board's name, and no size line —
- * the sole one as much as one among several. The owner: "Remember I don't want the
- * 9x9 size under every board... i want consistency. Like checkers, just the
- * big number now. easier to read"
+ * A board tile is the big number and the board's name, and no size line — the sole
+ * one as much as one among several.
  */
 async function expectBigNumber(tile: Locator) {
   const size = await tile.getAttribute("data-size");

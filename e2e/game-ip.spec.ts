@@ -11,9 +11,8 @@ import { gamesMade } from "./tidy";
 const tidyAway = gamesMade();
 
 /**
- * IP, ITSUTSU POINTS, PAID WHEN A GAME ENDS. The owner, 2026-09-25: "IP aka Points
- * is only about games. Pure ability." A win pays the game's most, a loss pays
- * nothing for having taken part (that is XP's), and the Completed tab shows
+ * IP, ITSUTSU POINTS, PAID WHEN A GAME ENDS. A win pays the game's most, a loss
+ * pays nothing for having taken part (that is XP's), and the Completed tab shows
  * what the game won beside the XP it earned.
  *
  * Two members of this file play Gomoku on 9×9 to a win on the top row, through

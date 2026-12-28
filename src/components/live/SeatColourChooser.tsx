@@ -17,9 +17,7 @@ import { rememberPieceColour } from "./rememberPieceColour";
 import { refusalText } from "@/lib/api/refusalText";
 
 /**
- * YOUR PIECES' COLOUR IN A LIVE GAME, AND ONLY YOURS. The owner, 2026-09-29: "allow
- * people to select their Marble colour when they lay their first move… IYT i
- * think confirms your colour when you're doing the first move."
+ * YOUR PIECES' COLOUR IN A LIVE GAME, AND ONLY YOURS.
  *
  * Shared: the choice is written on the game (`POST /api/games/[id]/colour`),
  * so the player opposite and anyone watching see the same pieces, as on

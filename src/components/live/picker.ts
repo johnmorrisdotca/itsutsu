@@ -33,11 +33,10 @@ export type Family = (typeof GAME_FAMILIES)[number];
 export const SET_UP_FAMILIES: Family[] = GAME_FAMILIES.filter((family) => boardGamesOf(family).length > 0);
 
 /**
- * THE FAMILIES OF PUZZLES, still on the row. The owner, 2026-09-24, on this screen
- * with Numbers missing: "where tf is numbers games???" A family nobody can see
- * where games are started is a family nobody finds. It opens on its puzzles
- * as links to their own set-up (`PuzzleShelf`), never as choices this screen
- * would try to make into a two-seat game.
+ * THE FAMILIES OF PUZZLES, still on the row. A family nobody can see where games
+ * are started is a family nobody finds. It opens on its puzzles as links to their
+ * own set-up (`PuzzleShelf`), never as choices this screen would try to make into
+ * a two-seat game.
  */
 export const PUZZLE_SHELVES: Family[] = GAME_FAMILIES.filter((family) => boardGamesOf(family).length === 0 && family.notOnSetUp === undefined);
 

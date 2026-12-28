@@ -11,14 +11,12 @@ import { freshPuzzleSeed, ready } from "./support";
 /**
  * EVERY LETTER CAN BE READ, IN BOTH THEMES.
  *
- * The owner, 2026-09-28, on Kumimoji in dark mode: "The tiles seem to be all
- * clear! BUG: MAJOR". A tile is white in both themes, and its letter was
- * written in `text-ink`, the theme's ink — charcoal by day and ivory by
- * night — so at night every letter was white on white. The same fault sat
- * under Gomoji's typed tiles, Koushi's plain tiles and every number puzzle's
- * white paper. A surface that is light in both themes now carries the light
- * theme's tokens (`surface-light`, globals.css), so whatever is written on it
- * reads the ink meant for it.
+ * A tile is white in both themes, and its letter was written in `text-ink`, the
+ * theme's ink — charcoal by day and ivory by night — so at night every letter
+ * was white on white. The same fault sat under Gomoji's typed tiles, Koushi's
+ * plain tiles and every number puzzle's white paper. A surface that is light in
+ * both themes now carries the light theme's tokens (`surface-light`,
+ * globals.css), so whatever is written on it reads the ink meant for it.
  *
  * This measures what a reader sees: each letter's computed colour against the
  * computed colour behind it, as a contrast ratio worked out in the page, with

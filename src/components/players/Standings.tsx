@@ -136,13 +136,11 @@ export function StandingsTable({
  * belongs to the whole ladder live at /games/<game>/standings, where there is
  * room to read them.
  *
- * THE EMPTY TABLE IS THE POINT, not the case to look past. The owner: "empty tables
- * are fine! show the table. Show nothing has been played yet... and that's a
- * change to have a link saying - be the first to play!" So the headings are
- * drawn whether or not there is a row under them — a reader learns the shape
- * of what this site keeps before there is any data to fill it, and a game
- * nobody has touched becomes an invitation rather than an apology. See Show
- * The Data, Not The Way To It in AGENTS.md.
+ * THE EMPTY TABLE IS THE POINT, not the case to look past. The headings are drawn
+ * whether or not there is a row under them — a reader learns the shape of what this
+ * site keeps before there is any data to fill it, and a game nobody has touched
+ * becomes an invitation rather than an apology. See Show The Data, Not The Way To
+ * It in AGENTS.md.
  *
  * `invitation` is a node rather than a string because what it says depends on
  * who is reading: somebody who can play is offered the board, and a stranger

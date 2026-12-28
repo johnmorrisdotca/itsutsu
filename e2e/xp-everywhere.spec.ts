@@ -10,13 +10,10 @@ import { removeXpMembers, seedProgram, seedXpMember, type SeededXpMember } from 
  * XP IS ON EVERY TABLE OF PEOPLE, SAID THE SAME WAY, AND A PERSON'S PAGE OPENS
  * WITH THEIR NAME, THEIR RECORD AND THEIR STANDING.
  *
- * The owner, 2026-09-14: "Make sure all STATS tables actually show the userXP in
- * them too… after the Rating column… This means everywhere in the site. why are
- * some pages now showing it??? View Person should always show this prominent
- * info as well." `e2e/xp-column.spec.ts` drives the members list, which is the
- * one table that had it; this drives the rest — the Computers tab, the ladder,
- * a game's standings, the champions, the operator's Bots tab, and the person's
- * own page — the way a reader reaches them, by clicking the tabs.
+ * `e2e/xp-column.spec.ts` drives the members list, which is the one table that
+ * had it; this drives the rest — the Computers tab, the ladder, a game's
+ * standings, the champions, the operator's Bots tab, and the person's own page —
+ * the way a reader reaches them, by clicking the tabs.
  *
  * ─────────────────────────────────────────────────────────────────────────
  * IT BRINGS ITS OWN WORLD, INCLUDING A PROGRAM

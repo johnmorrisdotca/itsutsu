@@ -1,7 +1,5 @@
 /**
- * WHICH FAMILIES A READER KEEPS OPEN ON THE GAMES PAGE, REMEMBERED. The owner,
- * 2026-09-26: "Games page, families tab: Allow toggled families to have Memory
- * and preserve on reload."
+ * WHICH FAMILIES A READER KEEPS OPEN ON THE GAMES PAGE, REMEMBERED.
  *
  * One preference a family, `familyOpen.<key>`, each "open" or "shut", rather
  * than one list of the open ones: a toggle is then one key written on its own

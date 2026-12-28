@@ -3,13 +3,11 @@ import { test } from "@playwright/test";
 /**
  * STEPS ASIDE WHEN SUMILABU REFUSES THE SUITE'S OWN TOKEN.
  *
- * The owner, 2026-10-30, at a site twenty-three days behind main with critical holes
- * in its framework: "I want to always have new versions deployed." The board's
- * specs need `itsutsu-dev` on Sumilabu, a service with its own settings. When
- * Sumilabu stopped taking that project's token, nine specs failed on a page
+ * The board's specs need `itsutsu-dev` on Sumilabu, a service with its own settings.
+ * When Sumilabu stopped taking that project's token, nine specs failed on a page
  * that was doing the right thing, saying the board could not be read, and every
- * deploy from 2026-10-26 was skipped. A credential of the suite's says nothing
- * about the site, so it does not get to hold a release back.
+ * deploy from 2026-10-26 was skipped. A credential of the suite's says nothing about
+ * the site, so it does not get to hold a release back.
  *
  * Only a refusal counts, and it says so in the run's summary rather than
  * passing quietly. Anything else, Sumilabu down included, leaves the specs to

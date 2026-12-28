@@ -84,13 +84,15 @@ test("left by a link without pausing, it is kept too", async ({ page }) => {
   await page.locator('[data-testid="tab"][data-tab="going"]').click();
   await expect(page.locator(`[data-testid="puzzle-going"][data-seed="${seed}"]`)).toBeVisible();
 
-  // And the puzzle's own page says Continue, which opens that very grid (the owner, 2026-09-25).
+  // And the puzzle's own page says Continue, which opens that very grid.
   await page.goto(AT);
   const resume = page.getByTestId("game-resume");
   await expect(resume).toHaveAttribute("href", new RegExp(`seed=${seed}`));
   const resumeHref = await resume.getAttribute("href");
 
-  // So does its set-up screen (reached by New game, which leaves the run in My games): a note of its own above the set-up, naming the run and leading to the same grid, and not among the Start presses (the owner, 2026-09-26, BUG CRITICAL: it showed only Start; 2026-10-06: Continue beside the Start presses read as the way to start what was chosen).
+  // So does its set-up screen (reached by New game, which leaves the run in My games): a note of its own above the
+  // set-up, naming the run and leading to the same grid, and not among the Start presses (BUG CRITICAL: it showed only
+  // Start; 2026-10-06: Continue beside the Start presses read as the way to start what was chosen).
   await page.getByTestId("game-new").click();
   await ready(page, "puzzle-set-up");
   const setUpResume = page.getByTestId("set-up-kept").getByTestId("set-up-resume");

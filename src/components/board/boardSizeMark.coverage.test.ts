@@ -30,12 +30,9 @@ import { ALL_BOARD_SIZES, BOARD_SIZE_DISPLAY } from "@/lib/gomoku/gomoku.constan
  * - the old small mark, the old lone-board mark and the old per-surface pixel
  *   sizes are gone, since every picture is now regular or large;
  * - the last page before a game — the doorstep, at /games/<game>/begin, for
- *   every game and every way in — draws the chosen board the same way, at the
- *   large size, exactly twice the block's: the mark, then the name, no size
- *   line. The owner: "Checkers page, and
- *   all pages like it, should use the Board Icon... since this is the last
- *   page before the game... perhaps we use new larger icons?" It is held to
- *   the rule here rather than excused from it;
+ * every game and every way in — draws the chosen board the same way, at the
+ * large size, exactly twice the block's: the mark, then the name, no size line.
+ * It is held to the rule here rather than excused from it;
  * - every size a game is played on has a name to print under its number.
  */
 
@@ -195,14 +192,12 @@ describe("every board has a name to print under its number", () => {
 /**
  * AND NO SECOND DRAWING OF A SIZE, UNDER ANY NAME.
  *
- * Everything above held the callers of `BoardSizeMark` to the rule, and so
- * could not see a size drawn by something else. The puzzles (0.285.0) shipped
- * one: a `PuzzleSizeMark` of their own, a hand-drawn grid with "4×4" printed
- * under it. The owner, 2026-09-24: "Why does those size boards look different than
- * every other single size board we have ever created." So the rule is held on
- * the drawing as well: `BoardSizeMark` is the one component whose name ends in
- * SizeMark and the one that marks itself a size picture, and a set of size
- * tiles is `BoardPicker` wherever it appears.
+ * Everything above held the callers of `BoardSizeMark` to the rule, and so could
+ * not see a size drawn by something else. The puzzles (0.285.0) shipped one: a
+ * `PuzzleSizeMark` of their own, a hand-drawn grid with "4×4" printed under it.
+ * The rule is held on the drawing as well: `BoardSizeMark` is the one component
+ * whose name ends in SizeMark and the one that marks itself a size picture, and a
+ * set of size tiles is `BoardPicker` wherever it appears.
  */
 describe("a size is drawn by BoardSizeMark and chosen from BoardPicker, and nothing else", () => {
   const MARK = "src/components/board/BoardSizeMark.tsx";

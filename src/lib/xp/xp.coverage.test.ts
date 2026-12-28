@@ -182,14 +182,14 @@ describe("the economy holds its shape", () => {
     // owner's to redo, and it is said so here rather than the old figure being
     // left to pass.
     //
-    // 23,290 since eleven families became eight on 2026-09-22 (the owner: "Less
-    // categories"). THE CEILING WENT DOWN, which is the direction worth saying
-    // out loud: three fewer first-games-of-a-family at 150 each (−450), and one
-    // fewer family that can be won, because Territory and Connections were two
-    // families of one game each and are now one family of two (−300). Nobody
-    // loses anything they have been paid — the ledger records what was paid —
-    // but somebody starting today can reach 750 less than somebody who started
-    // yesterday. The climb table is the XP owner's to redo either way.
+    // 23,290 since eleven families became eight on 2026-09-22. THE CEILING WENT
+    // DOWN, which is the direction worth saying out loud: three fewer
+    // first-games-of-a-family at 150 each (−450), and one fewer family that can
+    // be won, because Territory and Connections were two families of one game
+    // each and are now one family of two (−300). Nobody loses anything they
+    // have been paid — the ledger records what was paid — but somebody starting
+    // today can reach 750 less than somebody who started yesterday. The climb
+    // table is the XP owner's to redo either way.
     //
     // 22,840 since the races joined Territory on 2026-09-24 (the owner: "merge
     // Races + Territory", to make room under the cap of eight for a family
@@ -243,9 +243,9 @@ describe("the economy holds its shape", () => {
   });
 
   it("prices nothing at or below zero, so no award can ever take XP away", () => {
-    // The owner: "You can never lose XP of course." A penalty award would be one row
-    // in this table, so this is the half of the rule the catalogue owns;
-    // `awardXp.test.ts` gates the writer, which only ever increments.
+    // A penalty award would be one row in this table, so this is the half of the
+    // rule the catalogue owns; `awardXp.test.ts` gates the writer, which only ever
+    // increments.
     for (const type of types) expect(XP_EVENT_SPECS[type].points, type).toBeGreaterThan(0);
   });
 
@@ -643,11 +643,10 @@ describe("every award is either people-only or a game result", () => {
 });
 
 /**
- * IMPORTED EXPERIENCE IS NEVER ITSUTSU EXPERIENCE. The owner: "we will show filters,
- * that show worldwide XP ... and the Itsutsu only XP as well". Itsutsu only is
- * `Member.xp`, so nothing imported may ever be written there, looked up as an
- * Itsutsu award, or summed into the Itsutsu ledger check — and each of those is
- * a line of source a later change could get wrong with nothing else failing.
+ * IMPORTED EXPERIENCE IS NEVER ITSUTSU EXPERIENCE. Itsutsu only is `Member.xp`, so
+ * nothing imported may ever be written there, looked up as an Itsutsu award, or
+ * summed into the Itsutsu ledger check — and each of those is a line of source a
+ * later change could get wrong with nothing else failing.
  */
 describe("imported awards stay on their own side", () => {
   const read = (path: string) => readFileSync(path, "utf8");

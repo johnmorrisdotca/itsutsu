@@ -5,9 +5,9 @@ import { gamesMade, namesPlayedUnder } from "./tidy";
 import { ready } from "./support";
 
 /**
- * THE FEED (the owner, 2026-09-25, after Duolingo's): your own games and your
- * buddies', and on the Everyone tab the games finished lately between players
- * it is safe to show everybody — never one with a member under 18 in it.
+ * THE FEED (after Duolingo's): your own games and your buddies', and on the
+ * Everyone tab the games finished lately between players it is safe to show
+ * everybody — never one with a member under 18 in it.
  *
  * The spec brings its own world: three members nobody else has met, two
  * adults and a teenager, each answering the age question through the profile

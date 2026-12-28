@@ -3,13 +3,11 @@ import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 
 /*
- * The owner, 2026-10-02: someone who reads only AGENTS.md, or only the README, must
- * still learn the procedures that live in the other. So both open with the same
- * checklist between these markers, and this test fails when they differ.
+ * Someone who reads only AGENTS.md, or only the README, must still learn the
+ * procedures that live in the other. So both open with the same checklist between
+ * these markers, and this test fails when they differ.
  *
- * The owner, 2026-10-07: "make sure the documentation and agents files are updated
- * so even the dumbest of AI agents knows how to make changes and deploy." The
- * checklist is commands, and a command that does not exist is worse than none,
+ * The checklist is commands, and a command that does not exist is worse than none,
  * so the second half of this file reads the block for what it names and checks
  * that each of it is real.
  */

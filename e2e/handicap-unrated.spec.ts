@@ -17,9 +17,8 @@ test.afterAll(async () => {
 /**
  * A GAME WITH A HANDICAP MOVES NOBODY'S RATING, AND EVERY PAGE SAYS SO.
  *
- * A handicap game was rated like any other, so both players' ratings moved over
- * a game one of them had agreed to play on harder rules. The owner, asked whether it
- * should: "Fine don't".
+ * A handicap game was rated like any other, so both players' ratings moved over a
+ * game one of them had agreed to play on harder rules.
  *
  * Driven the way a reader gets there: choose a handicap on the set-up screen and
  * see it will not count, take it off and see the choice come back, put it on

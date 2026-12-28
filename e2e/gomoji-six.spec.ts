@@ -12,11 +12,9 @@ import { loadEveryWordList } from "./wordLists";
 test.beforeAll(loadEveryWordList);
 
 /**
- * GOMOJI 6: six-letter words, in English, French and German. The owner,
- * 2026-09-26: "Introduce Gomoji 6. 6 letter words. hopefully still
- * challenging and still winnable." The size is a tile on the set-up screen,
- * the board is the 8×8 one four letters use (`layout.ts`), and a word is found
- * and paid as four and five are.
+ * GOMOJI 6: six-letter words, in English, French and German. The size is a tile
+ * on the set-up screen, the board is the 8×8 one four letters use
+ * (`layout.ts`), and a word is found and paid as four and five are.
  */
 const SIZE = 6;
 
