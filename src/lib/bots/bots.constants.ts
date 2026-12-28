@@ -573,7 +573,7 @@ export const CATCH_UP_TIMEOUT_MS = 30_000;
  *
  * This number, and whether every posted seat should be answerable this way at
  * all, is the site owner's call rather than this file's. It is one constant so
- * that changing his mind is one edit.
+ * that changing the answer is one edit.
  */
 export const OPEN_SEAT_GRACE_MS = 24 * 60 * 60 * 1000;
 

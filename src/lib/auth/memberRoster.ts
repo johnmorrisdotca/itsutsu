@@ -14,7 +14,7 @@ import { OPERATOR_ACTIONS } from "./operatorLog.constants";
 import type { OperatorActor } from "./operatorLog.types";
 
 /**
- * The operator's list of members, and the one thing he may do to a row of it.
+ * The operator's list of members, and the one thing the operator may do to a row of it.
  *
  * A different job from the rest of `members.ts`, which is about a member's own
  * record — who they are, what they have chosen, when they were last seen. This

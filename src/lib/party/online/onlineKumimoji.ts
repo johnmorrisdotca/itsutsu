@@ -14,16 +14,16 @@ import type { OnlineRules } from "./online.types";
  * KUMIMOJI'S PASS AND PLAY ON SEVERAL DEVICES: each player's hand and table on
  * their own device, the bag shared.
  *
- * THE OWNER'S TWO DECISIONS, 2026-09-29: "yes, all hands visible and browser
- * checks to save $$$." So every seat is sent the whole game, as on one device,
- * and the words are the browser's word: the server never loads a dictionary.
- * What it checks, because it costs nothing: the move's shape, whose turn it
- * is, the game the page drew it from, and that every tile the seat now holds
- * came from its hand, its table or the pool — nothing made up, nothing lost
- * (`withSeat`). How a turn passes on — who is next, the last round, going out,
- * resigning, who wins — is the game's own pure rules (`partyTurns.ts`), run
- * on the server with the browser's word for the two things only the word list
- * knows: whether the table is sound, and whether the hand spells a word.
+ * TWO DECISIONS: all hands are visible, and the checks run in the browser to
+ * save money. So every seat is sent the whole game, as on one device, and the
+ * words are the browser's word: the server never loads a dictionary. What it
+ * checks, because it costs nothing: the move's shape, whose turn it is, the
+ * game the page drew it from, and that every tile the seat now holds came from
+ * its hand, its table or the pool — nothing made up, nothing lost (`withSeat`).
+ * How a turn passes on — who is next, the last round, going out, resigning, who
+ * wins — is the game's own pure rules (`partyTurns.ts`), run on the server with
+ * the browser's word for the two things only the word list knows: whether the
+ * table is sound, and whether the hand spells a word.
  *
  * A MOVE IS A TURN, OR A DRAW WITHIN ONE. What a player does between presses —
  * lay, lift, turn a wild, trade — stays on their own device, and reaches the

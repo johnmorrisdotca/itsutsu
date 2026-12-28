@@ -9,7 +9,7 @@ import { GAME_STATUS, OPENING_RULES, STONES } from "@/lib/gomoku/gomoku.constant
  * member had ever sat in. 0.169.3 bounded that by the member's retention window
  * and could not bound the DEFAULT, "keep finished games for ever", because there
  * is no date to bound it with — 571 rows on the site owner's own account, on the
- * page he opens daily, to show five of them.
+ * page opened daily, to show five of them.
  *
  * So the finished group pages. The cost half of that is easy to assert and is
  * asserted here; the interesting half is that A PAGED LIST FAILS QUIETLY. There

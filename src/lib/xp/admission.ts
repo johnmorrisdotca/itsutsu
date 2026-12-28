@@ -18,10 +18,10 @@ import "server-only";
  * before anything could earn it, and nothing logged a thing, because no award
  * was ever attempted for `awardXp` to swallow.
  *
- * It is worst for the OPERATOR, and he is the person who noticed. His session
- * lasts `ADMIN_SESSION_DAYS` — one day — so he signs in through Google every
+ * It is worst for the OPERATOR, where it was noticed. Their session
+ * lasts `ADMIN_SESSION_DAYS` — one day — so they sign in through Google every
  * single day, which means the sign-in consumed the day every single day.
- * `dailyVisit` was, for him, unreachable by construction.
+ * `dailyVisit` was, for them, unreachable by construction.
  *
  * Measured before it was fixed, against a scratch database through the real
  * server: a member last seen yesterday, `admitMember`, then a real page load —

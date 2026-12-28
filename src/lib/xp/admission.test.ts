@@ -82,7 +82,7 @@ describe("a member signing in again", () => {
      * THE BUG. The sign-in writes `lastSeenAt = now` and the page load that
      * follows then reads today from it, so before the fix nobody who signed in
      * on a given day could earn that day — and the operator's session lasts one
-     * day, so he signs in daily and could never earn one at all.
+     * day, so they sign in daily and could never earn one at all.
      */
     member();
     await awardAdmission(

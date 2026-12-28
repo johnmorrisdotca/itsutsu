@@ -30,7 +30,7 @@ import type { AdminDrawFields, MemberWordsModalProps } from "./admin.types";
  * copied — so the four boxes, the candidate tiles, the refresh icon, the drag
  * and the arrow keys all behave identically. They have to: this is the same
  * act, and two pickers that drift apart are two things to learn and one of them
- * will be the one his daughter used last.
+ * will be the one a child used last.
  *
  * WHAT IS DIFFERENT IS WHO IS AT THE SCREEN, and that changes exactly three
  * things:

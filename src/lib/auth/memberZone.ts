@@ -10,8 +10,8 @@ import "server-only";
  * `Member.timeZone` is `@default("")`, and a member only ever fills it in by
  * opening their profile and pressing "use this device's time zone". Almost
  * nobody has. Every one of those members was being reckoned in UTC — so the
- * site's owner, in Vancouver, had his day roll over at five in the afternoon,
- * and the XP ledger stayed empty on the day XP shipped because his first visit
+ * site's owner, in Vancouver, had the day roll over at five in the afternoon,
+ * and the XP ledger stayed empty on the day XP shipped because the first visit
  * of that UTC day had happened hours before the deploy.
  *
  * `xpDay.ts` had warned of precisely this in its own header since it was

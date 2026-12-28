@@ -28,10 +28,8 @@ const tidyAway = gamesMade();
  * board is shown: a board means a game is being played.
  *
  * That was answered with a second page, /games/<game>/begin, and this file was
- * about the two of them. Then, 2026-09-21: "our game signup and starting
- * process seems to have one too many screens… too much repeat info on the
- * multi-screens." Both were true, and both are the same requirement read at
- * different lengths: what is going to be played must be READ BACK before
+ * about the two of them. One screen too many and information repeated are
+ * the same requirement read at different lengths: what is going to be played must be READ BACK before
  * anything is written. It does not take two pages to read something back.
  *
  * So the set-up screen states the whole game — every rule on its own folded

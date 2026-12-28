@@ -40,7 +40,7 @@ export const XP_FALLBACK_ZONE = "UTC";
  * never opened their profile carries — and the header of this file has warned
  * since the day it was written that a fixed zone "would end somebody's day in
  * the afternoon". It then did exactly that: the site's owner is in Vancouver,
- * his column was "", so his day rolled at 17:00 and the whole XP ledger stayed
+ * the zone column was "", so the day rolled at 17:00 and the whole XP ledger stayed
  * empty on the day it shipped.
  *
  * The bug was not the fallback. The bug was that NOTHING COULD TELL the

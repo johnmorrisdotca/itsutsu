@@ -6,11 +6,11 @@ import { decodeCells } from "../src/lib/puzzles/puzzleCode";
 import { freshPuzzleSeed, ready } from "./support";
 
 /**
- * MY GAMES' SOLVED PUZZLES, on Completed among the finished games. 2026-09-26:
- * "All completed should be in ONE tab", and 2026-09-30: "Complete games page
- * should list everything together." This solves one, then finds it at the top
- * of Completed's one list with its points, its time and the help it took, and
- * checks there is no Puzzles tab left to find it in twice.
+ * MY GAMES' SOLVED PUZZLES, on Completed among the finished games. All
+ * completed games belong in one tab, which lists everything together. This
+ * solves one, then finds it at the top of Completed's one list with its points,
+ * its time and the help it took, and checks there is no Puzzles tab left to
+ * find it in twice.
  */
 test("a solved puzzle heads Completed's one list, with its points, its time and its help", async ({ page }) => {
   const seed = freshPuzzleSeed();

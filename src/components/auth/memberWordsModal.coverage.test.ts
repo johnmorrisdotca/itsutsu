@@ -60,7 +60,7 @@ describe("nothing in the operator's modal is typed", () => {
 
   it("draws the member's own tiles and candidates rather than a second picker", () => {
     // Imported, not copied. Two pickers that drift apart are two things to
-    // learn, and one of them will be the one his daughter used last.
+    // learn, and one of them will be the one a child used last.
     expect(sources.modal).toContain('from "@/components/mine/WordTiles"');
     expect(sources.modal).toContain('from "@/components/mine/WordCandidates"');
     expect(sources.modal).toContain('from "@/components/mine/phraseArrangement"');

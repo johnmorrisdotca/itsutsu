@@ -130,8 +130,8 @@ export const FAMILY_ABSORBED: Record<string, string> = {
   /* 2026-10-01: Other became Word games (Tsunagi, its fourth, went to Logic
      puzzles; a row paid under Other counts as Word games met). */
   other: "word-games",
-  /* 2026-10-01: Tricks and Colour cards became Table cards ("Uno type and Tricks
-     games should be combined"). Both held party games only, which are never
+  /* 2026-10-01: Tricks and Colour cards became Table cards, so that Uno-type and
+     trick games are combined. Both held party games only, which are never
      recorded, so neither key is in the ledger; they are here so a link or a
      preference naming one still means something (`?family=tricks`). */
   tricks: "table-cards",

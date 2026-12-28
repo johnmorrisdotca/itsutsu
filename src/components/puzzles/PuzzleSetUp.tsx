@@ -274,9 +274,7 @@ export function PuzzleSetUp({
         {spec.wordGrid === undefined ? null : <FutagoChips kind={kind} size={size} level={level} chosen={words} onChoose={(chosen) => { setWords(chosen); if (chosen > 1) setWay("find"); }} />}
         {/*
           FIND THE WORD, CHASE ONE THAT DODGES, OR AVOID IT: a Gomoji's Nige
-          (`dodge.ts`) and Sakasa (`backwards.ts`). 2026-09-26: "the word changes
-          after every guess but stays true to every colour already shown", and
-          "avoid the hidden word as long as you can… give it our own name."
+          (`dodge.ts`) and Sakasa (`backwards.ts`).  The word changes after every guess but stays true to every colour already shown, and the hidden word is avoided as long as it can be
         */}
         {spec.wordGrid === undefined ? null : <PlayWayChips kind={kind} size={size} level={level} offered={offersDodge(kind)} chosen={played} onChoose={(chosen) => { setWay(chosen); if (chosen !== "find") setWords(1); }} />}
         {/*

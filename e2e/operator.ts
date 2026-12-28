@@ -6,11 +6,11 @@ import { isAdminEmail } from "../src/lib/auth/admin";
  *
  * It used to be "the first address in `ADMIN_EMAILS`", which is right in CI and
  * wrong on every developer's machine: there the first address is the site
- * owner's, so the whole suite signed in as his real member row on the shared
+ * owner's, so the whole suite signed in as that real member row on the shared
  * database and wrote to it. Found in one night, all one cause: the profile
- * specs left a test city and bio on his profile, a test Chromium moved his time
- * zone from Tokyo to Vancouver, a spec's games against Dan landed on his ladder
- * row, and a seat another spec claimed was filled in with his name.
+ * specs left a test city and bio on that profile, a test Chromium moved its time
+ * zone from Tokyo to Vancouver, a spec's games against Dan landed on that ladder
+ * row, and a seat another spec claimed was filled in with that name.
  *
  * So the operator is a test identity everywhere, whatever a developer's `.env`
  * lists: `operator@example.test` unless `E2E_OPERATOR_EMAIL` names another
