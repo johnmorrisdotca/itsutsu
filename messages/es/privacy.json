@@ -57,7 +57,7 @@
     },
     "email": {
       "h": "Correo electrónico",
-      "paraA": "El propio sitio envía correos electrónicos solo cuando algo lo pide: una invitación que un miembro envía a una amistad, y avisos sobre sus propias partidas (una partida que ha terminado, o su jugada) mientras el sitio tenga activados los correos electrónicos de partidas, de los tipos que usted elija en su página. Cada uno indica cómo dejar de recibirlo, sin iniciar sesión. Cuando pide una invitación o informa de un problema, cualquier respuesta procede de una persona, a la dirección que usted dio. Su dirección nunca se vende ni se cede."
+      "paraA": "Si te unes por invitación, podemos enviarte un único correo de bienvenida. También podemos enviarte propuestas de partidas por correo. Estos mensajes siguen los mismos ajustes que los avisos de partidas. El propio sitio envía correos electrónicos solo cuando algo lo pide: una invitación que un miembro envía a una amistad, y avisos sobre sus propias partidas (una partida que ha terminado, o su jugada) mientras el sitio tenga activados los correos electrónicos de partidas, de los tipos que usted elija en su página. Cada uno indica cómo dejar de recibirlo, sin iniciar sesión. Cuando pide una invitación o informa de un problema, cualquier respuesta procede de una persona, a la dirección que usted dio. Su dirección nunca se vende ni se cede."
     },
     "children": {
       "h": "Menores",

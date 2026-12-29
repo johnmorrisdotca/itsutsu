@@ -43,6 +43,7 @@ import type { Preferences } from "../preferences/preferences.types.ts";
  *   language (`auth.stop.words*`). The switch in Settings and in the welcome has its own labels (`MailChoices`).
  * - `notWhileHere`: held back while the member is on the site
  *   (`RECENCY_MINUTES.now`), where they would see it anyway.
+ * - `quietMinutes`: how long to wait after the last email in the same group.
  *
  * A kind added here is a kind every door knows: the stop link, the footer, the
  * switches and the address book all read this record.
@@ -52,13 +53,27 @@ export const MAIL_KINDS = {
     preference: "mail.yourTurn",
     words: "auth.stop.wordsYourTurn",
     notWhileHere: true,
+    quietMinutes: 60,
   },
   "game-over": {
     preference: "mail.gameOver",
     words: "auth.stop.wordsGameOver",
     notWhileHere: false,
+    quietMinutes: 0,
   },
-} as const satisfies Record<string, { preference: keyof Preferences; words: PhraseKey; notWhileHere: boolean }>;
+  offer: {
+    preference: "mail.offer",
+    words: "auth.stop.wordsOffer",
+    notWhileHere: false,
+    quietMinutes: 60,
+  },
+  welcome: {
+    preference: "mail.welcome",
+    words: "auth.stop.wordsWelcome",
+    notWhileHere: false,
+    quietMinutes: 0,
+  },
+} as const satisfies Record<string, { preference: keyof Preferences; words: PhraseKey; notWhileHere: boolean; quietMinutes: number }>;
 
 export type StopKind = keyof typeof MAIL_KINDS;
 

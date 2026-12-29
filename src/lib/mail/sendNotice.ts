@@ -70,7 +70,7 @@ export async function sendNotice(event: NoticeEvent, deps: NoticeDeps = {}): Pro
   // In the language the recipient saved on their account, English where they never chose one (ENJA-12).
   const locale = (await (deps.addresses ?? memberAddresses).languageOf?.(event.memberId)) ?? null;
   const mail = noticeMail(event, to, summary, `${SITE_ORIGIN}${stopPagePath(token)}`, translatorFor(locale ?? "en"));
-  return sendMail({ ...mail, headers: stopHeaders(token) }, { memberId: event.memberId }, deps);
+  return sendMail({ ...mail, headers: stopHeaders(token) }, { memberId: event.memberId, notice: event.kind }, deps);
 }
 
 /**

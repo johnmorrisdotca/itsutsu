@@ -4,7 +4,8 @@ import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { MAIL_CAPS, MAIL_REFUSAL_PHRASE, RESEND_FREE_PLAN } from "./mail.constants";
 import { mailRefusalText } from "./mailWords";
 import type { MailCounter, MailRefusal, MailTransport, OutgoingMail } from "./mail.types";
-import { mailLimits } from "./mailLimits";
+import { limitsFor, mailLimits } from "./mailLimits";
+import { MAIL_KINDS } from "./mailStop";
 import { mailRefusalFor } from "./mailSwitch";
 import { sendMail } from "./sendMail";
 
@@ -76,6 +77,20 @@ describe("sendMail", () => {
       "site:day:2026-09-15",
       "site:month:2026-09",
     ]);
+  });
+
+  it("holds an offer after any recent mail and a turn only after a recent turn, across midnight", () => {
+    const memberId = "m-reader";
+    const before = new Date("2026-09-15T23:59:00Z");
+    const after = new Date("2026-09-16T00:01:00Z");
+    const [last] = limitsFor({ memberId, notice: "game-over" }, before);
+    const [offer] = limitsFor({ memberId, notice: "offer" }, after);
+    const [mail, turn] = limitsFor({ memberId, notice: "your-turn" }, after);
+    expect(last).toMatchObject({ key: "member:m-reader:last-mail", quietMinutes: 0 });
+    expect(offer).toMatchObject({ key: last.key, quietMinutes: MAIL_KINDS.offer.quietMinutes, refusal: "too-soon" });
+    expect(mail).toEqual(last);
+    expect(turn).toMatchObject({ key: "member:m-reader:last-turn", quietMinutes: MAIL_KINDS["your-turn"].quietMinutes });
+    expect(limitsFor({ memberId: MEMBER }, before, memberId)).toEqual([last, ...mailLimits(MEMBER, before)]);
   });
 
   describe("refuses past a cap, sends nothing, and says so", () => {

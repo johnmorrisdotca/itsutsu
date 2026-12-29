@@ -266,11 +266,13 @@ export const PREFERENCE_SPECS = {
    * of them carries, which needs no sign-in. One kind a row, so stopping one
    * leaves the others alone; stopping all of them is `emailNotify`, the switch
    * above these. The defaults are the row's, stated deliberately: a finished
-   * game is rare and on; a your-turn email comes with every move and is off
-   * until somebody asks for it.
+   * game, an offer and the one welcome are on. Turn emails are off until
+   * somebody asks for them.
    */
   "mail.yourTurn": { options: ["on", "off"] as const, fallback: "off" },
   "mail.gameOver": { options: ["on", "off"] as const, fallback: "on" },
+  "mail.offer": { options: ["on", "off"] as const, fallback: "on" },
+  "mail.welcome": { options: ["on", "off"] as const, fallback: "on" },
 } as const satisfies Record<string, PreferenceSpec>;
 
 /** Every declared name, in registry order. */

@@ -8,6 +8,24 @@
       "subject": "Sie sind auf {site} am Zug",
       "body": "In einer Ihrer Partien sind Sie jetzt am Zug."
     },
+    "offer": {
+      "subject": "Sie haben ein Spielangebot auf {site}",
+      "body": "{opponent} lädt Sie zu einer Partie {game} ein.",
+      "rematch": "{opponent} lädt Sie zu einer Revanche in {game} ein.",
+      "start": "Die Partie beginnt mit der Ausgangsstellung einer früheren Partie.",
+      "fork": "Die Partie beginnt mit der Stellung nach Zug {move} einer früheren Partie.",
+      "answer": "Öffnen Sie das Brett, um die Stellung zu sehen und anzunehmen oder abzulehnen. Eine Absage hat keine Nachteile."
+    },
+    "welcome": {
+      "subject": "Willkommen bei {site}",
+      "intro": "Auf {site} spielen Sie mit Freunden zugbasierte Brettspiele in Ihrem eigenen Tempo.",
+      "empty": "Noch wartet keine Partie auf Sie. Hier finden Sie Ihre Spiele.",
+      "waiting": "Diese Partien warten auf Sie.",
+      "none": "Sie haben nur diese Begrüßungsmail gewählt.",
+      "choices": "Sie haben sich für {words} entschieden.",
+      "settings": "In den Einstellungen können Sie Ihre E-Mail-Auswahl ändern.",
+      "reply": "Fragen? Antworten Sie auf diese E-Mail oder schreiben Sie an {address}."
+    },
     "over": {
       "subject": "Ihre Partie auf {site} ist beendet",
       "draw": "Ihre Partie ist remis ausgegangen.",
@@ -44,6 +62,7 @@
       "aFriend": "Eine befreundete Person"
     },
     "refusal": {
+      "tooSoon": "Diese E-Mail wurde nicht gesendet, weil Sie kürzlich eine erhalten haben.",
       "notProduction": "E-Mail ist hier nicht eingeschaltet, daher wurde nichts gesendet.",
       "noKey": "E-Mail ist hier noch nicht eingeschaltet, daher wurde nichts gesendet.",
       "memberDayCap": "Sie haben so viele E-Mails gesendet, wie eine Person pro Tag darf ({limit}), daher wurde diese nicht gesendet. Versuchen Sie es morgen erneut.",

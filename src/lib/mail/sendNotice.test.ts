@@ -88,6 +88,25 @@ describe("sending a game notice", () => {
     vi.resetModules();
   });
 
+  it("holds a game offer after recent mail to the person asked", async () => {
+    const { sendNotice } = await import("./sendNotice");
+    const transport = vi.fn(async () => ({ ok: true as const, id: "x" }));
+    const reserve = vi.fn(async () => "too-soon" as const);
+    const result = await sendNotice({
+      kind: "offer", memberId: "m1", gameId: "g1", variant: "reversi", opponent: "Kenji", stone: "white", rematch: false,
+    }, {
+      switchedOn: async () => true,
+      addresses: book("player@example.test"),
+      counter: { reserve },
+      transport,
+    });
+    expect(reserve).toHaveBeenCalledWith(expect.arrayContaining([
+      expect.objectContaining({ key: "member:m1:last-mail", quietMinutes: 60 }),
+    ]));
+    expect(result).toEqual({ sent: false, refusal: "too-soon" });
+    expect(transport).not.toHaveBeenCalled();
+  });
+
   it("goes out through the one sender, counted against the member it is for", async () => {
     vi.doMock("@/lib/site/gameEmails", () => ON);
     vi.resetModules();

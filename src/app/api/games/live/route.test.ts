@@ -30,8 +30,14 @@ vi.mock("@/lib/history/activeGames", () => ({
   memberOverActiveLimit: async () => null,
   activeLimitRefusal: () => "",
 }));
+let account: { id: string; name: string } | null = null;
+const sendNotice = vi.fn();
+vi.mock("@/lib/mail/sendNotice", () => ({ sendNotice }));
+vi.mock("@/lib/inbox/inbox", () => ({ recordInbox: async () => {} }));
+vi.mock("@/lib/xp/xpSocial", () => ({ awardCreatedGame: async () => {}, createdGameKind: () => "challenge" }));
 vi.mock("@/lib/auth/currentSession", () => ({
-  currentMemberId: async () => null,
+  currentMemberId: async () => account?.id ?? null,
+  currentMemberRow: async () => account,
   currentSession: async () => null,
 }));
 vi.mock("@/lib/social/ignores", () => ({ isIgnoring: async () => false }));
@@ -87,7 +93,11 @@ let origin: Record<string, unknown> = { ...ORIGIN };
 vi.mock("@/lib/prisma", () => ({
   prisma: {
     game: { findUnique: async () => origin },
-    member: { findUnique: async () => null, findMany: async () => [] },
+    member: {
+      findUnique: async ({ where }: { where: { id: string } }) =>
+        where.id === "them" ? { id: "them", name: "Them", botTier: null, unclaimableBecause: null } : null,
+      findMany: async () => [],
+    },
   },
 }));
 
@@ -104,8 +114,49 @@ function post(body: Record<string, unknown>) {
 }
 
 beforeEach(() => {
+  account = null;
+  sendNotice.mockReset();
+  sendNotice.mockResolvedValue({ sent: true, id: "sent-1" });
   createLiveGame.mockClear();
   origin = { ...ORIGIN };
+});
+
+describe("emailing the person asked", () => {
+  beforeEach(() => {
+    account = { id: "me", name: "Me" };
+    origin = { ...ORIGIN, blackMemberId: "me", whiteMemberId: "them" };
+  });
+
+  it("uses the offered seat and the sender's account even when a different name was typed", async () => {
+    const response = await post({ challengeId: "them", variant: "reversi", asColour: "white", whiteName: "Alias" });
+    expect(response.status).toBe(201);
+    expect(sendNotice).toHaveBeenCalledTimes(1);
+    expect(sendNotice).toHaveBeenCalledWith({
+      kind: "offer", gameId: "game-1", memberId: "them", stone: "black", variant: "reversi", opponent: "Me", rematch: false,
+    });
+  });
+
+  it("names the rematch and the seat after the colours swap", async () => {
+    expect((await post({ rematch: ORIGIN.id })).status).toBe(201);
+    expect(sendNotice).toHaveBeenCalledWith(expect.objectContaining({ memberId: "them", stone: "black", rematch: true }));
+  });
+
+  it("uses the original game's variant and the position chosen for a fork", async () => {
+    expect((await post({ from: { id: ORIGIN.id, move: 1 }, challengeId: "them" })).status).toBe(201);
+    expect(sendNotice).toHaveBeenCalledWith(expect.objectContaining({ memberId: "them", variant: ORIGIN.variant, forkMove: 1 }));
+  });
+
+  it("keeps the board when the email fails", async () => {
+    sendNotice.mockRejectedValueOnce(new Error("unavailable"));
+    expect((await post({ challengeId: "them" })).status).toBe(201);
+    expect(sendNotice).toHaveBeenCalledTimes(1);
+  });
+
+  it("leaves open seats and hot-seat boards alone", async () => {
+    expect((await post({ open: true })).status).toBe(201);
+    expect((await post({ hotSeat: true })).status).toBe(201);
+    expect(sendNotice).not.toHaveBeenCalled();
+  });
 });
 
 describe("POST /api/games/live — rated", () => {

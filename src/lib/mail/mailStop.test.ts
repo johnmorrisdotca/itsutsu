@@ -72,6 +72,7 @@ describe("who a notice is written to", () => {
     rows.set("m-3", { email: "new@example.test", emailNotify: true, preferences: null, lastSeenAt: AWAY });
     expect(await memberAddresses.addressOf("m-3", "game-over")).toBe("new@example.test");
     expect(await memberAddresses.addressOf("m-3", "your-turn")).toBeNull();
+    expect(await memberAddresses.addressOf("m-3", "offer")).toBe("new@example.test");
   });
 
   it("never sends a your-turn email to somebody on the site, who can see the board", async () => {
@@ -84,7 +85,8 @@ describe("who a notice is written to", () => {
 
   it("leaves out a member who stopped that kind, and only that kind", async () => {
     const { memberAddresses } = await import("./sendNotice");
-    rows.set("m-1", { email: "sakura@example.test", emailNotify: true, preferences: { "mail.yourTurn": "on", "mail.gameOver": "off" }, lastSeenAt: AWAY });
+    rows.set("m-1", { email: "sakura@example.test", emailNotify: true, preferences: { "mail.yourTurn": "on", "mail.gameOver": "off", "mail.offer": "off" }, lastSeenAt: AWAY });
+    expect(await memberAddresses.addressOf("m-1", "offer")).toBeNull();
     expect(await memberAddresses.addressOf("m-1", "game-over")).toBeNull();
     expect(await memberAddresses.addressOf("m-1", "your-turn")).toBe("sakura@example.test");
   });
@@ -112,10 +114,10 @@ describe("the rows a member chooses from", () => {
   it("reads the switches at their defaults, and saves exactly what they show", async () => {
     const { mailKindsFrom, mailKindsPatch } = await import("./mailStop");
     const { preferencesFrom } = await import("@/lib/preferences/preferences");
-    expect(mailKindsFrom(preferencesFrom({}))).toEqual({ "your-turn": false, "game-over": true });
-    const chosen = mailKindsFrom(preferencesFrom({ "mail.yourTurn": "on", "mail.gameOver": "off" }));
-    expect(chosen).toEqual({ "your-turn": true, "game-over": false });
-    expect(mailKindsPatch(chosen)).toEqual({ "mail.yourTurn": "on", "mail.gameOver": "off" });
+    expect(mailKindsFrom(preferencesFrom({}))).toEqual({ "your-turn": false, "game-over": true, offer: true, welcome: true });
+    const chosen = mailKindsFrom(preferencesFrom({ "mail.yourTurn": "on", "mail.gameOver": "off", "mail.offer": "off" }));
+    expect(chosen).toEqual({ "your-turn": true, "game-over": false, offer: false, welcome: true });
+    expect(mailKindsPatch(chosen)).toEqual({ "mail.yourTurn": "on", "mail.gameOver": "off", "mail.offer": "off", "mail.welcome": "on" });
     // Round trip: what is saved reads back as what was shown.
     expect(mailKindsFrom(preferencesFrom(mailKindsPatch(chosen)))).toEqual(chosen);
   });

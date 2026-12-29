@@ -58,7 +58,7 @@ const prismaFake = {
         timeZone: "",
         country: "",
         awayUntil: null,
-        preferences: null,
+        preferences: data.preferences ?? null,
       };
       rows.push(made);
       return made;
@@ -194,6 +194,16 @@ describe("the zone a sign-in assigns", () => {
 });
 
 describe("a member who joins", () => {
+  it("sets aside one welcome for a new invitation and never restores it on a return visit", async () => {
+    const input = { email: "new@example.com", name: "New", picture: "", invitedWith: "hoshi-kuma-nami" };
+    await admitMember(input);
+    expect(rows[0].preferences).toEqual({ welcomePending: true });
+    rows[0].preferences = {};
+    await admitMember(input);
+    expect(rows[0].preferences).toEqual({});
+    expect(updates[0].preferences).toBeUndefined();
+  });
+
   it("says there is no previous visit rather than passing the default the column holds", async () => {
     await admitMember({ email: "new@example.com", name: "New", picture: "" });
 

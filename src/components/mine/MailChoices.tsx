@@ -10,6 +10,8 @@ import { STOP_KIND_LIST, type MailKindsWanted, type StopKind } from "@/lib/mail/
 const KIND_WORDS: Record<StopKind, { label: PhraseKey; hint: PhraseKey }> = {
   "your-turn": { label: "mine.mailYourTurn", hint: "mine.mailYourTurnHint" },
   "game-over": { label: "mine.mailGameOver", hint: "mine.mailGameOverHint" },
+  offer: { label: "mine.mailOffer", hint: "mine.mailOfferHint" },
+  welcome: { label: "mine.mailWelcome", hint: "mine.mailWelcomeHint" },
 };
 
 /**
@@ -28,6 +30,7 @@ export function MailChoices({
   onAll,
   onKind,
   sending,
+  joining = false,
 }: {
   all: boolean;
   kinds: MailKindsWanted;
@@ -35,6 +38,7 @@ export function MailChoices({
   onKind: (kind: StopKind, next: boolean) => void;
   /** Whether game emails go at all yet (`gameEmailsOn`, the operator's switch): until they do, the rows say they are kept for then. */
   sending: boolean;
+  joining?: boolean;
 }) {
   const say: Translator = useTranslations();
   return (
@@ -43,7 +47,7 @@ export function MailChoices({
         <Toggle label={say("mine.mailAll", { site: SITE_NAME })} checked={all} onChange={onAll} hint={say("mine.mailAllHint")} />
       </div>
       <div className="flex flex-col gap-3 border-l border-rule pl-3">
-        {STOP_KIND_LIST.map((kind) => (
+        {STOP_KIND_LIST.filter((kind) => joining || kind !== "welcome").map((kind) => (
           <div key={kind} data-testid={`mail-kind-${kind}`} data-on={kinds[kind]}>
             <Toggle label={say(KIND_WORDS[kind].label)} checked={kinds[kind]} onChange={(next) => onKind(kind, next)} hint={say(KIND_WORDS[kind].hint)} disabled={!all} />
           </div>

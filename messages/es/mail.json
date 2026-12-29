@@ -8,6 +8,24 @@
       "subject": "Es su turno en {site}",
       "body": "Alguien ha movido y el tablero le está esperando."
     },
+    "offer": {
+      "subject": "Tienes una propuesta de partida en {site}",
+      "body": "{opponent} te invita a jugar a {game}.",
+      "rematch": "{opponent} te invita a una revancha de {game}.",
+      "start": "Esta partida empieza en la posición inicial de una partida anterior.",
+      "fork": "Esta partida empieza en la posición tras la jugada {move} de una partida anterior.",
+      "answer": "Abre el tablero para ver la posición y aceptar o rechazar la propuesta. Puedes rechazarla sin penalización."
+    },
+    "welcome": {
+      "subject": "Te damos la bienvenida a {site}",
+      "intro": "En {site} puedes disfrutar de juegos de mesa por turnos con tus amigos a tu ritmo.",
+      "empty": "Aún no hay partidas esperándote. Aquí encontrarás tus partidas.",
+      "waiting": "Estas partidas te esperan.",
+      "none": "Has elegido recibir solo este correo de bienvenida.",
+      "choices": "Has elegido recibir {words}.",
+      "settings": "Puedes cambiar tus preferencias de correo en Ajustes.",
+      "reply": "¿Tienes preguntas? Responde a este correo o escribe a {address}."
+    },
     "over": {
       "subject": "Su partida en {site} ha terminado",
       "draw": "Su partida ha terminado en empate.",
@@ -44,6 +62,7 @@
       "aFriend": "Un amigo"
     },
     "refusal": {
+      "tooSoon": "No se envió este correo porque recibiste otro hace poco.",
       "notProduction": "El correo electrónico no está activado aquí, así que no se envió nada.",
       "noKey": "El correo electrónico todavía no está activado aquí, así que no se envió nada.",
       "memberDayCap": "Ha enviado todos los correos electrónicos que una persona puede enviar en un día ({limit}), así que este no se envió. Inténtelo de nuevo mañana.",

@@ -12,7 +12,7 @@ import { shownName } from "@/lib/rating/shownName";
 
 import { CONTACT_ADDRESS, SITE_ORIGIN } from "./mail.constants";
 import type { GameOverSummary, NoticeEvent, OutgoingMail } from "./mail.types";
-import { MAIL_KINDS } from "./mailStop";
+import { MAIL_KINDS, STOP_KIND_LIST } from "./mailStop";
 
 /**
  * The words of a game notice. Plain text, like every other email the site
@@ -61,6 +61,55 @@ export function noticeMail(
       to,
       subject: say("mail.turn.subject", site),
       text: [say("mail.turn.body"), "", yourGames, ...footer].join("\n"),
+    };
+  }
+
+  if (event.kind === "offer") {
+    const opponent = say("mail.over.person", { name: shownName(event.opponent) });
+    const game = gameNameFor(say, event.variant);
+    const lines = [say(event.rematch ? "mail.offer.rematch" : "mail.offer.body", { opponent, game })];
+    if (event.forkMove !== undefined) {
+      lines.push(event.forkMove === 0 ? say("mail.offer.start") : say("mail.offer.fork", { move: String(event.forkMove) }));
+    }
+    return {
+      to,
+      subject: say("mail.offer.subject", site),
+      text: [
+        ...lines,
+        "",
+        say("mail.offer.answer"),
+        `${SITE_ORIGIN}${matchPath(event.variant, event.gameId)}`,
+        "",
+        say("mail.yourGames"),
+        yourGames,
+        ...footer,
+      ].join("\n"),
+    };
+  }
+
+  if (event.kind === "welcome") {
+    const chosen = STOP_KIND_LIST.filter((kind) => kind !== "welcome" && event.choices[kind]);
+    const choices = chosen.length === 0
+      ? say("mail.welcome.none")
+      : say("mail.welcome.choices", { words: say.list(chosen.map((kind) => say(MAIL_KINDS[kind].words))) });
+    const waiting = event.waiting.flatMap(({ variant, id }) => [gameNameFor(say, variant), `${SITE_ORIGIN}${matchPath(variant, id)}`]);
+    return {
+      to,
+      subject: say("mail.welcome.subject", site),
+      text: [
+        say("mail.welcome.intro", site),
+        "",
+        waiting.length === 0 ? say("mail.welcome.empty") : say("mail.welcome.waiting"),
+        ...waiting,
+        yourGames,
+        "",
+        choices,
+        say("mail.welcome.settings"),
+        `${SITE_ORIGIN}/me/settings`,
+        "",
+        say("mail.welcome.reply", { address: CONTACT_ADDRESS }),
+        ...footer,
+      ].join("\n"),
     };
   }
 

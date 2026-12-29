@@ -57,7 +57,7 @@
     },
     "email": {
       "h": "Email",
-      "paraA": "The site itself sends email only when something asks for it: an invitation a member sends to a friend, and notes about your own games (a game that has finished, or your move) while the site has game emails switched on, of the kinds you choose on your page. Every one says how to stop getting it, without signing in. When you ask for an invite or report a problem, any answer comes from a person, to the address you gave. Your address is never sold or given out."
+      "paraA": "If you join by invitation, we can send one welcome email. We can also email you about game offers. For these emails we use the same switch and choices as for game notices. The site itself sends email only when something asks for it: an invitation a member sends to a friend, and notes about your own games (a game that has finished, or your move) while the site has game emails switched on, of the kinds you choose on your page. Every one says how to stop getting it, without signing in. When you ask for an invite or report a problem, any answer comes from a person, to the address you gave. Your address is never sold or given out."
     },
     "children": {
       "h": "Children",

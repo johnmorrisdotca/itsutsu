@@ -63,8 +63,8 @@ cap goes over it.
 
 ### What language an email is in (ENJA-12)
 
-Every email is words in the phrase catalogue (`mail.*`, `src/lib/i18n/phrases.mail.constants.ts`, with its Japanese
-beside a literal back-translation), so it reads in the language its reader saved.
+Email text lives in `messages/<language>/mail.json`. The review files in
+`messages/review/<language>/mail.json` give a literal English translation.
 
 - **A game notice** is written in the language the member saved on their account (`AddressBook.languageOf`, the
   same `languageFrom` the pages use), and in English where they never chose one. The subject, the body and the
@@ -81,7 +81,7 @@ beside a literal back-translation), so it reads in the language its reader saved
 
 ### What sends, and what doesn't
 
-- **Two flows send.** A member's "Email an invitation" under
+- **Invitations.** A member's "Email an invitation" under
   *Me → People → Invite a friend*: one click sends one email to one address
   they typed, with a fresh one-use join link; the address isn't stored or
   logged. And a visitor's **"No invite? Ask for one"** on `/join` (0.249.0):
@@ -90,9 +90,13 @@ beside a literal back-translation), so it reads in the language its reader saved
   signed three-second stamp that tell a script from a person without asking
   the person anything, and it is offered only while sign-up is invite-only.
   Nothing about a request is stored (`lib/mail/inviteRequest.ts`).
-- **Nothing else sends.** No sign-up mail, no game notices (`lib/notify/email.ts`
-  stays a placeholder on purpose, because a your-turn email on every move would
-  spend the day), nothing on a timer, a poll or a batch.
+- **Member notices.** The game email switch starts off. With it on, members
+  can choose emails for offers, finished games and turns. The first name save
+  after joining by invitation can send one welcome email with the member's
+  choices and waiting games. An offer email links to the board for either
+  answer. An offer is skipped for an hour after mail to the member. Turn
+  reminders are off by default and limited to one an hour while away.
+  Each notice has a signed stop link. Nothing sends on a timer, poll or batch.
 - **One HTTP call per action:** a single `POST https://api.resend.com/emails`
   with a 10-second timeout and no retry. There is no SDK, no queue service, no
   webhook endpoint and no held connection.

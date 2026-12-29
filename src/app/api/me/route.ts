@@ -23,6 +23,7 @@ import { awardNameSet, awardProfileXp } from "@/lib/xp/xpProfile";
 import { zoneWrite } from "@/lib/auth/zoneGuess";
 import { ZONE_SOURCE } from "@/lib/auth/zoneSource.constants";
 import { issueCode } from "@/lib/api/refusal";
+import { sendWelcome, welcomePending } from "@/lib/mail/sendWelcome";
 
 const nameSchema = z.object({
   /*
@@ -209,6 +210,9 @@ export async function PATCH(request: Request) {
       // A name they chose, once ever. Only on the rename that was allowed: the
       // three refusals above return before this.
       await awardNameSet(renamed.id);
+      if (welcomePending(member.preferences)) {
+        await sendWelcome(mine).catch((error) => console.error("[mail] could not send the welcome", error));
+      }
       const token = await signSession({ ...me, name: renamed.name });
       if (token !== null) response.cookies.set(SESSION_COOKIE, token, sessionCookieOptions(PLAYER_SESSION_DAYS));
     }

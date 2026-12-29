@@ -94,6 +94,51 @@ describe("the email a finished game sends", () => {
   });
 });
 
+describe("a game offer", () => {
+  const offer = {
+    kind: "offer", gameId: reversi.gameId, variant: reversi.variant, opponent: "Kuro Tanaka",
+    stone: "black", memberId: "m", rematch: false,
+  } as const;
+
+  it("names the challenger and links to the board where the other player can answer", () => {
+    const { text } = noticeMail(offer, "sakura@example.test", null, STOP);
+    expect(text).toContain("Kuro T. invites you to play Reversi.");
+    expect(text).toContain("accept or decline");
+    expect(text).toContain("https://itsutsu.com/games/reversi/match/k3m9-p2qx");
+    expect(text).toContain(STOP);
+  });
+
+  it("distinguishes a rematch from a fork, including a fork at the opening", () => {
+    expect(noticeMail({ ...offer, rematch: true }, "a@example.test", null, STOP).text).toContain("a rematch at Reversi");
+    expect(noticeMail({ ...offer, forkMove: 0 }, "a@example.test", null, STOP).text).toContain("opening position");
+    const fork = noticeMail({ ...offer, forkMove: 4 }, "a@example.test", null, STOP);
+    expect(fork.text).toContain("position after move 4");
+    expect(fork.text).toContain("decline without penalty");
+  });
+});
+
+describe("the welcome", () => {
+  const choices = { "your-turn": false, "game-over": false, offer: true, welcome: true };
+
+  it("lists the waiting boards, the chosen mail, the settings and the reply address", () => {
+    const waiting = [{ id: reversi.gameId, variant: reversi.variant }];
+    const { text } = noticeMail({ kind: "welcome", memberId: "m", choices, waiting }, "a@example.test", null, STOP);
+    expect(text).toContain("Reversi\nhttps://itsutsu.com/games/reversi/match/k3m9-p2qx");
+    expect(text).toContain("You chose to receive emails about game offers.");
+    expect(text).not.toContain("it is your turn");
+    expect(text).toContain("https://itsutsu.com/me/settings");
+    expect(text).toContain("hello@itsutsu.com");
+    expect(text).toContain(STOP);
+  });
+
+  it("says when there are no games or further emails", () => {
+    const event = { kind: "welcome", memberId: "m", choices: { ...choices, offer: false }, waiting: [] } as const;
+    const { text } = noticeMail(event, "a@example.test", null, STOP);
+    expect(text).toContain("No games are waiting");
+    expect(text).toContain("only this welcome email");
+  });
+});
+
 describe("how long a game took", () => {
   it("counts the moves always, and the time in the unit that reads", () => {
     expect(lengthWords(1, start, new Date(start.getTime() + 20_000))).toBe("It took 1 move in under a minute.");

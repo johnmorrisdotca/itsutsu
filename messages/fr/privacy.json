@@ -57,7 +57,7 @@
     },
     "email": {
       "h": "Courriel",
-      "paraA": "Le site lui-même n’envoie de courriel que lorsque quelque chose le demande : une invitation qu’un membre envoie à un ami, et des notes sur vos propres parties (une partie terminée, ou votre tour de jouer) tant que les courriels de parties sont activés sur le site, selon les types que vous choisissez sur votre page. Chacun explique comment cesser de le recevoir, sans vous connecter. Quand vous demandez une invitation ou signalez un problème, toute réponse vient d’une personne, à l’adresse que vous avez donnée. Votre adresse n’est jamais vendue ni communiquée."
+      "paraA": "Si vous vous inscrivez sur invitation, nous pouvons vous envoyer un seul courriel de bienvenue. Nous pouvons aussi vous écrire quand on vous propose une partie. Ces courriels suivent les mêmes réglages que les notifications de jeu. Le site lui-même n’envoie de courriel que lorsque quelque chose le demande : une invitation qu’un membre envoie à un ami, et des notes sur vos propres parties (une partie terminée, ou votre tour de jouer) tant que les courriels de parties sont activés sur le site, selon les types que vous choisissez sur votre page. Chacun explique comment cesser de le recevoir, sans vous connecter. Quand vous demandez une invitation ou signalez un problème, toute réponse vient d’une personne, à l’adresse que vous avez donnée. Votre adresse n’est jamais vendue ni communiquée."
     },
     "children": {
       "h": "Enfants",

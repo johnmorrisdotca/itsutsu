@@ -1,12 +1,14 @@
 import { MAIL_CAPS } from "./mail.constants";
 import type { MailLimit, MailSender } from "./mail.types";
+import { MAIL_KINDS } from "./mailStop";
 
 /**
  * The counters one send must fit under, and the only place their keys are
  * spelled. Days and months are UTC, so every server instance agrees on which
  * row "today" is.
  *
- * ALWAYS IN THIS ORDER — the member, then the site's day, then its month.
+ * ALWAYS IN THIS ORDER — recent mail, recent turns, the member's day, then
+ * the site's day and month.
  * The counter locks rows in the order it is given them, and two sends that
  * lock the same rows in the same order can wait on each other but never
  * deadlock.
@@ -53,6 +55,21 @@ export function inviteRequestLimits(sender: { from: string; address: string }, n
 }
 
 /** The limits one send must fit under, whoever it is from. */
-export function limitsFor(sender: MailSender, now: Date): MailLimit[] {
-  return "memberId" in sender ? mailLimits(sender.memberId, now) : inviteRequestLimits(sender.inviteRequest, now);
+export function limitsFor(sender: MailSender, now: Date, recipientId?: string): MailLimit[] {
+  if ("inviteRequest" in sender) return inviteRequestLimits(sender.inviteRequest, now);
+  const { memberId, notice } = sender;
+  const limits = mailLimits(memberId, now);
+  const recipient = notice === undefined ? recipientId : memberId;
+  if (recipient === undefined) return limits;
+
+  // Offers wait after any mail to this member. A turn waits only after another turn.
+  const recent: MailLimit = {
+    key: `member:${recipient}:last-mail`,
+    cap: 1,
+    refusal: "too-soon",
+    quietMinutes: notice === "offer" ? MAIL_KINDS.offer.quietMinutes : 0,
+  };
+  if (notice !== "your-turn") return [recent, ...limits];
+  const turn = { ...recent, key: `member:${memberId}:last-turn`, quietMinutes: MAIL_KINDS[notice].quietMinutes };
+  return [recent, turn, ...limits];
 }

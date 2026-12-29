@@ -117,6 +117,7 @@ export default async function MePage({ searchParams }: PageProps<"/me">) {
   };
   /* No address: in by invite code, and this browser is their only way back until they add one. */
   const addressless = !member?.email;
+  const askMail = welcome && !askAge && !addressless && !isChild(band);
 
   /*
    * Read only for the tab that shows it — the same rule the record and the
@@ -185,12 +186,12 @@ export default async function MePage({ searchParams }: PageProps<"/me">) {
             <KeepThisAccount days={PLAYER_SESSION_DAYS} googleReady={isGoogleAuthConfigured()} />
           ) : isChild(band) ? null : (
             /* With an address to write to, and not a child: what to hear about, kept as it is pressed. */
-            <WelcomeMail all={profileFields.emailNotify} kinds={profileFields.mailKinds} sending={mailSending} />
+            <WelcomeMail all={profileFields.emailNotify} kinds={profileFields.mailKinds} sending={mailSending} name={name} next={next} />
           )}
         </section>
       ) : null}
 
-      {askAge ? null : (
+      {askAge || askMail ? null : (
         <section className={`${PANEL_CLASS} flex flex-col gap-4`}>
           <NameForm initial={name} next={next} />
         </section>

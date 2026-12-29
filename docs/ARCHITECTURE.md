@@ -50,8 +50,8 @@ Three services beyond the database:
   (`itsutsu-dev`) unless it is told otherwise by name.
 - **Resend** sends email, in production only and only with `RESEND_API_KEY`
   set: a request for an invite from `/join`, and a member's invitation to a
-  friend. Game notices ("your move") are written but switched off
-  (`NOTICES` in `src/lib/mail/mail.constants.ts`). Every send passes through
+  friend. The operator can enable welcome emails, game offers, results and
+  turn reminders (`gameEmails` in `src/lib/site/site.constants.ts`). Every send passes through
   one sender (`src/lib/mail/sendMail.ts`) and caps kept in the database
   (`EmailSendCount`): fifty a day and a thousand a month for the site, five a
   day per member. `docs/email.md` has the detail.

@@ -9,21 +9,14 @@ import { foldEmail } from "@/lib/auth/foldEmail";
 import { prisma } from "@/lib/prisma";
 import { mayBeEmailed } from "@/lib/social/childRules";
 
-/** Whether an address belongs to a member under 13. An address with no member behind it is nobody's child. */
-async function childAddress(address: string): Promise<boolean> {
-  const member = await prisma.member.findUnique({ where: { email: foldEmail(address) }, select: { ageBand: true } });
-  return member !== null && !mayBeEmailed(member.ageBand);
-}
-
 /**
  * THE ONE WAY THE SITE SENDS AN EMAIL.
  *
  * Every call names the member the email is counted against, and there is no
  * caller on a timer, a poll or a batch. A route a person clicked asks here
  * directly; anything the SITE decides to send goes through a door in this
- * folder first — `sendNotice` is the one for game notices, and it is switched
- * off, because a your-turn email on every move would spend the site's day
- * before lunch. `oneSender.coverage.test.ts` holds both halves of that.
+ * folder first. Game notices and the welcome go through `sendNotice`, which
+ * starts off until the operator enables it.
  *
  * In order, and each step fails closed:
  *
@@ -48,8 +41,15 @@ export async function sendMail(mail: OutgoingMail, sender: MailSender, deps: Sen
    *    the question cannot be answered, nothing is sent — a rule that cannot
    *    measure must not wave a send through.
    */
+  let recipientId: string | undefined;
   try {
-    if (await (deps.isChildAddress ?? childAddress)(mail.to)) return notSent("to-a-child");
+    if (deps.isChildAddress) {
+      if (await deps.isChildAddress(mail.to)) return notSent("to-a-child");
+    } else {
+      const member = await prisma.member.findUnique({ where: { email: foldEmail(mail.to) }, select: { id: true, ageBand: true } });
+      if (member !== null && !mayBeEmailed(member.ageBand)) return notSent("to-a-child");
+      recipientId = member?.id;
+    }
   } catch (error) {
     console.error("[mail] could not tell whether the address is a child's", error);
     return notSent("count-unavailable");
@@ -65,7 +65,7 @@ export async function sendMail(mail: OutgoingMail, sender: MailSender, deps: Sen
 
   let full: CapRefusal | null;
   try {
-    full = await (deps.counter ?? prismaMailCounter).reserve(limitsFor(sender, deps.now ?? new Date()));
+    full = await (deps.counter ?? prismaMailCounter).reserve(limitsFor(sender, deps.now ?? new Date(), recipientId));
   } catch (error) {
     console.error("[mail] the send counter could not be read", error);
     return notSent("count-unavailable");

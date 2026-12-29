@@ -9,7 +9,7 @@ import { refusalText } from "@/lib/api/refusalText";
 import { readyMark, useHydrated } from "@/lib/ui/hydrated";
 
 /** The one thing a new member is asked: the name other players will see. */
-export function NameForm({ initial, next }: { initial: string; next: string | null }) {
+export function NameForm({ initial, next, beforeSave }: { initial: string; next: string | null; beforeSave?: () => Promise<boolean> }) {
   const say = usePageTranslations();
   const router = useRouter();
   const [name, setName] = useState(initial);
@@ -21,6 +21,11 @@ export function NameForm({ initial, next }: { initial: string; next: string | nu
     event.preventDefault();
     setBusy(true);
     setError(null);
+    if (beforeSave && !(await beforeSave())) {
+      setBusy(false);
+      setError(say("mine.mailSaveFailed"));
+      return;
+    }
     const response = await fetch("/api/me", {
       method: "PATCH",
       headers: { "Content-Type": "application/json" },

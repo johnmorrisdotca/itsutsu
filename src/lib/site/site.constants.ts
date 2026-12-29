@@ -278,7 +278,7 @@ export const SITE_SETTING_COPY: Record<
     kanji: "通知",
     group: "email",
     blurb:
-      "The master switch for the emails games send: a game that has finished, and your move for members who chose it. Off, none go, whatever anybody chose. Invitations members send are not affected.",
+      "The master switch for welcome emails, game offers, finished games and turn reminders. Each member chooses what to receive. Invitations to join the site still work when this is off.",
     options: {
       off: {
         label: "Off",
@@ -287,9 +287,9 @@ export const SITE_SETTING_COPY: Record<
       on: {
         label: "On",
         blurb:
-          "Game emails go to members who want them, of the kinds each chose. Every one says how to stop getting it, and a your-turn email never goes to somebody already on the site.",
+          "Each email says how to stop it. Turn reminders go only to members away from the site, at most once an hour. The site skips offer emails if it wrote to the member in the past hour.",
         confirm:
-          "Switch game emails on? From now on members who asked for them are emailed when a game of theirs finishes, and on their move if they chose that. The site sends at most fifty emails a day in all and five to any one person, so on a busy day some will not go. There is no morning digest yet. You can switch them off here at any time.",
+          "Switch game emails on? New invited members can receive a welcome email. Members can receive game offers, results and turn reminders according to their choices. The site sends at most fifty emails a day in all and five to any one person, so on a busy day some will not go. You can switch them off here at any time.",
       },
     },
   },
