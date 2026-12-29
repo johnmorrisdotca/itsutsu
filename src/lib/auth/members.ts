@@ -147,6 +147,8 @@ export async function admitMember(
         name: input.name,
         picture: input.picture,
         invitedWith: input.invitedWith ?? "",
+        // Only a fresh invitation can open the one-time welcome.
+        ...(input.invitedWith ? { preferences: { welcomePending: true } } : {}),
       },
       select: { id: true, email: true, name: true, picture: true },
     });

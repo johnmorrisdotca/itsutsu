@@ -68,6 +68,17 @@ function everyNotice(locale: Locale): { name: string; mail: OutgoingMail }[] {
   const out: { name: string; mail: OutgoingMail }[] = [];
   for (const kind of STOP_KIND_LIST) {
     if (kind === "your-turn") out.push({ name: "your turn", mail: noticeMail({ kind, gameId: "g", stone: "white", memberId: "m" }, "a@example.test", null, STOP, say) });
+    if (kind === "offer") {
+      const offer = { kind, gameId: "g", stone: "white", memberId: "m", variant: "reversi", opponent: "Kenji", rematch: false } as const;
+      out.push({ name: "fork", mail: noticeMail({ ...offer, forkId: "abcd-2345", forkMove: 4 }, "a@example.test", null, STOP, say) });
+      out.push({ name: "match", mail: noticeMail({ ...offer, matchSize: 4 }, "a@example.test", null, STOP, say) });
+      out.push({ name: "rematch", mail: noticeMail({ ...offer, rematch: true }, "a@example.test", null, STOP, say) });
+    }
+    if (kind === "welcome") {
+      const choices = { "your-turn": false, "game-over": true, offer: true, welcome: true };
+      const waiting = [{ id: "g", variant: "reversi" }];
+      out.push({ name: "welcome", mail: noticeMail({ kind, memberId: "m", choices, waiting }, "a@example.test", null, STOP, say) });
+    }
   }
   // A game that ended and could not be read: only what the event knows.
   for (const winner of ["black", "white", null] as const) {

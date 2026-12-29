@@ -26,6 +26,16 @@ async function moveUnderCap(
   tx: Pick<typeof prisma, "$queryRaw">,
   limit: MailLimit,
 ): Promise<boolean> {
+  if (limit.quietMinutes !== undefined) {
+    // Use the clock after waiting for the row lock, even for a send that only records the time.
+    const moved = await tx.$queryRaw<{ count: number }[]>`
+      INSERT INTO "EmailSendCount" ("key", "count", "updatedAt")
+      VALUES (${limit.key}, 1, timezone('UTC', clock_timestamp()))
+      ON CONFLICT ("key") DO UPDATE SET "updatedAt" = timezone('UTC', clock_timestamp())
+      WHERE "EmailSendCount"."updatedAt" <= timezone('UTC', clock_timestamp()) - ${limit.quietMinutes} * INTERVAL '1 minute'
+      RETURNING "count"`;
+    return moved.length > 0;
+  }
   const moved = await tx.$queryRaw<{ count: number }[]>`
     INSERT INTO "EmailSendCount" ("key", "count", "updatedAt")
     VALUES (${limit.key}, 1, CURRENT_TIMESTAMP)

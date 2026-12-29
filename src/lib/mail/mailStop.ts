@@ -43,6 +43,7 @@ import type { Preferences } from "../preferences/preferences.types.ts";
  *   language (`auth.stop.words*`). The switch in Settings and in the welcome has its own labels (`MailChoices`).
  * - `notWhileHere`: held back while the member is on the site
  *   (`RECENCY_MINUTES.now`), where they would see it anyway.
+ * - `quietMinutes`: how long to wait after the last email in the same group.
  *
  * A kind added here is a kind every door knows: the stop link, the footer, the
  * switches and the address book all read this record.
@@ -52,17 +53,32 @@ export const MAIL_KINDS = {
     preference: "mail.yourTurn",
     words: "auth.stop.wordsYourTurn",
     notWhileHere: true,
+    quietMinutes: 60,
   },
   "game-over": {
     preference: "mail.gameOver",
     words: "auth.stop.wordsGameOver",
     notWhileHere: false,
+    quietMinutes: 0,
   },
-} as const satisfies Record<string, { preference: keyof Preferences; words: PhraseKey; notWhileHere: boolean }>;
+  offer: {
+    preference: "mail.offer",
+    words: "auth.stop.wordsOffer",
+    notWhileHere: false,
+    quietMinutes: 60,
+  },
+  welcome: {
+    preference: "mail.welcome",
+    words: "auth.stop.wordsWelcome",
+    notWhileHere: false,
+    quietMinutes: 0,
+  },
+} as const satisfies Record<string, { preference: keyof Preferences; words: PhraseKey; notWhileHere: boolean; quietMinutes: number }>;
 
 export type StopKind = keyof typeof MAIL_KINDS;
 
 export const STOP_KIND_LIST = Object.keys(MAIL_KINDS) as StopKind[];
+export const SETTINGS_MAIL_KINDS = STOP_KIND_LIST.filter((kind) => kind !== "welcome");
 
 export function isStopKind(value: unknown): value is StopKind {
   return typeof value === "string" && Object.hasOwn(MAIL_KINDS, value);
@@ -102,10 +118,10 @@ export function mailKindsFrom(preferences: Pick<Preferences, (typeof MAIL_KINDS)
   return Object.fromEntries(STOP_KIND_LIST.map((kind) => [kind, preferences[MAIL_KINDS[kind].preference] === "on"])) as MailKindsWanted;
 }
 
-/** The switches as a preferences patch, every kind said, so what is saved is exactly what was shown. */
-export function mailKindsPatch(kinds: MailKindsWanted): Record<(typeof MAIL_KINDS)[StopKind]["preference"], "on" | "off"> {
-  return Object.fromEntries(STOP_KIND_LIST.map((kind) => [MAIL_KINDS[kind].preference, kinds[kind] ? "on" : "off"])) as Record<
-    (typeof MAIL_KINDS)[StopKind]["preference"],
+/** Save only the switches shown in Settings. A welcome choice may have changed in another tab. */
+export function mailKindsPatch(kinds: MailKindsWanted): Record<(typeof MAIL_KINDS)[Exclude<StopKind, "welcome">]["preference"], "on" | "off"> {
+  return Object.fromEntries(SETTINGS_MAIL_KINDS.map((kind) => [MAIL_KINDS[kind].preference, kinds[kind] ? "on" : "off"])) as Record<
+    (typeof MAIL_KINDS)[Exclude<StopKind, "welcome">]["preference"],
     "on" | "off"
   >;
 }

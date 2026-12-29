@@ -90,6 +90,7 @@ export const MAIL_TIMEOUT_MS = 10_000;
  * the reader's language; the word `{limit}` is `MAIL_CAPS.memberDay` and `{address}` is `CONTACT_ADDRESS`.
  */
 export const MAIL_REFUSAL_PHRASE: Record<MailRefusal, PhraseKey> = {
+  "too-soon": "mail.refusal.tooSoon",
   "not-production": "mail.refusal.notProduction",
   "no-key": "mail.refusal.noKey",
   "member-day-cap": "mail.refusal.memberDayCap",

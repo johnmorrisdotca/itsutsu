@@ -9,7 +9,12 @@ import { refusalText } from "@/lib/api/refusalText";
 import { readyMark, useHydrated } from "@/lib/ui/hydrated";
 
 /** The one thing a new member is asked: the name other players will see. */
-export function NameForm({ initial, next }: { initial: string; next: string | null }) {
+export function NameForm({ initial, next, beforeSave, onSavingChange }: {
+  initial: string;
+  next: string | null;
+  beforeSave?: () => Promise<boolean>;
+  onSavingChange?: (saving: boolean) => void;
+}) {
   const say = usePageTranslations();
   const router = useRouter();
   const [name, setName] = useState(initial);
@@ -20,21 +25,32 @@ export function NameForm({ initial, next }: { initial: string; next: string | nu
   async function submit(event: FormEvent) {
     event.preventDefault();
     setBusy(true);
+    onSavingChange?.(true);
     setError(null);
-    const response = await fetch("/api/me", {
-      method: "PATCH",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ name }),
-    });
-    setBusy(false);
-    if (!response.ok) {
-      const payload = (await response.json().catch(() => null)) as { error?: string } | null;
-      setError(refusalText(payload, say, "mine.nameFailed"));
-      return;
+    try {
+      if (beforeSave && !(await beforeSave())) {
+        setError(say("mine.mailSaveFailed"));
+        return;
+      }
+      const response = await fetch("/api/me", {
+        method: "PATCH",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ name }),
+      });
+      if (!response.ok) {
+        const payload = (await response.json().catch(() => null)) as { error?: string } | null;
+        setError(refusalText(payload, say, "mine.nameFailed"));
+        return;
+      }
+      setSaved(true);
+      router.refresh();
+      if (next !== null) router.push(next);
+    } catch {
+      setError(say("mine.nameFailed"));
+    } finally {
+      setBusy(false);
+      onSavingChange?.(false);
     }
-    setSaved(true);
-    router.refresh();
-    if (next !== null) router.push(next);
   }
 
   return (

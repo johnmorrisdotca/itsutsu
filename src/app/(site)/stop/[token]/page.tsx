@@ -5,18 +5,14 @@ import { Page } from "@/components/layout/Page";
 import { SiteHeader } from "@/components/layout/SiteHeader";
 import { BUTTON_BASE, BUTTON_QUIET, BUTTON_STRONG } from "@/components/ui/ui.constants";
 import { currentTranslations, translationsForAccount } from "@/lib/i18n/currentLocale";
-import type { PhraseKey } from "@/lib/i18n/i18n.constants";
 import { SITE_NAME } from "@/lib/i18n/siteName";
 import { CONTACT_ADDRESS } from "@/lib/mail/mail.constants";
-import { STOP_API_PATH, verifyStopToken, type StopKind } from "@/lib/mail/mailStop";
+import { MAIL_KINDS, STOP_API_PATH, verifyStopToken } from "@/lib/mail/mailStop";
 import { stopStateOf } from "@/lib/mail/mailStopWrite";
 
 export async function generateMetadata() {
   return { title: titleWithKanji(await currentTranslations(), "auth.stop.title", "配信停止"), robots: { index: false } };
 }
-
-/** What each kind of email is called in a sentence, as a phrase: the reader's language says it, not the mail module. */
-const KIND_WORDS: Readonly<Record<StopKind, PhraseKey>> = { "your-turn": "auth.stop.wordsYourTurn", "game-over": "auth.stop.wordsGameOver" };
 
 /**
  * WHERE AN EMAIL'S "HOW TO STOP GETTING IT" LEADS. No sign-in: the token in
@@ -40,7 +36,7 @@ export default async function StopPage({ params, searchParams }: PageProps<"/sto
   // The language of the email that led here: the member's own, which the token names. Nobody is signed in, so
   // without one the page answers as any page does (a language just chosen, the browser's own).
   const say = state === null ? await currentTranslations() : await translationsForAccount(state.language);
-  const words = stop === null ? "" : say(KIND_WORDS[stop.mail]);
+  const words = stop === null ? "" : say(MAIL_KINDS[stop.mail].words);
   const said = stop === null || typeof done !== "string" ? null : doneWords(done, words, say);
 
   return (

@@ -336,12 +336,9 @@
     }
   },
   "privacy.email.paraA": {
-    "of": "4e3a93732452",
-    "back": "The site itself sends email only when something asks for it: an invitation a member sends to a friend, and notes about your own games (a game that has finished, or your move) while the site has game emails switched on, of the kinds you choose on your page. Every one says how to stop getting it, without signing in. When you ask for an invite or report a problem, any answer comes from a person, to the address you gave. Your address is never sold or given out.",
-    "review": {
-      "by": "agent",
-      "on": "2026-12-15"
-    }
+    "of": "62bc279c283f",
+    "back": "If you join by invitation, we can send one welcome email. We can also email you about game offers. For these emails we use the same switch and choices as for game notices. The site itself sends email only when something asks for it: an invitation a member sends to a friend, and notes about your own games (a game that has finished, or your move) while the site has game emails switched on, of the kinds you choose on your page. Every one says how to stop getting it, without signing in. When you ask for an invite or report a problem, any answer comes from a person, to the address you gave. Your address is never sold or given out.",
+    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
   },
   "privacy.children.h": {
     "of": "705e7dfca015",

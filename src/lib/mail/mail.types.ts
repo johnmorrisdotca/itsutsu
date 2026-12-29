@@ -1,7 +1,7 @@
 import type { GameResultFacts } from "@/lib/history/gameResult.types";
 import type { Locale } from "@/lib/i18n/i18n.types";
 
-import type { StopKind } from "./mailStop";
+import type { MailKindsWanted, StopKind } from "./mailStop";
 
 /** One email, as the site means to send it. Plain text only: nothing a person typed is ever put into HTML. */
 export type OutgoingMail = {
@@ -29,6 +29,7 @@ export type MailTransport = (mail: OutgoingMail) => Promise<TransportResult>;
 
 /** A cap that stopped a send. */
 export type CapRefusal =
+  | "too-soon"
   | "member-day-cap"
   | "site-day-cap"
   | "site-month-cap"
@@ -54,17 +55,30 @@ export type MailRefusal =
   | "to-a-child";
 
 /**
- * SOMETHING THAT HAPPENED IN A GAME, worth telling one member about.
- *
- * Every kind names the member it is FOR. It used to be otherwise: an `invite`
- * kind carried a game and a seat and no member at all, so it could not address
- * anybody — a shape that reads as a working notice and is not one. Nothing
- * built it, and rather than leave it there to be filled in wrongly it is gone;
- * a notice about an invitation will arrive here carrying a member, like these.
+ * Each notice names its recipient. An offer goes to the person asked,
+ * whose seat is still empty until they accept.
  */
 export type NoticeEvent =
   | { kind: "your-turn"; gameId: string; stone: "black" | "white"; memberId: string }
-  | { kind: "game-over"; gameId: string; winner: "black" | "white" | null; stone: "black" | "white"; memberId: string };
+  | { kind: "game-over"; gameId: string; winner: "black" | "white" | null; stone: "black" | "white"; memberId: string }
+  | {
+      kind: "offer";
+      memberId: string;
+      gameId: string;
+      stone: "black" | "white";
+      variant: string;
+      opponent: string;
+      rematch: boolean;
+      matchSize?: number;
+      forkId?: string;
+      forkMove?: number;
+    }
+  | {
+      kind: "welcome";
+      memberId: string;
+      choices: MailKindsWanted;
+      waiting: { id: string; variant: string }[];
+    };
 
 /**
  * WHAT A GAME-OVER EMAIL SAYS ABOUT THE GAME, read once for the game and
@@ -116,6 +130,8 @@ export type MailLimit = {
   key: string;
   cap: number;
   refusal: CapRefusal;
+  /** A rolling interval across midnight. Zero records a send without holding it back. */
+  quietMinutes?: number;
 };
 
 /**
@@ -131,7 +147,7 @@ export type SendOutcome = { sent: true; id: string | null } | { sent: false; ref
 
 /** The member whose own action this email is. Every send is somebody's; there is no system sender. */
 export type MailSender =
-  | { memberId: string }
+  | { memberId: string; notice?: StopKind }
   /**
    * A visitor with no account asking for an invitation. Counted under caps of
    * its own before the site's, so strangers can never spend the site's day:

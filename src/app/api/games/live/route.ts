@@ -3,7 +3,8 @@ import { isPieceColour } from "@/lib/pieces/pieceColours";
 import { setSeatColour } from "@/lib/history/seatColour";
 import { prisma } from "@/lib/prisma";
 import { RATE_LIMITS, overLimit } from "@/lib/api/rateLimit";
-import { currentMemberId } from "@/lib/auth/currentSession";
+import { currentMemberRow } from "@/lib/auth/currentSession";
+import { sendNotice } from "@/lib/mail/sendNotice";
 import { playBotTurns } from "@/lib/bots/botPlay";
 import { activeLimitRefusal, memberOverActiveLimit } from "@/lib/history/activeGames";
 import { freeGameId } from "@/lib/history/gameId";
@@ -184,6 +185,8 @@ export async function POST(request: Request) {
      * A challenge reaches the inbox of the person asked — one line for a match,
      * which is one question however many boards it makes. See `inbox.ts`.
      */
+    const account = await currentMemberRow();
+    const caller = account?.id ?? null;
     if ("offeredToMemberId" in against.offer && against.offeredSeat !== null) {
       const askerName = against.offeredSeat === STONES.black ? played.whiteName : played.blackName;
       await recordInbox([
@@ -197,9 +200,23 @@ export async function POST(request: Request) {
           detail: made.length > 1 ? `match:${made.length}` : "",
         },
       ]);
+      // A seat name can come from the request. Identify the sender by their account.
+      if (account !== null) {
+        await sendNotice({
+          kind: "offer",
+          memberId: against.offer.offeredToMemberId,
+          gameId: created.id,
+          stone: against.offeredSeat,
+          opponent: account.name,
+          variant: played.variant,
+          rematch: asked.data.rematch !== undefined,
+          matchSize: made.length,
+          forkId: played.from?.id,
+          forkMove: played.from?.moves,
+        }).catch((error) => console.error("[mail] could not send the game offer", error));
+      }
     }
 
-    const caller = await currentMemberId();
     /*
      * THE COLOUR THE ASKER CHOSE FOR THEIR PIECES on the set-up screen, laid on
      * their own seat of every game just made — never the other player's, who

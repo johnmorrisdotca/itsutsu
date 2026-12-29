@@ -53,6 +53,23 @@ describe.runIf(RUN)("the send counter on a real database", () => {
     expect(await countOf(last.key)).toBe(2);
   });
 
+  it("reserves a rolling interval once, even for two simultaneous offers", async () => {
+    const recent: MailLimit = { ...limit("recent", 1), refusal: "too-soon", quietMinutes: 60 };
+    const answers = await Promise.all([prismaMailCounter.reserve([recent]), prismaMailCounter.reserve([recent])]);
+    expect(answers.filter((answer) => answer === null)).toHaveLength(1);
+    expect(answers.filter((answer) => answer === "too-soon")).toHaveLength(1);
+    await prisma.emailSendCount.update({ where: { key: recent.key }, data: { updatedAt: new Date(Date.now() - 61 * 60_000) } });
+    expect(await prismaMailCounter.reserve([recent])).toBeNull();
+  });
+
+  it("leaves the last email alone if another limit refuses the send", async () => {
+    const recent: MailLimit = { ...limit("refused", 1), refusal: "too-soon", quietMinutes: 0 };
+    const full = limit("full", 1);
+    expect(await prismaMailCounter.reserve([full])).toBeNull();
+    expect(await prismaMailCounter.reserve([recent, full])).toBe("site-day-cap");
+    expect(await countOf(recent.key)).toBeUndefined();
+  });
+
   it("lets exactly the cap through when many arrive at once", async () => {
     const crowd = limit("crowd", 10);
     const answers = await Promise.all(Array.from({ length: 25 }, () => prismaMailCounter.reserve([crowd])));

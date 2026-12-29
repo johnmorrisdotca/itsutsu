@@ -8,6 +8,24 @@
       "subject": "It is your turn on {site}",
       "body": "Somebody has moved, and the board is waiting for you."
     },
+    "offer": {
+      "subject": "You have a game offer on {site}",
+      "body": "{opponent} invites you to play {game}.",
+      "rematch": "{opponent} invites you to a rematch at {game}.",
+      "start": "This game starts from the opening position of an earlier game.",
+      "fork": "This game starts from the position after move {move} of an earlier game.",
+      "answer": "Open the board to see the position and accept or decline. You can decline without penalty."
+    },
+    "welcome": {
+      "subject": "Welcome to {site}",
+      "intro": "{site} is a place to play turn-based board games with friends at your own pace.",
+      "empty": "No games are waiting for you yet. Find your games here.",
+      "waiting": "These games are waiting for you.",
+      "none": "You chose to receive only this welcome email.",
+      "choices": "You chose to receive {words}.",
+      "settings": "You can change your email choices in Settings.",
+      "reply": "Questions? Reply to this email or write to {address}."
+    },
     "over": {
       "subject": "Your game on {site} has finished",
       "draw": "Your game has ended in a draw.",
@@ -44,6 +62,7 @@
       "aFriend": "A friend"
     },
     "refusal": {
+      "tooSoon": "This email was held back because you received one recently.",
       "notProduction": "Email is not switched on here, so nothing was sent.",
       "noKey": "Email is not switched on here yet, so nothing was sent.",
       "memberDayCap": "You have sent as many emails as one person may in a day ({limit}), so this one was not sent. Try again tomorrow.",
