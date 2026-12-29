@@ -57,11 +57,11 @@ function reviewLabel(review: CopyReview | undefined, ask: string | undefined): s
 }
 
 /** The screens' tables, each with a name for the sheet. A table made only of lines is read as it stands. */
-const TABLES: readonly (readonly [string, unknown])[] = [
+const TABLES: readonly (readonly [string, unknown, (readonly string[])?])[] = [
   ["level names", PUZZLE_LEVEL_DISPLAY_JA],
   ["clocks", PUZZLE_CLOCK_DISPLAY_JA],
   ["level blurbs", PUZZLE_LEVEL_BLURBS_JA],
-  ["card sizes", CARD_SIZE_WORDS_JA],
+  ["card sizes", CARD_SIZE_WORDS_JA, ["meikyuu.word{81}", "meikyuu.word{82}"]],
   ["Jirai levels", JIRAI_LEVEL_BLURBS_JA],
   ["Jirai neighbours", JIRAI_GRID_DISPLAY_JA],
   ["Jirai screen", JIRAI_COPY_JA],
@@ -89,10 +89,16 @@ const TABLES: readonly (readonly [string, unknown])[] = [
 function rows(): Row[] {
   const out: Row[] = [];
   for (const [kind, copy] of Object.entries(PUZZLE_COPY_JA)) {
-    for (const { path, line } of overlayLines(copy)) out.push({ where: `puzzle ${kind}: ${path}`, line, review: copy.review, ask: copy.ask });
+    for (const { path, line } of overlayLines(copy)) {
+      const unread = copy.unread?.includes(path);
+      out.push({ where: `puzzle ${kind}: ${path}`, line, review: unread ? undefined : copy.review, ask: unread === false ? undefined : copy.ask });
+    }
   }
-  for (const [name, table] of TABLES) {
-    for (const { path, line } of overlayLines(table)) out.push({ where: `${name}: ${path}`, line, review: AGENT_READ_2026_10_06 });
+  for (const [name, table, unread] of TABLES) {
+    for (const { path, line } of overlayLines(table)) {
+      const pending = unread?.includes(path);
+      out.push({ where: `${name}: ${path}`, line, review: pending ? undefined : AGENT_READ_2026_10_06, ask: pending ? "Please read the two new Meikyuu set names." : undefined });
+    }
   }
   /* Tobiishi's front-door line is built from the package's word for each length. */
   out.push({

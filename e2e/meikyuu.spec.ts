@@ -84,12 +84,15 @@ test.describe("the Meikyuu levels", () => {
         await expect(page.getByTestId("meikyuu-preview-maze").locator(".mk-arrow").first()).toBeVisible();
         await page.getByTestId("puzzle-solve").click();
         await expect(page).toHaveURL(`${AT}/play?size=${name}&level=easy&seed=1`);
+        await ready(page, "puzzle-play");
         const board = page.getByTestId("meikyuu-arrows");
         const status = page.getByTestId("meikyuu-arrow-status");
         const { game } = arrowPuzzle(level.code)!;
         if (name === "mixed") {
           await expect(status).toHaveAttribute("data-unlocked", "false");
-          await board.locator('[data-locked="true"]').first().press("Enter");
+          const locked = board.locator('[data-locked="true"]').first();
+          await expect(locked).toHaveAttribute("role", "button");
+          await locked.press("Enter");
           await expect(status).toHaveAttribute("data-hearts", "3");
           await page.getByTestId("meikyuu-unlock").click();
           const placed = await placedMaze(page);
@@ -97,13 +100,26 @@ test.describe("the Meikyuu levels", () => {
           await expect(status).toHaveAttribute("data-unlocked", "true");
           await expect(page.getByTestId("puzzle-play")).toHaveAttribute("data-solved", "false");
         }
-        for (const id of clearArrows(unlockArrows(game)).taken) {
-          await board.locator(`[data-id="${id}"]`).press("Enter");
+        for (const [at, id] of clearArrows(unlockArrows(game)).taken.entries()) {
+          const arrow = board.locator(`[data-id="${id}"][data-locked="false"]`);
+          await expect(arrow).toHaveAttribute("role", "button");
+          await arrow.press("Enter");
+          await expect(status).toHaveAttribute("data-left", String(game.present.length - at - 1));
         }
         await expect(page.getByTestId("puzzle-done")).toContainText("Solved");
         await page.getByTestId("puzzle-all-levels").click();
+        await ready(page, "puzzle-set-up");
         await page.locator('[data-testid="meikyuu-level"][data-level="1"]').click();
         await expect(page.getByTestId("meikyuu-preview")).toHaveAttribute("data-state", "solved");
+        const preview = page.getByTestId("meikyuu-preview-maze");
+        await expect(preview.locator(".mk-arrow").first()).toBeVisible();
+        if (name === "mixed") await expect(preview.locator('[data-locked="true"]').first()).toBeVisible();
+        if (name === "arrows") {
+          await page.getByTestId("puzzle-solve").click();
+          await ready(page, "puzzle-play");
+          await expect(page.getByTestId("meikyuu-solved-view")).toBeVisible();
+          await expect(page.getByTestId("puzzle-play").locator(".mk-arrow").first()).toBeVisible();
+        }
       } finally {
         await context.close();
         await removeMember(email);

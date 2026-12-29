@@ -61,17 +61,19 @@ describe("Meikyuu's arrow and mixed levels", () => {
   it("keeps the removal order and hearts, and refuses a blocked or repeated removal", () => {
     const code = MEIKYUU_ARROW_LEVELS.find(({ code }) => {
       const { game } = arrowPuzzle(code)!;
-      return game.present.some((_, id) => !isFree(game, id));
+      return game.present.some((_, id) => !isFree(game, id)) && game.present.filter((_, id) => isFree(game, id)).length >= 2;
     })!.code;
     const { game } = arrowPuzzle(code)!;
     const blocked = game.present.findIndex((_, id) => !isFree(game, id));
     const free = game.present.findIndex((_, id) => isFree(game, id));
+    const higher = game.present.findIndex((_, id) => id > free && isFree(game, id));
     const hit = tapArrow(game, blocked);
     expect(hit.result).toBe("blocked");
-    const next = tapArrow(hit.game, free).game;
+    const next = tapArrow(tapArrow(hit.game, higher).game, free).game;
     const run = arrowProgress(next, "");
     expect(progressFits("meikyuu", MEIKYUU_ARROW_SIZE, run)).toBe(true);
     expect(restoreArrows(code, run)?.game).toEqual(next);
+    expect(restoreArrows(code, run)?.game.taken).toEqual([higher, free]);
     expect(restoreArrows(code, `!${blocked.toString(36)}!3`)).toBeNull();
     expect(restoreArrows(code, `!${free.toString(36)}.${free.toString(36)}!3`)).toBeNull();
     expect(progressFits("meikyuu", MEIKYUU_ARROW_SIZE, run + "!3")).toBe(false);
@@ -84,6 +86,7 @@ describe("Meikyuu's arrow and mixed levels", () => {
     expect(restoreArrows(puzzle.givens, `!${locked.toString(36)}!3`)).toBeNull();
     const partial = `${way!.slice(0, -1)}!!3`;
     expect(restoreArrows(puzzle.givens, partial)?.game.unlocked).toBe(false);
+    expect(restoreArrows(puzzle.givens, `${way!.slice(0, 1)}~zzzz!!3`)).toBeNull();
     expect(restoreArrows(puzzle.givens, `${way}!!3`)?.game.unlocked).toBe(true);
     expect(checkSolution("meikyuu", puzzle.size, puzzle.givens, `${way!.slice(0, -1)}!${ids}`, puzzle.level).ok).toBe(false);
     expect(checkSolution("meikyuu", puzzle.size, puzzle.givens, `${way}~1!${ids}`, puzzle.level).ok).toBe(false);

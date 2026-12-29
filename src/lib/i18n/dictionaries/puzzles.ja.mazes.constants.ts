@@ -131,8 +131,8 @@ export const PUZZLE_COPY_JA_MAZES = {
         `Fixed levels: ${thousands(MEIKYUU_LEVELS_TOTAL)} of them, the same for everybody: ${MEIKYUU_LEVELS_A_SIZE} in each of four sizes, ${MEIKYUU_LEVELS_A_SIZE} in each of six tall ones, and ${MEIKYUU_COLOSSAL_LEVELS_A_SIZE} in each of two colossal ones, and ${MEIKYUU_SOLID_LEVELS_A_SIZE} in each of five sizes of eighteen solids, plus 300 arrow levels and 100 mixed levels, each set ordered from easy to hard so that no level is easier than the one before. A level has no hint and no clock to run out, so a time on it is one anybody can be compared with.`,
       ],
       [
-        "時計は最初の1本で動き出し、鍵をすべて拾って線がゴールに届いた瞬間に、そのレベルは完成です。",
-        "The clock starts with your first stroke, and the level is solved the moment the line reaches the goal, with every key picked up.",
+        "最初に線を引くか、矢印をタップすると、時計が動き出します。迷路だけのレベルでは、鍵をすべて拾って線がゴールに届くとクリアです。",
+        "The clock starts with your first stroke or arrow tap. In a maze on its own, you win when your line reaches the goal with every key picked up.",
       ],
       ["矢印の300問では、進む先に何もない矢印をタップします。ほかの矢印にぶつかると、3つあるハートが1つ減ります。混合の100問では、迷路のゴールに着くと灰色の矢印のロックが外れます。矢印を全部消せばクリアです。", "In 300 arrow levels, tap arrows with a clear way out. A blocked arrow costs one of your three hearts. In 100 mixed levels, reach the maze goal to unlock the grey arrows. Clear every arrow to win."],
     ],
@@ -142,6 +142,7 @@ export const PUZZLE_COPY_JA_MAZES = {
     ],
     review: AGENT_READ,
     ask: "Please read the new arrow and mixed level wording in the tagline and rules.",
+    unread: ["tagline", "rules[7]", "rules[8]", "rules[9]"],
   },
   tobiishi: {
     tagline: [

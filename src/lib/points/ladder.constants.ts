@@ -157,6 +157,7 @@ export const PUZZLE_PRICING: Record<PuzzleKind, Pricing> = {
     how: "ranked",
     rungs: {
       1: 55, 2: 95, 3: 120, 4: 150, 5: 160, 609: 50, 812: 60, 1015: 70, 1218: 80, 1624: 90, 2030: 100, 6496: 110,
+      81: 145, 82: 145,
       7001: 65, 7002: 90, 7003: 105, 7004: 115, 7005: 140,
       7011: 65, 7012: 85, 7013: 105, 7014: 115, 7015: 140,
       7021: 60, 7022: 90, 7023: 105, 7024: 115, 7025: 140,
@@ -197,6 +198,7 @@ export const SIZE_SERIES: Partial<Record<PuzzleKind, readonly (readonly number[]
   meikyuu: [
     [1, 2, 3, 4, 5],
     [609, 812, 1015, 1218, 1624, 2030, 6496],
+    [81], [82],
     // A solid's five sizes (small to colossal), each solid a series of its own.
     [7001, 7002, 7003, 7004, 7005],
     [7011, 7012, 7013, 7014, 7015],

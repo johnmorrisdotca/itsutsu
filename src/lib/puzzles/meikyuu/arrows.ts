@@ -1,8 +1,8 @@
-import { ARROW_HEARTS, clearArrows, makeArrows, newArrowGame, parseArrowRecipe, parseMixedRecipe, tapArrow, unlockArrows, type ArrowGame } from "@johnmorrisdotca/meikyuu";
+import { ARROW_HEARTS, clearArrows, decodeRun, makeArrows, newArrowGame, parseArrowRecipe, parseMixedRecipe, stoneRulesOf, tapArrow, unlockArrows, type ArrowGame } from "@johnmorrisdotca/meikyuu";
 
 import { arrowRunFits } from "./arrowRun";
 import { wayOfRun } from "./steps";
-import { decodeWay, encodeWay, mazeOf } from "./way";
+import { encodeWay, mazeOf } from "./way";
 
 export function arrowPuzzle(code: string) {
   const mixed = parseMixedRecipe(code);
@@ -37,9 +37,9 @@ export function restoreArrows(code: string, progress: string) {
   if (puzzle.mazeCode !== null) {
     const maze = mazeOf(puzzle.mazeCode);
     if (maze === null) return null;
-    const cells = decodeWay(maze, wayOfRun(run!));
-    if (cells === null) return null;
-    if (cells.at(-1) === maze.goal) game = unlockArrows(game);
+    const mazeGame = decodeRun(maze, run!, stoneRulesOf(true, maze.grid.cells));
+    if (mazeGame === null) return null;
+    if (mazeGame.solved) game = unlockArrows(game);
   }
   for (const part of ids === "" ? [] : ids!.split(".")) {
     const id = parseInt(part, 36);

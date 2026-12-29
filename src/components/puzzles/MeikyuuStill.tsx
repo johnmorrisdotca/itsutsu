@@ -74,8 +74,7 @@ function FlatStill({
       const arrows = arrowPuzzle(code);
       if (arrows !== null) {
         const { game } = arrows;
-        const present = solved ? game.present.map(() => false) : game.present;
-        setDrawn({ code, svg: draw.drawArrows(game.board, { board: MEIKYUU_LOOK, present, unlocked: solved || game.unlocked, standalone: true, label, language: packageLanguage(locale) }) });
+        setDrawn({ code, svg: draw.drawArrows(game.board, { board: MEIKYUU_LOOK, present: game.present, unlocked: game.unlocked, standalone: true, label, language: packageLanguage(locale) }) });
         return;
       }
       const recipe = rules.parseRecipe(code);

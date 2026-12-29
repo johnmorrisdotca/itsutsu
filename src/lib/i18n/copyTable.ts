@@ -136,9 +136,9 @@ export function overlayLines(ja: unknown, path = ""): OverlayLine[] {
   }
   if (Array.isArray(ja)) return ja.flatMap((item, at) => overlayLines(item, `${path}[${at}]`));
   if (typeof ja === "object" && ja !== null) {
-    // `review` and `ask` are about the lines, not lines.
+    // The review fields describe the lines.
     return Object.entries(ja)
-      .filter(([key]) => key !== "review" && key !== "ask")
+      .filter(([key]) => key !== "review" && key !== "ask" && key !== "unread")
       .flatMap(([key, value]) => overlayLines(value, path === "" ? key : `${path}.${key}`));
   }
   return [];

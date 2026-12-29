@@ -259,6 +259,7 @@ describe("the ladder in SQL", () => {
     const text = query.sql + JSON.stringify(query.values);
     expect(query.sql).toContain("('numberPlace', 9, 'medium', 110,");
     expect(query.sql).toContain(`('meikyuu', 1, 'easy', ${price("meikyuu", 1, "easy")},`);
+    for (const size of [81, 82]) expect(query.sql).toContain(`('meikyuu', ${size}, 'easy', 155,`);
     expect(query.sql).not.toContain("gomoji");
     expect(text).toContain("numberPlace");
   });
