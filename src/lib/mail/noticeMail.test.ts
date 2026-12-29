@@ -143,7 +143,7 @@ describe("the welcome", () => {
   });
 
   it("says when there are no games or further emails", () => {
-    const event = { kind: "welcome", memberId: "m", choices: { ...choices, offer: false }, waiting: [] } as const;
+    const event = { kind: "welcome" as const, memberId: "m", choices: { ...choices, offer: false }, waiting: [] };
     const { text } = noticeMail(event, "a@example.test", null, STOP);
     expect(text).toContain("No games are waiting");
     expect(text).toContain("only this welcome email");
