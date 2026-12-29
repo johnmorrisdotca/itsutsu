@@ -7,7 +7,7 @@ import { SITE_NAME } from "@/lib/i18n/siteName";
 import { ABOUT_CHAPTERS, type AboutChapter } from "./about.chapters";
 
 import { botsSection } from "./about.bots";
-import { catalogueSection } from "./about.games";
+import { catalogueSection, numbersSection } from "./about.games";
 import { goSection } from "./about.go";
 import { chartsSection } from "./about.charts";
 import { engineSection } from "./about.engine";
@@ -105,7 +105,7 @@ export function aboutSections(say: Say): AboutSection[] {
     // What is actually here, straight after why it exists: the reader has just
     // been told what the site is for and the next question is what is in it.
     if (section.id === "where") {
-      out.push(howItWorksSection(say), betaSection(say), boardSection(say), replaySection(say), pictureSection(say), peopleSection(say), catalogueSection(say), chartsSection(say));
+      out.push(howItWorksSection(say), betaSection(say), boardSection(say), replaySection(say), pictureSection(say), peopleSection(say), catalogueSection(say), numbersSection(say), chartsSection(say));
     }
     if (section.id === "stones") out.push(openingsSection(say), connectFourSection(say));
     // Go follows the heritage: it is the board and the stones every game here is drawn on.

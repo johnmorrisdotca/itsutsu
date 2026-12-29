@@ -11,6 +11,10 @@ import { RULE_VARIANT_LIST } from "@/lib/gomoku/gomoku.constants";
 import { ABOUT_TABS } from "./about.chapters";
 
 import { aboutSections } from "./about.constants";
+import { NUMBER_ARTICLES, catalogueCounts } from "./about.games";
+import { EVERY_GAME_KEY } from "@/lib/catalogue/gameKeys";
+import { isSettingKind } from "@/lib/catalogue/gameSettings";
+import { PUZZLE_KIND_LIST } from "@/lib/puzzles/puzzles.constants";
 import { SITE_PAGES } from "./about.pages";
 import { SHOTS } from "./about.shots";
 import { wouldBeOpen } from "@/proxy";
@@ -91,8 +95,21 @@ describe("the About page's figures", () => {
     const text = aboutSources()
       .map(({ text: source }) => source)
       .join("\n");
-    expect(text, "the About page no longer reads the catalogue's own length").toContain("RULE_VARIANT_LIST.length");
+    expect(text, "the About page no longer reads the catalogue's own length").toContain("EVERY_GAME_KEY.length");
     expect(text, "the About page no longer reads the families' own length").toContain("GAME_FAMILIES.length");
+  });
+
+  it("counts each puzzle once, including a puzzle with several language settings", () => {
+    const puzzles = PUZZLE_KIND_LIST.filter((kind) => !isSettingKind(kind)).length;
+    expect(catalogueCounts(translatorFor("en"))).toEqual({
+      games: String(EVERY_GAME_KEY.length - puzzles),
+      puzzles: `${puzzles} puzzles`,
+    });
+  });
+
+  it("has one article for every puzzle on the Numbers shelf", () => {
+    const numbers = GAME_FAMILIES.find((family) => family.key === "numbers")!;
+    expect(Object.keys(NUMBER_ARTICLES).sort()).toEqual([...numbers.games].sort());
   });
 
   it("has something to say about every family, so a new family is not left off it", () => {

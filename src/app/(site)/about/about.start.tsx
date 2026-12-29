@@ -12,6 +12,7 @@ import { BOT_TIER_LIST } from "@/lib/gomoku/opponent.constants";
 
 import { ABOUT_CHAPTERS } from "./about.chapters";
 import type { AboutSection } from "./about.constants";
+import { catalogueCounts } from "./about.games";
 import { MailTo, rich } from "./about.links";
 import { SITE_PAGES } from "./about.pages";
 
@@ -32,7 +33,7 @@ const aGame = (say: Say) => (
       {
         title: say("about.how.choose"),
         kanji: "選ぶ",
-        body: say("about.how.chooseBody", { games: String(RULE_VARIANT_LIST.length), families: String(GAME_FAMILIES.length) }),
+        body: say("about.how.chooseBody", { ...catalogueCounts(say), families: say.number(GAME_FAMILIES.length) }),
       },
       { title: say("about.how.setUp"), kanji: "設定", body: say("about.how.setUpBody") },
       { title: say("about.how.seat"), kanji: "着席", body: say("about.how.seatBody", { bots: String(BOT_TIER_LIST.length) }) },
@@ -71,7 +72,7 @@ const theTerms = (say: Say) => (
       [say("about.how.stage"), say("about.how.stageBody")],
       [say("about.how.price"), say("about.how.priceBody")],
       [say("about.how.gettingIn"), say("about.how.gettingInBody")],
-      [say("about.how.games"), say("about.how.gamesBody", { games: String(RULE_VARIANT_LIST.length) })],
+      [say("about.how.games"), say("about.how.gamesBody", catalogueCounts(say))],
       [say("about.how.open"), say("about.how.openBody", { limit: String(ACTIVE_GAME_LIMIT) })],
       [say("about.how.botsRow"), say("about.how.botsRowBody", { bots: String(BOT_TIER_LIST.length) })],
     ]}

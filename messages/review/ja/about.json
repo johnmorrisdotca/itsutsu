@@ -1657,12 +1657,9 @@
     }
   },
   "about.catalogue.a": {
-    "of": "c06c3f6172e1",
-    "back": "There are {games} games here, divided into {families} families, and these numbers are not written into this sentence; they are counted from the catalogue every time the page is drawn. A page that tells how big a site is must not be able to be wrong about it. A game here means a set of rules with its own page, with its rules, its records, its standings and a board. Counting the kinds of board each is played on, there are {setups} different games you can sit down to, and for {choice} of them you can choose the size of the board before you start.",
-    "review": {
-      "by": "agent",
-      "on": "2026-10-06"
-    }
+    "of": "4ab1d371f3a9",
+    "back": "There are {games} kinds of games and {puzzles} here, divided into {families} groups. For board games that work the same way, there are {setups} combinations of game and board size. You can choose the board size in {choice} kinds of games.",
+    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
   },
   "about.catalogue.b": {
     "of": "a4cbfa0b1db5",
@@ -1680,38 +1677,10 @@
       "on": "2026-10-06"
     }
   },
-  "about.catalogue.d.other": {
-    "of": "a356458981df",
-    "back": "Of the families, {groups} are not board games at all. {families} contain {count} kinds of puzzle for one person: {puzzles}. Each is made in your own browser from a number, has exactly one answer, and is timed from the first entry. The site checks a finished grid and gives the member experience points for it, and a puzzle costs the server nothing.",
-    "review": {
-      "by": "agent",
-      "on": "2026-10-06"
-    }
-  },
-  "about.catalogue.d.one": {
-    "of": "a356458981df",
-    "back": "Of the families, {groups} are not board games at all. {families} contain {count} kind of puzzle for one person: {puzzles}. Each is made in your own browser from a number, has exactly one answer, and is timed from the first entry. The site checks a finished grid and gives the member experience points for it, and a puzzle costs the server nothing.",
-    "review": {
-      "by": "agent",
-      "on": "2026-10-06"
-    },
-    "unused": "系統のうち{groups}は、盤上のゲームではまったくなく、{families}は、1人で遊ぶ{count}種類のパズルを収めています。<puzzles></puzzles>。どれもお使いのブラウザの中で、ひとつの数から作られ、答えはちょうどひとつで、最初の入力から時間が計られます。サイトは、完成した盤面を確認して会員に経験値を与え、パズルのために、サーバーには何の費用もかかりません。"
-  },
-  "about.catalogue.puzzle": {
-    "of": "da80c6927bbb",
-    "back": "{game} (our version of {inspired}, at {sizes})",
-    "review": {
-      "by": "agent",
-      "on": "2026-10-06"
-    }
-  },
-  "about.catalogue.sizesRange": {
-    "of": "91d30f184d33",
-    "back": "{from}×{from} up to {to}×{to}",
-    "review": {
-      "by": "agent",
-      "on": "2026-10-06"
-    }
+  "about.catalogue.d": {
+    "of": "ae344d439199",
+    "back": "Puzzles to solve alone are in {families}.",
+    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
   },
   "about.catalogue.e": {
     "of": "61b2d071dafd",
@@ -1720,6 +1689,46 @@
       "by": "agent",
       "on": "2026-10-06"
     }
+  },
+  "about.numbers.numberPlace": {
+    "of": "20e29408da9b",
+    "back": "Nikoli introduced Number Place, devised by Howard Garns, in Japan as Sudoku. Put every number in once in each vertical line, horizontal line and block. First find a block with only one space and try putting in the missing number.",
+    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+  },
+  "about.numbers.jigsaw": {
+    "of": "05ca64278dab",
+    "back": "This is a relative of Sudoku also called Nonomino. The blocks have various shapes. Follow the thick lines to check one block. Choose a missing number and look at the vertical and horizontal lines to rule out cells where it cannot go.",
+    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+  },
+  "about.numbers.diagonal": {
+    "of": "34f0bc2e3294",
+    "back": "Newspapers abroad publish this puzzle as Sudoku X. Just as in vertical and horizontal lines, put each number once on each of the two diagonals. Start by looking for the places for the missing numbers on the diagonal with more numbers.",
+    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+  },
+  "about.numbers.sumCages": {
+    "of": "cf28e525e422",
+    "back": "The British newspaper The Times introduced a puzzle popular in Japan as Sum Number Place under the name Killer Sudoku. Adding the numbers in the cells enclosed by dotted lines gives the number in the corner. If two cells total three, one and two go in them. Look at the horizontal lines and think about which goes where.",
+    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+  },
+  "about.numbers.moreOrLess": {
+    "of": "c84949ddf433",
+    "back": "This is Tamaki Seimiya’s puzzle, published by Nikoli. Put every number once in each vertical and horizontal line. Look for a string of inequality signs and follow them from the pointed side to the open side. The numbers grow larger with each step.",
+    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+  },
+  "about.numbers.towers": {
+    "of": "3a9083d63f5a",
+    "back": "This puzzle was born in Japan and appeared in the first World Puzzle Championship. The numbers outside the board tell you how many buildings you see from there. First look next to a one. The tallest building stands here because all the others are hidden.",
+    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+  },
+  "about.numbers.meikyuu": {
+    "of": "5f7f3d4aebe9",
+    "back": "This is a maze people have long played by drawing a path on paper with a pencil. Press the start and draw a line with your finger or mouse to the first fork. If you reach a dead end, follow the line back to the fork and try a different path.",
+    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+  },
+  "about.numbers.tobiishi": {
+    "of": "6d9b1c76e5aa",
+    "back": "This is traditional peg solitaire. Leave the last piece in the hole marked with a dotted ring. Find two pieces in a line with an empty hole beyond them. Press the nearer piece, then the empty hole. Remove the piece you jumped over from the board.",
+    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
   },
   "about.charts.title": {
     "of": "9c41639713c4",
@@ -1906,12 +1915,9 @@
     }
   },
   "about.charts.wonCaption": {
-    "of": "cc2b2632da7b",
-    "back": "How the {games} games are won, read from the rules of each game when this page is drawn.",
-    "review": {
-      "by": "agent",
-      "on": "2026-10-06"
-    }
+    "of": "a09726673641",
+    "back": "We have put together what you need to do to win in the {games} kinds of games that work the same way, according to their rules.",
+    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
   },
   "about.charts.fromLabel": {
     "of": "2cd45aa0a38c",
@@ -2539,12 +2545,9 @@
     }
   },
   "about.sites.caption": {
-    "of": "39a65c426f51",
-    "back": "From each site's own pages and long memory. Exact limits and prices change, so ask each site for the precise details. {site} has {games} games, everything free with no paid tier at all, no limit on moves, up to {limit} games open at once, a rating for each game and an overall ladder. This number is read from the catalogue and not typed in here, because for a long time it said \"about 35\" while it was really ten games off.",
-    "review": {
-      "by": "agent",
-      "on": "2026-10-06"
-    }
+    "of": "e403ef11bf3b",
+    "back": "On {site} you can play all {games} kinds of games and {puzzles} for free. There is no limit on moves and you can play up to {limit} games at once. There are ratings for each game and an overall ranking. Check the other sites for their prices and limits.",
+    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
   },
   "about.sites.a": {
     "of": "4d9ea0ec96e8",
@@ -3572,12 +3575,9 @@
     }
   },
   "about.how.chooseBody": {
-    "of": "5cb359c78eea",
-    "back": "{games} games in {families} families, each with its rules on its own page.",
-    "review": {
-      "by": "agent",
-      "on": "2026-10-06"
-    }
+    "of": "a2ea3d39e349",
+    "back": "There are {games} kinds of games and {puzzles} in {families} groups. You can read the rules on each page.",
+    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
   },
   "about.how.setUp": {
     "of": "0d8619aae051",
@@ -3764,12 +3764,9 @@
     }
   },
   "about.how.gamesBody": {
-    "of": "b33da4c0803e",
-    "back": "{games}, all of them free to play",
-    "review": {
-      "by": "agent",
-      "on": "2026-10-06"
-    }
+    "of": "12fcbcad2a34",
+    "back": "{games} kinds of games and {puzzles}. All are free.",
+    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
   },
   "about.how.open": {
     "of": "d5877c6543f6",
@@ -3812,12 +3809,9 @@
     }
   },
   "about.how.a": {
-    "of": "782b6ba8f670",
-    "back": "{site} is a place to play board games, slowly or quickly, with people I know or, when nobody is around, with a computer. Every one of the {games} games follows the same six steps, because all of them run on one engine and one set of pages.",
-    "review": {
-      "by": "agent",
-      "on": "2026-10-06"
-    }
+    "of": "d57b07e3cb69",
+    "back": "On {site} you can enjoy board games at your own pace against someone you know or the computer. The {games} kinds of games that work the same way all follow the next six steps.",
+    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
   },
   "about.how.b": {
     "of": "1180debeb988",

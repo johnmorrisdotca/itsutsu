@@ -1,5 +1,4 @@
-import type { Say, CountKey } from "@/lib/i18n/messages.types";
-import { countValues } from "@/lib/i18n/formats";
+import type { Say } from "@/lib/i18n/messages.types";
 import Link from "@/components/ui/Link";
 import type { ReactNode } from "react";
 
@@ -116,15 +115,4 @@ export function rich(
   parts: Readonly<Record<string, ReactNode>> = {},
 ): ReactNode {
   return say.rich(key, { ...RENDERERS, ...vars, site: SITE_NAME, ...Object.fromEntries(Object.entries(parts).map(([name, node]) => [name, () => node])) });
-}
-
-/** The same, for a paragraph whose wording follows a count (`say.count`): one phrase for one, another for the rest. */
-export function richCount(
-  say: Say,
-  key: CountKey,
-  count: number,
-  vars: Readonly<Record<string, string | number>> = {},
-  parts: Readonly<Record<string, ReactNode>> = {},
-): ReactNode {
-  return rich(say, key, { ...vars, ...countValues(say.locale, count) }, parts);
 }

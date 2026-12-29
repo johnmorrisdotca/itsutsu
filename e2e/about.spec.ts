@@ -3,6 +3,9 @@ import { expect, test } from "@playwright/test";
 // Static, never `await import(...)`: a dynamic import cannot link the .ts files the
 // packages under packages/ import one another by, and the families reach Hitotsu's.
 import { GAME_FAMILIES, familyPagePath } from "../src/lib/gomoku/families";
+import { EVERY_GAME_KEY, isPuzzleKind } from "../src/lib/catalogue/gameKeys";
+import { gameArtPath } from "../src/lib/gomoku/artwork";
+import { gamePath } from "../src/lib/gomoku/slugs";
 import { RULE_VARIANT_LIST } from "../src/lib/gomoku/gomoku.constants";
 import { RULE_VARIANT_DISPLAY } from "../src/lib/gomoku/variants.constants";
 
@@ -16,7 +19,7 @@ const CHAPTERS: Record<string, readonly string[]> = {
   story: ["Where this comes from", "Sites worth knowing"],
   start: ["How a game goes here", "In beta, free, and by invitation"],
   play: ["On the board", "Every move, forwards and back", "The game as one picture", "Playing with people"],
-  games: ["What is on the board here", "The catalogue in charts"],
+  games: ["What is on the board here", "Numbers", "The catalogue in charts"],
   roots: ["Five stones, and where they came from", "Othello", "Famous openings"],
   japan: ["The Japanese thread", "Go, the board underneath", "The words on the labels"],
   numbers: [
@@ -83,7 +86,8 @@ test.describe("about", () => {
     const section = page
       .getByTestId("about-section")
       .filter({ has: page.getByRole("heading", { name: "What is on the board here" }) });
-    await expect(section).toContainText(`There are ${RULE_VARIANT_LIST.length} games here`);
+    const puzzles = EVERY_GAME_KEY.filter(isPuzzleKind).length;
+    await expect(section).toContainText(`There are ${EVERY_GAME_KEY.length - puzzles} games and ${puzzles} puzzles here`);
     await expect(section).toContainText(`in ${GAME_FAMILIES.length} families`);
 
     // One row per family, each leading to that family's page. Looked for
@@ -96,6 +100,31 @@ test.describe("about", () => {
       // Under its first game, or — for a shelf of guests with no game of its own (Party games) — at its own address.
       await expect(link).toHaveAttribute("href", familyPagePath(family));
     }
+  });
+
+  test.describe("Numbers on a phone", () => {
+    test.use({ storageState: { cookies: [], origins: [] }, viewport: { width: 390, height: 844 } });
+
+    test("a signed-out reader can see each puzzle, its first move and its board", async ({ page }) => {
+      const response = await page.goto("/about/games");
+      expect(response?.status()).toBe(200);
+      const section = page.getByTestId("about-section").filter({ has: page.getByRole("heading", { name: /^Numbers/ }) });
+      const numbers = GAME_FAMILIES.find((family) => family.key === "numbers")!;
+      const articles = section.getByRole("article");
+      await expect(articles).toHaveCount(numbers.games.length);
+      for (const [index, kind] of numbers.games.entries()) {
+        const article = articles.nth(index);
+        const link = article.getByTestId("game-name");
+        await expect(link).toHaveAttribute("data-variant", kind);
+        await expect(link).toHaveAttribute("href", gamePath(kind));
+        await expect(article.locator("p")).toHaveText(/\S/);
+        const image = article.getByRole("img");
+        await expect(image).toHaveAttribute("src", gameArtPath(kind));
+        await image.scrollIntoViewIfNeeded();
+        await expect.poll(() => image.evaluate((el) => (el as HTMLImageElement).naturalWidth)).toBeGreaterThan(0);
+      }
+      expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(390);
+    });
   });
 
   test("says what the computer players do, and what the measurement showed", async ({ page }) => {
