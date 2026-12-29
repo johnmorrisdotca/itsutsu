@@ -157,7 +157,7 @@ export const PUZZLE_CELL_WRONG = "ring-2 ring-inset ring-shu bg-shu-soft/50";
 
 /*
  * GOMOJI: letter tiles in rows, and a keyboard under them. A tile's colour
- * says what its letter is to the hidden word — moss in its place, ochre in the
+ * says what its letter is to the hidden word — green in its place, orange in the
  * word elsewhere, grey not in it — as the site's own colours rather than the
  * published game's, and always with the letter written on it, so a reader who
  * cannot tell the colours apart still reads the row by its tiles' borders and
@@ -169,23 +169,19 @@ export const WORD_TILE =
 export const WORD_TILE_EMPTY = "surface-light border-rule bg-white text-ink";
 export const WORD_TILE_TYPED = "surface-light border-ink-soft bg-white text-ink";
 /*
- * The `dark:` colours are chosen for a reader who cannot tell green from grey or
- * orange from yellow, and `wordTileColours.coverage.test.ts` holds them to it. On
- * 2026-11-02 the dark theme's moss, ochre, kana yellow and muted grey came out as
- * green against grey 10 to 19 apart and orange against yellow 9 to 18 apart (CIE
- * Lab distance, Machado's simulation of protanopia, deuteranopia and tritanopia),
- * where the light theme's are 31 or more. Hue is what those readers lose, so the
- * four are told apart by LIGHTNESS as well: a dark grey for not in the word, a mid
- * mint, a deeper orange, a bright yellow. Each pair is at least 31 apart in all
- * three, and each letter reads at 4.5:1. The light theme keeps the site's own
- * tokens.
+ * The light theme's moss and muted grey were only 8.1 apart for a reader with
+ * deuteranopia. Both themes now use lightness as well as hue to tell the marks
+ * apart. The deeper orange by day takes ivory letters. By night the lighter
+ * orange takes charcoal. `wordTileColours.coverage.test.ts` checks each pair
+ * for a distance of at least 31 in all three simulations and each letter for
+ * a contrast of at least 4.5:1.
  */
 export const WORD_TILE_MARK: Record<"hit" | "near" | "kin" | "miss", string> = {
-  hit: "border-moss bg-moss text-ivory dark:border-[#79ac8c] dark:bg-[#79ac8c]",
-  near: "border-ochre bg-ochre text-ivory dark:border-[#d68141] dark:bg-[#d68141]",
+  hit: "border-[#79ac8c] bg-[#79ac8c] text-ink dark:border-[#79ac8c] dark:bg-[#79ac8c] dark:text-ivory",
+  near: "border-[#b15a1a] bg-[#b15a1a] text-ivory dark:border-[#d68141] dark:bg-[#d68141]",
   // The kana version's yellow: the word's kana here is in this one's column. Brighter than ochre's orange, dark ink on it.
-  kin: "surface-light border-[#d8b23a] bg-[#e3c24f] text-ink dark:border-[#ffdb42] dark:bg-[#ffdb42]",
-  miss: "border-muted bg-muted text-ivory dark:border-rule-strong dark:bg-[#403d3a] dark:text-ink",
+  kin: "surface-light border-[#d8b23a] bg-[#ffdb42] text-ink dark:border-[#ffdb42] dark:bg-[#ffdb42]",
+  miss: "border-[#403d3a] bg-[#403d3a] text-ivory dark:border-rule-strong dark:bg-[#403d3a] dark:text-ink",
 };
 
 /** The keyboard under the grid: three rows, each key a fingertip tall. */
