@@ -186,7 +186,7 @@
     "mailGameOver": "When a game of mine finishes",
     "mailGameOverHint": "Who won and why, how long it took, and a link to play again.",
     "mailOffer": "When someone offers me a game",
-    "mailOfferHint": "Challenges, rematches and games from an earlier position. We skip this email if we sent you one in the past hour.",
+    "mailOfferHint": "Offers of new games, rematches and games from an earlier position. We skip this email if we sent you one in the past hour.",
     "mailWelcome": "When I join",
     "mailWelcomeHint": "One welcome email with your games and the choices you made here.",
     "mailSaveFailed": "Your email choices could not be saved. Reload this page and try again.",
