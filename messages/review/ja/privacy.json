@@ -383,7 +383,8 @@
     "review": {
       "by": "agent",
       "on": "2026-12-29"
-    }
+    },
+    "ask": "Legal text (the Privacy page). The Japanese expert read the changed sentences against the English on 2026-12-29; no person who reads Japanese has read it, so a native read is still wanted before anybody relies on it."
   },
   "privacy.children.h": {
     "of": "1e0fb7bad2b3",

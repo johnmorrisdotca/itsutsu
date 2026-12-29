@@ -328,6 +328,7 @@ export const ALLOWED_TERMS = [
   ["[a-h][1-9][0-9]?", "board coordinates such as e5 or h10"],
   ["ArrowLeft|ArrowRight|ArrowUp|ArrowDown|Backspace", "the names `KeyboardEvent.key` reports for the arrows and Backspace, compared and never drawn (Enter, Delete and Space, which are also words on a button, are in src/lib/ui/keyNames.constants.ts)"],
   ["Futago|Yotsugo|Sakasa|Nige|Antiwordle|Absurdle", "the names of Gomoji's ways to play, and of the published games they are versions of: names, not sentences"],
+  ["mk-arrow:not\\(\\[data-gone", "the CSS selector for an arrow still on the arrow puzzle's board (MeikyuuArrows): code, not language"],
 ];
 
 /** The repository this script sits in, whatever directory it is run from. */
