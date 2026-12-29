@@ -1,5 +1,5 @@
 import { thousands } from "../../ui/thousands";
-import { AGENT_READ_2026_10_06 } from "../copyJa.types";
+import { AGENT_READ_2026_10_06, AGENT_READ_2026_12_29 } from "../copyJa.types";
 import {
   MEIKYUU_COLOSSAL_LEVELS_A_SIZE,
   MEIKYUU_LEVEL_COUNTS,
@@ -89,7 +89,7 @@ export const PUZZLE_COPY_JA_MAZES = {
   },
   meikyuu: {
     tagline: [
-      `指かマウスで、迷路にスタートからゴールまで線を引きます。${thousands(MEIKYUU_LEVELS_TOTAL)}問のレベルがあり、四角、六角形、三角形、円、それを切り抜いた形があります。スマートフォンを縦に持つための縦長、約1万マスの巨大なもの、立方体、球などの立体の上の迷路もあり、立体は回して線をたどります。矢印のパズルや、迷路と矢印を組み合わせたパズルもあります。`,
+      `指かマウスで、迷路のスタートからゴールまで線を引きます。全${thousands(MEIKYUU_LEVELS_TOTAL)}問で、四角、六角形、三角形、円と、それらを切り抜いた形があります。スマートフォンを縦に持って遊ぶ縦長の迷路や、約1万マスの超巨大な迷路、立方体や球などの立体の迷路もあり、立体は回しながら線を引きます。矢印のパズルや、迷路と矢印を組み合わせたパズルもあります。`,
       `Draw a line through a maze from the start to the goal, with your finger or the mouse. ${thousands(MEIKYUU_LEVELS_TOTAL)} levels, in squares, hexagons, triangles, circles and shapes cut out of them, tall ones for a phone held upright, colossal ones of about ten thousand cells, and mazes over a cube, a sphere and other solids that you turn to follow your line. There are also arrows and mixed puzzles.`,
     ],
     inspiredBy: ["スタートからゴールまで、鉛筆で線を引いて通り抜ける迷路", "the maze drawn through with a pencil, from its start to its goal"],
@@ -127,22 +127,21 @@ export const PUZZLE_COPY_JA_MAZES = {
         "Stone: when a passage is a dead end, you can shut it with a stone. Press Stone and tap a cell beside your line, or hold a finger on it, or hold Shift and press an arrow key at the end of your line. A stone goes at most two cells along the passages from your line, only so many at once, and the line cannot enter it. Tap a stone to take it up. A stone is only a help for you and is never part of your answer.",
       ],
       [
-        `決まったレベル：${thousands(MEIKYUU_LEVELS_TOTAL)}問あり、全員が同じです。4つのサイズが各${MEIKYUU_LEVELS_A_SIZE}問、6つの縦長のサイズが各${MEIKYUU_LEVELS_A_SIZE}問、2つの巨大なサイズが各${MEIKYUU_COLOSSAL_LEVELS_A_SIZE}問、18の立体の5つのサイズが各${MEIKYUU_SOLID_LEVELS_A_SIZE}問、矢印が300問、混合が100問です。どのサイズも、前より易しいレベルがないよう、やさしい順から難しい順に並んでいます。レベルにはヒントも時計の制限もないので、誰とでもタイムを比べられます。`,
+        `決まったレベル：${thousands(MEIKYUU_LEVELS_TOTAL)}問あり、全員が同じです。4つのサイズが各${MEIKYUU_LEVELS_A_SIZE}問、6つの縦長のサイズが各${MEIKYUU_LEVELS_A_SIZE}問、2つの超巨大サイズが各${MEIKYUU_COLOSSAL_LEVELS_A_SIZE}問、18種類の立体はそれぞれ5サイズあって各${MEIKYUU_SOLID_LEVELS_A_SIZE}問、ほかに矢印が300問、ミックスが100問です。どの組もやさしいものから難しいものへ順に並んでいて、後のレベルが前より易しくなることはありません。ヒントも制限時間もないので、誰とでもタイムを比べられます。`,
         `Fixed levels: ${thousands(MEIKYUU_LEVELS_TOTAL)} of them, the same for everybody: ${MEIKYUU_LEVELS_A_SIZE} in each of four sizes, ${MEIKYUU_LEVELS_A_SIZE} in each of six tall ones, and ${MEIKYUU_COLOSSAL_LEVELS_A_SIZE} in each of two colossal ones, and ${MEIKYUU_SOLID_LEVELS_A_SIZE} in each of five sizes of eighteen solids, plus 300 arrow levels and 100 mixed levels, each set ordered from easy to hard so that no level is easier than the one before. A level has no hint and no clock to run out, so a time on it is one anybody can be compared with.`,
       ],
       [
         "最初に線を引くか、矢印をタップすると、時計が動き出します。迷路だけのレベルでは、鍵をすべて拾って線がゴールに届くとクリアです。",
         "The clock starts with your first stroke or arrow tap. In a maze on its own, you win when your line reaches the goal with every key picked up.",
       ],
-      ["矢印の300問では、進む先に何もない矢印をタップします。ほかの矢印にぶつかると、3つあるハートが1つ減ります。混合の100問では、迷路のゴールに着くと灰色の矢印のロックが外れます。矢印を全部消せばクリアです。", "In 300 arrow levels, tap arrows with a clear way out. A blocked arrow costs one of your three hearts. In 100 mixed levels, reach the maze goal to unlock the grey arrows. Clear every arrow to win."],
+      ["矢印の300問では、矢印をタップすると、矢じりの向きに進んで盤の外へ抜けます。途中でほかの矢印にぶつかると、3つあるハートが1つ減ります。ミックスの100問では、迷路のゴールに着くと灰色の矢印のロックが外れます。矢印を全部消せばクリアです。ハートが3つともなくなると、そこで終わりです。", "In 300 arrow levels, tap arrows with a clear way out. A blocked arrow costs one of your three hearts. In 100 mixed levels, reach the maze goal to unlock the grey arrows. Clear every arrow to win. Losing all three hearts ends the attempt."],
     ],
     board: [
       `小さな迷路は150マス未満で、手早く遊べます。中くらいは800マス未満、大きいは4000マス未満、巨大なものは数千マスで、拡大して遊ぶためのものです。サイズごとに、やさしいレベルから難しいレベルまで並び、四角、六角形、三角形、円のほか、ハート、葉、星、輪、ひし形、十字、月の形も出てきます。縦長は、スマートフォンを縦に持つためのもので、横2列に縦3行の比で、${TALL_FROM}から${TALL_TO}のマスの6つのサイズがあり、画面が広いときは、自動で横に倒れます。超巨大なものは、いちばん大きく、約1万マスで、四角い箱と縦長の箱があります。時間がかかるので、拡大と、いくつかの石が役に立ちます。立体は18あり、立方体、球、4面から30面までのサイコロ、そして箱、十字、輪、星、ハート、トーラスです。どれも5つのサイズがあり、200マス未満の小から数千マスの超巨大まであって、超巨大なものは拡大して遊びます。`,
       `Small mazes have under 150 cells and are the quick ones; medium ones under 800; large under 4,000; and huge ones run to thousands of cells and are meant to be zoomed. Within a size the levels run from easy to hard, and every shape turns up: squares, hexagons, triangles and circles, and a heart, a leaf, a star, a ring, a diamond, a cross and a moon. The tall ones are for a phone held upright, two columns to three rows, in six sizes from ${TALL_FROM} to ${TALL_TO} cells, and turn on their side by themselves on a wide screen. The colossal ones are the biggest there are, about ten thousand cells, in a square box and a tall one: they take a while, and want zooming and a few stones. There are eighteen solids: the cube, the sphere, the dice from the four-sided to the thirty-sided, and the box, the cross, the ring, the star, the heart and the torus. Each comes in five sizes, from a small one of under two hundred cells to a colossal one of thousands, and the colossal ones want zooming.`,
     ],
     review: AGENT_READ,
-    ask: "Please read the new arrow and mixed level wording in the tagline and rules.",
-    unread: ["tagline", "rules[7]", "rules[8]", "rules[9]"],
+    later: { review: AGENT_READ_2026_12_29, lines: ["tagline", "rules[7]", "rules[8]", "rules[9]"] },
   },
   tobiishi: {
     tagline: [

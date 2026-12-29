@@ -698,7 +698,10 @@
   "chk.arrowsLeft": {
     "of": "4be308ce9b24",
     "back": "The arrows are not cleared.",
-    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+    "review": {
+      "by": "agent",
+      "on": "2026-12-29"
+    }
   },
   "chk.notLineThrough": {
     "of": "ae0a6428d59b",

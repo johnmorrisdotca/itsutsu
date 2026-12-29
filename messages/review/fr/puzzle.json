@@ -418,12 +418,18 @@
   "puzzle.size.arrows": {
     "of": "a47578369f92",
     "back": "Arrows",
-    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+    "review": {
+      "by": "agent",
+      "on": "2026-12-29"
+    }
   },
   "puzzle.size.mixed": {
     "of": "fe2c38f21688",
     "back": "Mixed",
-    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+    "review": {
+      "by": "agent",
+      "on": "2026-12-29"
+    }
   },
   "puzzle.size.colossal": {
     "of": "993f0e119ce2",

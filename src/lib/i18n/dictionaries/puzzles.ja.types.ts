@@ -19,5 +19,6 @@ export type PuzzleCopyJa = JaOverlay<VariantCopy> & {
   review: CopyReview;
   /** What a person still has to decide or read, in English. */
   ask?: string;
-  unread?: readonly string[];
+  /** Lines read after the rest of the row, with their own reading. */
+  later?: { review: CopyReview; lines: readonly string[] };
 };

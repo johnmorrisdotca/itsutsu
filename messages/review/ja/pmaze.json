@@ -298,39 +298,60 @@
     }
   },
   "pmaze.meikyuu.arrowSets": {
-    "of": "968faf4a5cba",
-    "back": "300 arrow levels and 100 mixed levels",
-    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+    "of": "34fc267e40bb",
+    "back": "300 arrow puzzles and 100 mixed",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-29"
+    }
   },
   "pmaze.meikyuu.arrowHow": {
-    "of": "ac460cc4053a",
-    "back": "Tap an arrow with a clear way out. A blocked arrow costs one heart.",
-    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+    "of": "8b1dfc06a851",
+    "back": "Tap an arrow and it moves the way its head points and leaves the board. If it hits another arrow on the way, you lose one heart.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-29"
+    }
   },
   "pmaze.meikyuu.mixedHow": {
     "of": "81420798f9ec",
     "back": "Reach the maze goal to unlock the grey arrows. Clear all the arrows to win.",
-    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+    "review": {
+      "by": "agent",
+      "on": "2026-12-29"
+    }
   },
   "pmaze.meikyuu.maze": {
     "of": "840df6bbbe28",
     "back": "Maze",
-    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+    "review": {
+      "by": "agent",
+      "on": "2026-12-29"
+    }
   },
   "pmaze.meikyuu.arrow": {
     "of": "2b937474e3fd",
     "back": "Arrow {number}",
-    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+    "review": {
+      "by": "agent",
+      "on": "2026-12-29"
+    }
   },
   "pmaze.meikyuu.remaining": {
     "of": "b3a90797bfc1",
     "back": "Arrows left {count} · Hearts {hearts}",
-    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+    "review": {
+      "by": "agent",
+      "on": "2026-12-29"
+    }
   },
   "pmaze.meikyuu.lost": {
     "of": "cc59e88539db",
     "back": "Press Start over from the beginning and try again.",
-    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+    "review": {
+      "by": "agent",
+      "on": "2026-12-29"
+    }
   },
   "pmaze.meikyuu.shelfTall": {
     "of": "76add1a40f27",

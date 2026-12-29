@@ -104,13 +104,19 @@
   "count.puzzleKind.one": {
     "of": "5d172701d776",
     "back": "{count} kinds",
-    "ask": "Needs review.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-29"
+    },
     "unused": "{count}種類"
   },
   "count.puzzleKind.other": {
     "of": "5d172701d776",
     "back": "{count} kinds",
-    "ask": "Needs review."
+    "review": {
+      "by": "agent",
+      "on": "2026-12-29"
+    }
   },
   "count.step.one": {
     "of": "8058d404cbcd",

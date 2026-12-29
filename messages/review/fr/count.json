@@ -98,12 +98,18 @@
   "count.puzzleKind.one": {
     "of": "227e7070d497",
     "back": "{count} puzzle",
-    "ask": "Needs review."
+    "review": {
+      "by": "agent",
+      "on": "2026-12-29"
+    }
   },
   "count.puzzleKind.other": {
     "of": "227e7070d497",
     "back": "{count} puzzles",
-    "ask": "Needs review."
+    "review": {
+      "by": "agent",
+      "on": "2026-12-29"
+    }
   },
   "count.step.one": {
     "of": "643770dc0fd8",

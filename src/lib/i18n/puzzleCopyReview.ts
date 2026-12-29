@@ -2,7 +2,7 @@ import { translatorFor } from "@/lib/i18n/translations";
 
 import { overlayLines } from "./copyTable";
 import type { CopyReview, JaLine } from "./copyJa.types";
-import { AGENT_READ_2026_10_06 } from "./copyJa.types";
+import { AGENT_READ_2026_10_06, AGENT_READ_2026_12_29 } from "./copyJa.types";
 import { tobiishiJumpsWord } from "../puzzles/tobiishi/sizes";
 import {
   FREECELL_COPY_JA,
@@ -90,14 +90,13 @@ function rows(): Row[] {
   const out: Row[] = [];
   for (const [kind, copy] of Object.entries(PUZZLE_COPY_JA)) {
     for (const { path, line } of overlayLines(copy)) {
-      const unread = copy.unread?.includes(path);
-      out.push({ where: `puzzle ${kind}: ${path}`, line, review: unread ? undefined : copy.review, ask: unread === false ? undefined : copy.ask });
+      const later = copy.later?.lines.includes(path) ? copy.later.review : undefined;
+      out.push({ where: `puzzle ${kind}: ${path}`, line, review: later ?? copy.review, ask: later === undefined ? copy.ask : undefined });
     }
   }
-  for (const [name, table, unread] of TABLES) {
+  for (const [name, table, later] of TABLES) {
     for (const { path, line } of overlayLines(table)) {
-      const pending = unread?.includes(path);
-      out.push({ where: `${name}: ${path}`, line, review: pending ? undefined : AGENT_READ_2026_10_06, ask: pending ? "Please read the two new Meikyuu set names." : undefined });
+      out.push({ where: `${name}: ${path}`, line, review: later?.includes(path) ? AGENT_READ_2026_12_29 : AGENT_READ_2026_10_06 });
     }
   }
   /* Tobiishi's front-door line is built from the package's word for each length. */

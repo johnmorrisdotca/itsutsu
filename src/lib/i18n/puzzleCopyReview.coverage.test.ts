@@ -47,14 +47,14 @@ describe("the review sheet for a game's words", () => {
     expect(wanted).not.toContain("Drafted, unread");
   });
 
-  it("keeps the earlier reading on the maze rules and asks for the new lines", () => {
+  it("keeps each maze line's own reading date", () => {
     const lines = wanted.split("\n");
     expect(lines.find((line) => line.includes("puzzle meikyuu: rules[0]"))).toContain("2026-10-06");
     for (const path of ["tagline", "rules[7]", "rules[8]", "rules[9]"]) {
-      expect(lines.find((line) => line.includes(`puzzle meikyuu: ${path}`))).toContain("Question, unread");
+      expect(lines.find((line) => line.includes(`puzzle meikyuu: ${path}`))).toContain("2026-12-29");
     }
     for (const size of [81, 82]) {
-      expect(lines.find((line) => line.includes(`card sizes: meikyuu.word{${size}}`))).toContain("Question, unread");
+      expect(lines.find((line) => line.includes(`card sizes: meikyuu.word{${size}}`))).toContain("2026-12-29");
     }
   });
 });

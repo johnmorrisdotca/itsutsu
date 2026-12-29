@@ -1474,7 +1474,10 @@
   "mine.mailYourTurnHint": {
     "of": "96b71aa9cb89",
     "back": "Only while you are away, at most once an hour.",
-    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+    "review": {
+      "by": "agent",
+      "on": "2026-12-29"
+    }
   },
   "mine.mailGameOver": {
     "of": "8dd1a5f9647f",
@@ -1495,27 +1498,42 @@
   "mine.mailOffer": {
     "of": "112e583947ed",
     "back": "When someone offers me a game",
-    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+    "review": {
+      "by": "agent",
+      "on": "2026-12-29"
+    }
   },
   "mine.mailOfferHint": {
-    "of": "cf46b8b17adc",
+    "of": "119015489b6a",
     "back": "Challenges, rematches and games from an earlier position. We skip this email if we sent you one in the past hour.",
-    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+    "review": {
+      "by": "agent",
+      "on": "2026-12-29"
+    }
   },
   "mine.mailWelcome": {
     "of": "2a52c5376cd4",
     "back": "When I join",
-    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+    "review": {
+      "by": "agent",
+      "on": "2026-12-29"
+    }
   },
   "mine.mailWelcomeHint": {
-    "of": "7df2323c3e8b",
+    "of": "58f62d16032a",
     "back": "One welcome email with your games and the choices you made here.",
-    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+    "review": {
+      "by": "agent",
+      "on": "2026-12-29"
+    }
   },
   "mine.mailSaveFailed": {
     "of": "c91fdba12b59",
     "back": "Your email choices could not be saved. Reload this page and try again.",
-    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+    "review": {
+      "by": "agent",
+      "on": "2026-12-29"
+    }
   },
   "mine.mailNotYet": {
     "of": "790040a5b7e1",

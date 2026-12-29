@@ -1658,22 +1658,34 @@
   "about.catalogue.a": {
     "of": "6d1ba3da7fc4",
     "back": "There are {games} games and {puzzles} here, in {families} families. For the board games that share an engine, there are {setups} combinations of game and board size. You can choose the size in {choice} of those games.",
-    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+    "review": {
+      "by": "agent",
+      "on": "2026-12-29"
+    }
   },
   "about.catalogue.b": {
     "of": "c01f41c66815",
     "back": "Most of those board games descend from <game freestyle>Five in a Row</game>, which gives the site its name. In other games, victory is decided by flipping discs, removing pieces from the board by jumping them, reaching the opposite corner first, joining two sides with a chain, or surrounding and counting territory. Games of this kind: {notLine}. That is how the site ended up growing, although the original plan was different. The two households it pays tribute to also played more than one game. An evening might start with Othello, continue with Pente, and end with a game nobody remembered the name of. If only line-making games were played here, some of what was experienced in those rooms would be lost.",
-    "ask": "Needs review."
+    "review": {
+      "by": "agent",
+      "on": "2026-12-29"
+    }
   },
   "about.catalogue.c": {
     "of": "2767e9bde903",
     "back": "Of those board games ({games}), {ours} are original creations. As far as we know, their rules exist only here. They include the drop game on a board with connected edges, the one that makes the bottom row disappear when it fills, the Five in a Row variant that uses dominoes taken from a shared queue, and the game in which the board turns a quarter turn after each stone is placed. Other games, based on rules published by their creators: {others}. On each adaptation's rules page, we give the original name and say who created the game. A site inspired by other people's evenings would have no excuse for borrowing a game without crediting the person who created it.",
-    "ask": "Needs review."
+    "review": {
+      "by": "agent",
+      "on": "2026-12-29"
+    }
   },
   "about.catalogue.d": {
     "of": "b96c26e2fcef",
     "back": "For a puzzle to solve on your own, look in {families}.",
-    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+    "review": {
+      "by": "agent",
+      "on": "2026-12-29"
+    }
   },
   "about.catalogue.e": {
     "of": "8b1bbeeb9fa9",
@@ -1686,42 +1698,66 @@
   "about.numbers.numberPlace": {
     "of": "29ef04a182a5",
     "back": "Howard Garns devised Number Place. Nikoli published it in Japan as Sudoku. Each row, column and box needs every number once. Start with a box that has just one gap and fill in the missing number.",
-    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+    "review": {
+      "by": "agent",
+      "on": "2026-12-29"
+    }
   },
   "about.numbers.jigsaw": {
     "of": "bd7d81988ec3",
     "back": "In this form of Sudoku, also called Nonomino, the boxes have irregular shapes. Trace a region along its thick border. Pick a missing number and use the rows and columns to rule out places it cannot go.",
-    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+    "review": {
+      "by": "agent",
+      "on": "2026-12-29"
+    }
   },
   "about.numbers.diagonal": {
     "of": "f50e121d89f3",
     "back": "Newspapers print this version as Sudoku X. Each long diagonal needs every number once, just like a row. Start with the fuller diagonal and check where its missing numbers can go.",
-    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+    "review": {
+      "by": "agent",
+      "on": "2026-12-29"
+    }
   },
   "about.numbers.sumCages": {
     "of": "9ac2bcc6575e",
     "back": "Japan had Sum Number Place before The Times introduced Killer Sudoku. The numbers inside each dashed outline must add up to the small number in its corner. A pair of cells with a total of three must hold one and two. Check their rows and columns to see which goes where.",
-    "ask": "Needs review."
+    "review": {
+      "by": "agent",
+      "on": "2026-12-29"
+    }
   },
   "about.numbers.moreOrLess": {
     "of": "98cfd9db2f3b",
     "back": "Nikoli published Tamaki Seimiya’s puzzle. Each row and column needs every number once. Follow a chain of inequality signs from the pointed ends toward the open ends. The numbers must rise at each step.",
-    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+    "review": {
+      "by": "agent",
+      "on": "2026-12-29"
+    }
   },
   "about.numbers.towers": {
     "of": "b10352765283",
     "back": "This Japanese puzzle appeared at the first World Puzzle Championship. The edge clues tell you how many towers you can see. Find a clue of one and put the tallest tower next to it. That tower hides all the others.",
-    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+    "review": {
+      "by": "agent",
+      "on": "2026-12-29"
+    }
   },
   "about.numbers.meikyuu": {
     "of": "cb49df62fda4",
     "back": "Here you trace a path through a traditional pencil maze. Press the start and drag along the passage to the first fork. If you reach a dead end, trace back to the fork and try another way.",
-    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+    "review": {
+      "by": "agent",
+      "on": "2026-12-29"
+    }
   },
   "about.numbers.tobiishi": {
     "of": "dfa3102e62e6",
     "back": "In traditional peg solitaire, the last peg must land in the hole marked with a dashed ring. Tap a peg beside another peg, then the empty hole straight beyond it. The peg you jumped over comes off the board.",
-    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+    "review": {
+      "by": "agent",
+      "on": "2026-12-29"
+    }
   },
   "about.charts.title": {
     "of": "8d038a9e4fd7",
@@ -1910,7 +1946,10 @@
   "about.charts.wonCaption": {
     "of": "55c867e9c0ec",
     "back": "How the {games} games played by the board engine are won, according to their rules.",
-    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+    "review": {
+      "by": "agent",
+      "on": "2026-12-29"
+    }
   },
   "about.charts.fromLabel": {
     "of": "8614301d414e",
@@ -2539,7 +2578,10 @@
   "about.sites.caption": {
     "of": "a1c0716df905",
     "back": "{site} has {games} games and {puzzles}, all free. There is no limit on moves. You can have {limit} games open at once. The site keeps ratings by game and an overall ladder. The other sites set their own prices and limits.",
-    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+    "review": {
+      "by": "agent",
+      "on": "2026-12-29"
+    }
   },
   "about.sites.a": {
     "of": "58b8fc89bc38",
@@ -3568,7 +3610,10 @@
   "about.how.chooseBody": {
     "of": "11761f3f25f5",
     "back": "Choose one of the {games} games that share an engine. Each has its own page with the rules.",
-    "ask": "Needs review."
+    "review": {
+      "by": "agent",
+      "on": "2026-12-29"
+    }
   },
   "about.how.setUp": {
     "of": "d685ddb9bbfa",
@@ -3757,7 +3802,10 @@
   "about.how.gamesBody": {
     "of": "aa0e0bd6a784",
     "back": "{games}, plus {puzzles}. All are free to play.",
-    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+    "review": {
+      "by": "agent",
+      "on": "2026-12-29"
+    }
   },
   "about.how.open": {
     "of": "af809bd966c8",
@@ -3802,7 +3850,10 @@
   "about.how.a": {
     "of": "ce36d34175cb",
     "back": "You can play board games on {site} at your own pace, with someone you know or against a computer. These six steps cover the {games} board games that share an engine.",
-    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+    "review": {
+      "by": "agent",
+      "on": "2026-12-29"
+    }
   },
   "about.how.b": {
     "of": "00523d2b29f5",

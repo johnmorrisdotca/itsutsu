@@ -1478,7 +1478,10 @@
   "mine.mailYourTurnHint": {
     "of": "a94ba88d9d28",
     "back": "Only when you are away from the site, up to one email an hour.",
-    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+    "review": {
+      "by": "agent",
+      "on": "2026-12-29"
+    }
   },
   "mine.mailGameOver": {
     "of": "5fd404d2fe95",
@@ -1497,29 +1500,44 @@
     }
   },
   "mine.mailOffer": {
-    "of": "217a1b922704",
-    "back": "When invited to a game",
-    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+    "of": "6ce3a7875bdd",
+    "back": "When I am offered a game",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-29"
+    }
   },
   "mine.mailOfferHint": {
-    "of": "6ef951c6ba1c",
-    "back": "Invitations to new games, rematches and games from an earlier position. They do not arrive if the site sent you an email within the past hour.",
-    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+    "of": "8f7513bd6e71",
+    "back": "Tells you of new game offers, rematches and games starting from an earlier position. It does not arrive if the site sent you an email in the past hour.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-29"
+    }
   },
   "mine.mailWelcome": {
-    "of": "d204709477d8",
+    "of": "230cea873f74",
     "back": "When I join",
-    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+    "review": {
+      "by": "agent",
+      "on": "2026-12-29"
+    }
   },
   "mine.mailWelcomeHint": {
     "of": "0af9a14d011d",
     "back": "We tell you about your list of games and the settings you chose here once in a welcome email.",
-    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+    "review": {
+      "by": "agent",
+      "on": "2026-12-29"
+    }
   },
   "mine.mailSaveFailed": {
     "of": "b8c57011a5f8",
     "back": "We could not save your email settings. Reload the page and try again.",
-    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+    "review": {
+      "by": "agent",
+      "on": "2026-12-29"
+    }
   },
   "mine.mailNotYet": {
     "of": "bc17c8315e1d",

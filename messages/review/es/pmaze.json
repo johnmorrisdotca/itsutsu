@@ -298,37 +298,58 @@
   "pmaze.meikyuu.arrowSets": {
     "of": "8ae519d6bf57",
     "back": "300 arrow levels and 100 mixed levels",
-    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+    "review": {
+      "by": "agent",
+      "on": "2026-12-29"
+    }
   },
   "pmaze.meikyuu.arrowHow": {
     "of": "364dff4144e9",
     "back": "Tap an arrow with a clear way out. A blocked arrow costs one heart.",
-    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+    "review": {
+      "by": "agent",
+      "on": "2026-12-29"
+    }
   },
   "pmaze.meikyuu.mixedHow": {
     "of": "d23bbb5fd5b5",
     "back": "Reach the maze goal to unlock the grey arrows. Clear all the arrows to win.",
-    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+    "review": {
+      "by": "agent",
+      "on": "2026-12-29"
+    }
   },
   "pmaze.meikyuu.maze": {
     "of": "25e6e7f8c931",
     "back": "Maze",
-    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+    "review": {
+      "by": "agent",
+      "on": "2026-12-29"
+    }
   },
   "pmaze.meikyuu.arrow": {
     "of": "84fece2c2845",
     "back": "Arrow {number}",
-    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+    "review": {
+      "by": "agent",
+      "on": "2026-12-29"
+    }
   },
   "pmaze.meikyuu.remaining": {
     "of": "322a343a760f",
     "back": "Arrows left {count} · Hearts {hearts}",
-    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+    "review": {
+      "by": "agent",
+      "on": "2026-12-29"
+    }
   },
   "pmaze.meikyuu.lost": {
     "of": "ac46c2566dde",
     "back": "Press Restart to try again.",
-    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+    "review": {
+      "by": "agent",
+      "on": "2026-12-29"
+    }
   },
   "pmaze.meikyuu.shelfTall": {
     "of": "07c0e0c0ff3e",

@@ -234,7 +234,7 @@ const SOLID_NAMES: Readonly<Record<string, string>> = {
   heart: "ハート",
 };
 const SOLID_STEPS: Readonly<Record<string, string>> = { small: "小", medium: "中", large: "大", huge: "巨大", colossal: "超巨大" };
-const MAZE_SIZES: Readonly<Record<number, string>> = { 1: "小", 2: "中", 3: "大", 4: "巨大", [MEIKYUU_ARROW_SIZE]: "矢印", [MEIKYUU_MIXED_SIZE]: "混合" };
+const MAZE_SIZES: Readonly<Record<number, string>> = { 1: "小", 2: "中", 3: "大", 4: "巨大", [MEIKYUU_ARROW_SIZE]: "矢印", [MEIKYUU_MIXED_SIZE]: "ミックス" };
 
 /** A maze's size as a Japanese sentence names it: the kanji its tile carries, or the solid and its step. */
 function mazeSizeJa(size: number): string {

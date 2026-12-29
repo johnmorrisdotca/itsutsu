@@ -104,13 +104,19 @@
   "count.puzzleKind.one": {
     "of": "49417b352457",
     "back": "{count} kinds of puzzles",
-    "ask": "Needs review.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-29"
+    },
     "unused": "{count}种谜题"
   },
   "count.puzzleKind.other": {
     "of": "49417b352457",
     "back": "{count} kinds of puzzles",
-    "ask": "Needs review."
+    "review": {
+      "by": "agent",
+      "on": "2026-12-29"
+    }
   },
   "count.step.one": {
     "of": "1b7322bddd6e",

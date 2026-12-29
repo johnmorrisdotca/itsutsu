@@ -1656,24 +1656,36 @@
     }
   },
   "about.catalogue.a": {
-    "of": "cf25f26949ea",
+    "of": "b212f73f5095",
     "back": "There are {games} games and {puzzles} here, in {families} families. For the board games that share an engine, there are {setups} combinations of game and board size. You can choose the size in {choice} of those games.",
-    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+    "review": {
+      "by": "agent",
+      "on": "2026-12-29"
+    }
   },
   "about.catalogue.b": {
     "of": "60e628bcbb35",
     "back": "Most of those board games descend from <game freestyle>five in a row</game>, which is what the site is named for, and {notLine} of them are decided by something else entirely: discs that turn over, pieces that are jumped off the board, a race from one corner to the other, a chain joining two sides, territory surrounded and counted. That was not the plan at the start. It happened because the two households this site is a tribute to did not play one game either — the evening moved from Othello to Pente to something nobody could remember the name of, and a site that only did lines would have been a smaller room than the one it is remembering.",
-    "ask": "Needs review."
+    "review": {
+      "by": "agent",
+      "on": "2026-12-29"
+    }
   },
   "about.catalogue.c": {
     "of": "820fe43cbe96",
     "back": "{ours} of those {games} board games are ours: rule sets that exist here and, as far as we know, nowhere else — the drop game played on a board whose edges join, the one where a full bottom row disappears, the five-in-a-row played with dominoes out of a shared queue, the board that turns a quarter of itself after every stone. The other {others} are our version of a game somebody else published, and each of those says so on its own rules page, with the name it is properly called and who made it. Borrowing a game and not saying whose it is would be the one thing a site built out of other people’s evenings has no excuse for.",
-    "ask": "Needs review."
+    "review": {
+      "by": "agent",
+      "on": "2026-12-29"
+    }
   },
   "about.catalogue.d": {
-    "of": "02002131d493",
+    "of": "911d3cb10395",
     "back": "For a puzzle to solve on your own, look in {families}.",
-    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+    "review": {
+      "by": "agent",
+      "on": "2026-12-29"
+    }
   },
   "about.catalogue.e": {
     "of": "1677836e3b83",
@@ -1684,44 +1696,68 @@
     }
   },
   "about.numbers.numberPlace": {
-    "of": "0f17bf17f837",
+    "of": "802729ae8dfc",
     "back": "Howard Garns devised Number Place. Nikoli published it in Japan as Sudoku. Each row, column and box needs every number once. Start with a box that has just one gap and fill in the missing number.",
-    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+    "review": {
+      "by": "agent",
+      "on": "2026-12-29"
+    }
   },
   "about.numbers.jigsaw": {
-    "of": "81b5c5fdda63",
+    "of": "ff3ac3c24f47",
     "back": "In this form of Sudoku, also called Nonomino, the boxes have irregular shapes. Trace a region along its thick border. Pick a missing number and use the rows and columns to rule out places it cannot go.",
-    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+    "review": {
+      "by": "agent",
+      "on": "2026-12-29"
+    }
   },
   "about.numbers.diagonal": {
-    "of": "ddf19d088492",
+    "of": "f9dabe2f9473",
     "back": "Newspapers print this version as Sudoku X. Each long diagonal needs every number once, just like a row. Start with the fuller diagonal and check where its missing numbers can go.",
-    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+    "review": {
+      "by": "agent",
+      "on": "2026-12-29"
+    }
   },
   "about.numbers.sumCages": {
-    "of": "500f3de63d65",
+    "of": "70f3b0afc034",
     "back": "Japan had Sum Number Place before The Times introduced Killer Sudoku. The numbers inside each dashed outline must add up to the small number in its corner. A pair of cells with a total of three must hold one and two. Check their rows and columns to see which goes where.",
-    "ask": "Needs review."
+    "review": {
+      "by": "agent",
+      "on": "2026-12-29"
+    }
   },
   "about.numbers.moreOrLess": {
-    "of": "de54f5c47181",
+    "of": "1d3c27e95018",
     "back": "Nikoli published Tamaki Seimiya’s puzzle. Each row and column needs every number once. Follow a chain of inequality signs from the pointed ends toward the open ends. The numbers must rise at each step.",
-    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+    "review": {
+      "by": "agent",
+      "on": "2026-12-29"
+    }
   },
   "about.numbers.towers": {
-    "of": "94f3884f12d0",
+    "of": "08f83ac77709",
     "back": "This Japanese puzzle appeared at the first World Puzzle Championship. The edge clues tell you how many towers you can see. Find a clue of one and put the tallest tower next to it. That tower hides all the others.",
-    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+    "review": {
+      "by": "agent",
+      "on": "2026-12-29"
+    }
   },
   "about.numbers.meikyuu": {
-    "of": "677864f84816",
+    "of": "39ad69e3a0c2",
     "back": "Here you trace a path through a traditional pencil maze. Press the start and drag along the passage to the first fork. If you reach a dead end, trace back to the fork and try another way.",
-    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+    "review": {
+      "by": "agent",
+      "on": "2026-12-29"
+    }
   },
   "about.numbers.tobiishi": {
-    "of": "50d38283a62e",
+    "of": "9de109d6d44f",
     "back": "In traditional peg solitaire, the last peg must land in the hole marked with a dashed ring. Tap a peg beside another peg, then the empty hole straight beyond it. The peg you jumped over comes off the board.",
-    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+    "review": {
+      "by": "agent",
+      "on": "2026-12-29"
+    }
   },
   "about.charts.title": {
     "of": "2a87e1a89108",
@@ -1910,7 +1946,10 @@
   "about.charts.wonCaption": {
     "of": "2528441fbbc1",
     "back": "How the {games} games played by the board engine are won, according to their rules.",
-    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+    "review": {
+      "by": "agent",
+      "on": "2026-12-29"
+    }
   },
   "about.charts.fromLabel": {
     "of": "54a5755cd117",
@@ -2537,9 +2576,12 @@
     }
   },
   "about.sites.caption": {
-    "of": "2ae62b5d52eb",
+    "of": "efc31b02c0da",
     "back": "{site} has {games} games and {puzzles}, all free. There is no limit on moves. You can have {limit} games open at once. The site keeps ratings by game and an overall ladder. The other sites set their own prices and limits.",
-    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+    "review": {
+      "by": "agent",
+      "on": "2026-12-29"
+    }
   },
   "about.sites.a": {
     "of": "932046ada478",
@@ -3566,9 +3608,12 @@
     }
   },
   "about.how.chooseBody": {
-    "of": "0bb4e3815399",
+    "of": "908ffde58512",
     "back": "Choose one of the {games} games that share an engine. Each has its own page with the rules.",
-    "ask": "Needs review."
+    "review": {
+      "by": "agent",
+      "on": "2026-12-29"
+    }
   },
   "about.how.setUp": {
     "of": "375145ada964",
@@ -3757,7 +3802,10 @@
   "about.how.gamesBody": {
     "of": "1c986fa82218",
     "back": "{games}, plus {puzzles}. All are free to play.",
-    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+    "review": {
+      "by": "agent",
+      "on": "2026-12-29"
+    }
   },
   "about.how.open": {
     "of": "a312b6c0b83e",
@@ -3800,9 +3848,12 @@
     }
   },
   "about.how.a": {
-    "of": "31ff49f29b72",
+    "of": "71c0fe7e407b",
     "back": "You can play board games on {site} at your own pace, with someone you know or against a computer. These six steps cover the {games} board games that share an engine.",
-    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+    "review": {
+      "by": "agent",
+      "on": "2026-12-29"
+    }
   },
   "about.how.b": {
     "of": "669957f36ea6",

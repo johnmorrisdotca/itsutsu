@@ -48,7 +48,7 @@
       "maze": "Labyrinth",
       "arrow": "Pfeil {number}",
       "remaining": "Übrige Pfeile {count} · Herzen {hearts}",
-      "lost": "Drücken Sie Neustart, um es erneut zu versuchen.",
+      "lost": "Drücken Sie „Neu starten“, um es erneut zu versuchen.",
       "shelfTall": "Hoch, für ein aufrecht gehaltenes Handy",
       "shelfColossal": "Kolossal, etwa zehntausend Zellen: ein quadratischer Quader, dann ein hoher",
       "shelfSolid": "Über einem Spielwürfel: alle fünf Größen von jedem zusammen",

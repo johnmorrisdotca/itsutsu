@@ -586,12 +586,18 @@
   "pgrid.note.arrowsFinished": {
     "of": "df6352712c0f",
     "back": "All arrows cleared.",
-    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+    "review": {
+      "by": "agent",
+      "on": "2026-12-29"
+    }
   },
   "pgrid.note.arrowsDealt": {
     "of": "4c7677199a84",
     "back": "The board as it started.",
-    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+    "review": {
+      "by": "agent",
+      "on": "2026-12-29"
+    }
   },
   "pgrid.note.meikyuuFinished": {
     "of": "7b3fcff430d2",

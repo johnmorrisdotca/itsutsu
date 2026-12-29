@@ -11,20 +11,20 @@
     "offer": {
       "subject": "Vous avez reçu une proposition de partie sur {site}",
       "body": "{opponent} vous invite à jouer à {game}.",
-      "rematch": "{opponent} vous invite à prendre votre revanche à {game}.",
-      "start": "Cette partie commence à la position initiale d’une partie précédente.",
+      "rematch": "{opponent} vous propose une revanche à {game}.",
+      "start": "Cette partie reprend la position de départ d’une partie précédente.",
       "fork": "Cette partie reprend la position après le coup {move} d’une partie précédente.",
       "answer": "Ouvrez le plateau pour voir la position et accepter ou refuser. Vous pouvez refuser sans pénalité."
     },
     "welcome": {
       "subject": "Bienvenue sur {site}",
       "intro": "Sur {site}, jouez à votre rythme à des jeux de plateau au tour par tour avec vos amis.",
-      "empty": "Aucune partie ne vous attend encore. Retrouvez vos parties ici.",
+      "empty": "Aucune partie ne vous attend pour le moment. Retrouvez vos parties ici.",
       "waiting": "Ces parties vous attendent.",
       "none": "Vous avez choisi de recevoir uniquement ce courriel de bienvenue.",
       "choices": "Vous avez choisi de recevoir {words}.",
-      "settings": "Vous pouvez modifier vos choix de courriels dans les paramètres.",
-      "reply": "Des questions ? Répondez à ce courriel ou écrivez à {address}."
+      "settings": "Vous pouvez modifier vos choix de courriels dans les réglages.",
+      "reply": "Des questions? Répondez à ce courriel ou écrivez à {address}."
     },
     "over": {
       "subject": "Votre partie sur {site} est terminée",
@@ -62,7 +62,7 @@
       "aFriend": "Un ami ou une amie"
     },
     "refusal": {
-      "tooSoon": "Ce courriel n’a pas été envoyé car vous en avez reçu un récemment.",
+      "tooSoon": "Ce courriel n’a pas été envoyé, car vous en avez reçu un récemment.",
       "notProduction": "Les courriels ne sont pas activés ici, alors rien n’a été envoyé.",
       "noKey": "Les courriels ne sont pas encore activés ici, alors rien n’a été envoyé.",
       "memberDayCap": "Vous avez atteint votre limite de courriels pour aujourd’hui ({limit}). Réessayez demain.",

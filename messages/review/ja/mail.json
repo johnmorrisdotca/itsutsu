@@ -50,74 +50,116 @@
     }
   },
   "mail.offer.subject": {
-    "of": "6eda48281246",
-    "back": "A game invitation has arrived on {site}",
-    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+    "of": "5eb0d0ee7ad6",
+    "back": "You have received a game offer on {site}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-29"
+    }
   },
   "mail.offer.body": {
-    "of": "a46f9a93a933",
-    "back": "An invitation from {opponent} to play {game}.",
-    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+    "of": "dd6e246ee7d6",
+    "back": "{opponent} has offered you a game of {game}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-29"
+    }
   },
   "mail.offer.rematch": {
-    "of": "c58c3430cbfb",
-    "back": "An invitation from {opponent} to play {game} again.",
-    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+    "of": "59a37a9cb87d",
+    "back": "{opponent} has offered you a rematch at {game}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-29"
+    }
   },
   "mail.offer.start": {
-    "of": "c9c70f864de7",
-    "back": "We start from the initial position of the previous game.",
-    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+    "of": "7a4643290fc8",
+    "back": "It starts from the opening position of an earlier game.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-29"
+    }
   },
   "mail.offer.fork": {
-    "of": "b0b26fb11da5",
-    "back": "We start from the position after move {move} of the previous game.",
-    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+    "of": "d3185d943243",
+    "back": "It starts from the position after move {move} of an earlier game.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-29"
+    }
   },
   "mail.offer.answer": {
     "of": "eba35c95f327",
     "back": "Open the board, check the position and choose whether to accept or decline. Declining puts you at no disadvantage.",
-    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+    "review": {
+      "by": "agent",
+      "on": "2026-12-29"
+    }
   },
   "mail.welcome.subject": {
     "of": "b278debf6caa",
     "back": "Welcome to {site}",
-    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+    "review": {
+      "by": "agent",
+      "on": "2026-12-29"
+    }
   },
   "mail.welcome.intro": {
     "of": "0832eccb36d9",
     "back": "At {site} you can enjoy board games where you take turns with friends at your own pace.",
-    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+    "review": {
+      "by": "agent",
+      "on": "2026-12-29"
+    }
   },
   "mail.welcome.empty": {
-    "of": "de0195c96aad",
-    "back": "For now no games are waiting for you. Here is your list of games.",
-    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+    "of": "ca481e81958f",
+    "back": "No games are waiting yet. Your list of games is here.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-29"
+    }
   },
   "mail.welcome.waiting": {
-    "of": "396967326978",
-    "back": "Here are the games waiting for you.",
-    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+    "of": "8180bff69b82",
+    "back": "The following games are waiting.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-29"
+    }
   },
   "mail.welcome.none": {
     "of": "8f4fa5a1a49a",
     "back": "The only email you want is this welcome email.",
-    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+    "review": {
+      "by": "agent",
+      "on": "2026-12-29"
+    }
   },
   "mail.welcome.choices": {
-    "of": "5d57de679190",
-    "back": "The emails you want are {words}.",
-    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+    "of": "d6925b91429d",
+    "back": "Emails you chose: {words}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-29"
+    }
   },
   "mail.welcome.settings": {
-    "of": "c2c5e70e0fa5",
-    "back": "You can change your email settings in Settings.",
-    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+    "of": "824592a15ef5",
+    "back": "You can change which emails you get in Settings.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-29"
+    }
   },
   "mail.welcome.reply": {
-    "of": "17cf1aab6cc0",
-    "back": "Reply to this email with questions or send them to {address}.",
-    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+    "of": "e062a2a0b7de",
+    "back": "For questions, reply to this email or send them to {address}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-29"
+    }
   },
   "mail.over.subject": {
     "of": "27225f1f7f0d",
@@ -382,7 +424,10 @@
   "mail.refusal.tooSoon": {
     "of": "b9f84d5f08a8",
     "back": "Since we sent you an email a little while ago, we skipped this one.",
-    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+    "review": {
+      "by": "agent",
+      "on": "2026-12-29"
+    }
   },
   "mail.refusal.notProduction": {
     "of": "d10c55b075f6",

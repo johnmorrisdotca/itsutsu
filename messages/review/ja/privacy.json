@@ -378,9 +378,12 @@
     "ask": "Legal text (the Privacy page). The Japanese expert read it clause for clause against the English on 2026-11-02 and corrected what drifted; no person who reads Japanese has read it, so a native read is still wanted before anybody relies on it."
   },
   "privacy.email.paraA": {
-    "of": "663043a6435a",
-    "back": "When you join by invitation we may send a welcome email once. We may also tell you about game invitations by email. Both follow the same settings as game notices. The site itself sends email only when something prompts it. An invitation a member sends to a friend, and notices about your own games (when a game has ended, or when it is your move) while game emails are switched on at the site, limited to the kinds you chose on your own page. Every email says how to stop receiving it without signing in. When you ask for an invitation or report a problem, the reply comes from a person, to the email address you entered. Your email address is never sold or given to others.",
-    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+    "of": "e96f9e324c6d",
+    "back": "If you join by invitation, we may send one welcome email. We may also email you about game offers. The same switch and choices as for game notices apply to both. The site sends email on its own only when something prompts it: invitations members send to friends, and notices about your own games (finished, or your move) while game email is switched on, limited to the kinds you chose on your page. Every email says how to stop it without signing in. If you ask for an invite or report a problem, a person writes the reply and sends it to the address you gave. Your address is never sold or passed to others.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-29"
+    }
   },
   "privacy.children.h": {
     "of": "1e0fb7bad2b3",

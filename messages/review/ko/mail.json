@@ -50,72 +50,114 @@
   "mail.offer.subject": {
     "of": "e93bdf6f4696",
     "back": "You have a game offer on {site}",
-    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+    "review": {
+      "by": "agent",
+      "on": "2026-12-29"
+    }
   },
   "mail.offer.body": {
     "of": "5babe5885cd3",
     "back": "{opponent} invites you to play {game}.",
-    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+    "review": {
+      "by": "agent",
+      "on": "2026-12-29"
+    }
   },
   "mail.offer.rematch": {
     "of": "cb9666bc24f3",
     "back": "{opponent} invites you to a rematch at {game}.",
-    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+    "review": {
+      "by": "agent",
+      "on": "2026-12-29"
+    }
   },
   "mail.offer.start": {
     "of": "16a72f45804a",
     "back": "This game starts from the opening position of an earlier game.",
-    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+    "review": {
+      "by": "agent",
+      "on": "2026-12-29"
+    }
   },
   "mail.offer.fork": {
     "of": "baf1c575b05c",
     "back": "This game starts from the position after move {move} of an earlier game.",
-    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+    "review": {
+      "by": "agent",
+      "on": "2026-12-29"
+    }
   },
   "mail.offer.answer": {
     "of": "2aed334e694c",
     "back": "Open the board to see the position and accept or decline. You can decline without penalty.",
-    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+    "review": {
+      "by": "agent",
+      "on": "2026-12-29"
+    }
   },
   "mail.welcome.subject": {
     "of": "45c623b681cb",
     "back": "Welcome to {site}",
-    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+    "review": {
+      "by": "agent",
+      "on": "2026-12-29"
+    }
   },
   "mail.welcome.intro": {
     "of": "49d000d7b155",
     "back": "{site} is a place to play turn-based board games with friends at your own pace.",
-    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+    "review": {
+      "by": "agent",
+      "on": "2026-12-29"
+    }
   },
   "mail.welcome.empty": {
     "of": "15b0efae24de",
     "back": "No games are waiting for you yet. Find your games here.",
-    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+    "review": {
+      "by": "agent",
+      "on": "2026-12-29"
+    }
   },
   "mail.welcome.waiting": {
     "of": "3e0e2ad199b2",
     "back": "These games are waiting for you.",
-    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+    "review": {
+      "by": "agent",
+      "on": "2026-12-29"
+    }
   },
   "mail.welcome.none": {
     "of": "8744682d56cb",
     "back": "You chose to receive only this welcome email.",
-    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+    "review": {
+      "by": "agent",
+      "on": "2026-12-29"
+    }
   },
   "mail.welcome.choices": {
     "of": "728411aa1fb6",
     "back": "You chose to receive {words}.",
-    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+    "review": {
+      "by": "agent",
+      "on": "2026-12-29"
+    }
   },
   "mail.welcome.settings": {
     "of": "bf8aa12792f9",
     "back": "You can change your email choices in Settings.",
-    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+    "review": {
+      "by": "agent",
+      "on": "2026-12-29"
+    }
   },
   "mail.welcome.reply": {
     "of": "0217e168864c",
     "back": "Questions? Reply to this email or write to {address}.",
-    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+    "review": {
+      "by": "agent",
+      "on": "2026-12-29"
+    }
   },
   "mail.over.subject": {
     "of": "9089c2beb6db",
@@ -379,7 +421,10 @@
   "mail.refusal.tooSoon": {
     "of": "abc3f1dd0036",
     "back": "This email was held back because you received one recently.",
-    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+    "review": {
+      "by": "agent",
+      "on": "2026-12-29"
+    }
   },
   "mail.refusal.notProduction": {
     "of": "79f95836bdda",

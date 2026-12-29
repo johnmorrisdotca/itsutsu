@@ -48,7 +48,7 @@
       "maze": "迷宮",
       "arrow": "箭頭 {number}",
       "remaining": "剩餘箭頭 {count} · 愛心 {hearts}",
-      "lost": "按重新開始再試一次。",
+      "lost": "按重來再試一次。",
       "shelfTall": "直式，適合直立拿著的手機",
       "shelfColossal": "超大迷宮約有一萬格，先列方形，再列直式。",
       "shelfSolid": "骰子形狀：每種的五種大小合在一起",
