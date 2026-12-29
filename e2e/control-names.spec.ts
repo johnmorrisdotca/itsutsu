@@ -84,7 +84,7 @@ test.describe("a control is named by its label", () => {
     for (const [label, hint] of [
       ["Show when I'm online", "Listed on the players page while you are on the site."],
       ["Email from Itsutsu", "Off, and the site never writes to you"],
-      ["When it is my move", "Never while you are on the site"],
+      ["When it is my move", "Only while you are away, at most once an hour."],
       ["When a game of mine finishes", "Who won and why"],
     ]) {
       const box = page.getByRole("checkbox", { name: label, exact: true });

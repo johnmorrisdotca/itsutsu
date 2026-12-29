@@ -189,7 +189,7 @@ test.describe("the setting, and stones kept with the run", () => {
       await expect(page.getByTestId("meikyuu-stones-limited")).toHaveAttribute("data-chosen", "true");
       // The option is in its place whatever shape is chosen, and its height never changes.
       const before = await page.getByTestId("meikyuu-stones").boundingBox();
-      for (const shape of ["tall", "colossal", "square"]) {
+      for (const shape of ["tall", "colossal", "arrows", "square"]) {
         await page.getByTestId(`meikyuu-shape-${shape}`).click();
         const now = await page.getByTestId("meikyuu-stones").boundingBox();
         expect(Math.abs(now!.y - before!.y), `${shape}: the stones' place`).toBeLessThanOrEqual(1);

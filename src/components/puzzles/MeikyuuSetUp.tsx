@@ -225,7 +225,10 @@ export function MeikyuuSetUp({
               {say("pmaze.meikyuu.arrowSets")}
             </button>
           </fieldset>
-          <BoardPicker value={size} sizes={shownSizes} numerals={shape === "arrows" ? { [MEIKYUU_ARROW_SIZE]: "→", [MEIKYUU_MIXED_SIZE]: "⇄" } : undefined} onChange={chooseSize} names={PUZZLE_SIZE_NAMES.meikyuu} beside legend={say(shape === "arrows" ? "pmaze.meikyuu.arrowSets" : shape === "solid" ? "pmaze.options.legendSolid" : "pmaze.options.legendSize")} />
+          {/* Two rows of tiles' room whatever shape is chosen: the column can be the taller one, and what is under it must not move. */}
+          <div className="flex w-full justify-center md:min-h-[16.25rem] md:items-start">
+            <BoardPicker value={size} sizes={shownSizes} numerals={shape === "arrows" ? { [MEIKYUU_ARROW_SIZE]: "→", [MEIKYUU_MIXED_SIZE]: "⇄" } : undefined} onChange={chooseSize} names={PUZZLE_SIZE_NAMES.meikyuu} beside legend={say(shape === "arrows" ? "pmaze.meikyuu.arrowSets" : shape === "solid" ? "pmaze.options.legendSolid" : "pmaze.options.legendSize")} />
+          </div>
           {/* Two rows under the tiles, kept whatever shape is chosen, so choosing one moves nothing: the press that turns the shelf (the tall sizes' second shelf, or the next shelf of solids), and a solid's five steps. */}
           <div className="flex w-full flex-col items-center gap-1.5" data-testid="meikyuu-under-tiles">
             <div className="flex w-full justify-center">
@@ -274,9 +277,17 @@ export function MeikyuuSetUp({
 
       <div className={SET_UP_OPTIONS_AND_PLAY}>
         <SetUpSection title={say("pset.options")} kanji="設定" testId="puzzle-settings">
-          <p className="text-xs text-muted" data-testid="puzzle-size-note">
-            {shape === "arrows" ? say(size === MEIKYUU_MIXED_SIZE ? "pmaze.meikyuu.mixedHow" : "pmaze.meikyuu.arrowHow") : words.copy.levelsNote}
-          </p>
+          {/* The note keeps the room of the longest one: the arrows' is shorter, so the levels' stands unseen under it. */}
+          <div className="grid text-xs text-muted">
+            <p className="col-start-1 row-start-1" data-testid="puzzle-size-note">
+              {shape === "arrows" ? say(size === MEIKYUU_MIXED_SIZE ? "pmaze.meikyuu.mixedHow" : "pmaze.meikyuu.arrowHow") : words.copy.levelsNote}
+            </p>
+            {shape === "arrows" ? (
+              <p className="invisible col-start-1 row-start-1" aria-hidden="true">
+                {words.copy.levelsNote}
+              </p>
+            ) : null}
+          </div>
           {/* The colours of the preview above and of every maze drawn after it (`MeikyuuColours`). */}
           <MeikyuuColours className="self-start" />
           {/* Which way up a tall maze is shown; it keeps its place for a square one, dimmed, so choosing a size moves nothing. */}
