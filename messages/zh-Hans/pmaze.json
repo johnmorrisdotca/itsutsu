@@ -42,6 +42,13 @@
       "peg": "{quantity, plural, other {{count}个棋子}}"
     },
     "meikyuu": {
+      "arrowSets": "300个箭头关卡和100个混合关卡",
+      "arrowHow": "点按前方畅通的箭头。箭头被挡住会失去一颗心。",
+      "mixedHow": "到达迷宫终点即可解锁灰色箭头。移除所有箭头即可获胜。",
+      "maze": "迷宫",
+      "arrow": "箭头 {number}",
+      "remaining": "剩余箭头 {count} · 心 {hearts}",
+      "lost": "按重新开始再试一次。",
       "shelfTall": "竖长，适合竖着拿的手机",
       "shelfColossal": "巨大，约一万个格子：先是方形的盒子，再是竖长的",
       "shelfSolid": "骰子之上：每种骰子的五种尺寸放在一起",

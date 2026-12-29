@@ -82,6 +82,8 @@
       "tobiishiFinished": "How it ended: one peg left, in the goal, by the jumps that were made.",
       "tobiishiWorkedOut": "Solved before its jumps were kept. Every level has an answer, so this is the one it was made from.",
       "tobiishiDealt": "Its jumps are kept back, so this is the board as it was dealt.",
+      "arrowsFinished": "All arrows cleared.",
+      "arrowsDealt": "The board as it started.",
       "meikyuuFinished": "How it ended: the line drawn from the start to the goal.",
       "meikyuuWorkedOut": "Solved before its line was kept. Every maze here has one way through, so this is that way.",
       "meikyuuDealt": "Its line is kept back, so this is the maze as it was dealt.",

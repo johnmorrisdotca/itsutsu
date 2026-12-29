@@ -42,6 +42,13 @@
       "peg": "{quantity, plural, =1 {{count} Stift} other {{count} Stifte}}"
     },
     "meikyuu": {
+      "arrowSets": "300 Pfeilstufen und 100 gemischte Stufen",
+      "arrowHow": "Tippen Sie auf einen Pfeil mit freiem Weg. Ein blockierter Pfeil kostet ein Herz.",
+      "mixedHow": "Erreichen Sie das Ziel im Labyrinth, um die grauen Pfeile zu entsperren. Entfernen Sie alle Pfeile, um zu gewinnen.",
+      "maze": "Labyrinth",
+      "arrow": "Pfeil {number}",
+      "remaining": "Übrige Pfeile {count} · Herzen {hearts}",
+      "lost": "Drücken Sie Neustart, um es erneut zu versuchen.",
       "shelfTall": "Hoch, für ein aufrecht gehaltenes Handy",
       "shelfColossal": "Kolossal, etwa zehntausend Zellen: ein quadratischer Quader, dann ein hoher",
       "shelfSolid": "Über einem Spielwürfel: alle fünf Größen von jedem zusammen",

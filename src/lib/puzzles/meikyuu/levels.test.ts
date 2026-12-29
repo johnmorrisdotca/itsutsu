@@ -1,8 +1,8 @@
-import { bandOf, MEIKYUU_LEVELS_PER_SIZE, MEIKYUU_MAZE_LEVELS, sizeOf } from "@johnmorrisdotca/meikyuu/levels";
+import { bandOf, MEIKYUU_ARROW_LEVELS, MEIKYUU_LEVELS_PER_SIZE, MEIKYUU_MAZE_LEVELS, MEIKYUU_MIXED_LEVELS, sizeOf } from "@johnmorrisdotca/meikyuu/levels";
 import { MEIKYUU_LEGACY_MAZE_LEVELS, legacyLevelOfCode } from "@johnmorrisdotca/meikyuu/levels/legacy";
 import { COLOSSAL_TALL_HEIGHT, COLOSSAL_TALL_WIDTH, MEIKYUU_COLOSSAL_LEVELS, MEIKYUU_COLOSSAL_PER_LIST, MEIKYUU_COLOSSAL_TALL_LEVELS } from "@johnmorrisdotca/meikyuu/levels/colossal";
 import { MEIKYUU_TALL_LEVELS, MEIKYUU_TALL_PER_SIZE, MEIKYUU_TALL_SIZES as PACKAGE_TALL_SIZES, TALL_RATIO } from "@johnmorrisdotca/meikyuu/levels/tall";
-import { solutionOf } from "@johnmorrisdotca/meikyuu";
+import { isFree, solutionOf, tapArrow } from "@johnmorrisdotca/meikyuu";
 import { buildSolidMaze, parseSolidRecipe, solidSolutionOf } from "@johnmorrisdotca/meikyuu/3d";
 import { MEIKYUU_SOLID_PER_LIST } from "@johnmorrisdotca/meikyuu/3d/levels";
 import { solidRecipesOf } from "@johnmorrisdotca/meikyuu/3d/levels/recipes";
@@ -11,12 +11,15 @@ import { beforeAll, describe, expect, it } from "vitest";
 import { fixedLevelOf, nextLevelLabel } from "../fixedLevel";
 import { puzzleAsked, puzzleQuery } from "../puzzleAddress";
 import { checkSolution } from "../puzzleCheck";
+import { progressFits } from "../puzzleProgress";
+import { solvedAnswerOf } from "../solvedAnswer";
+import { arrowProgress, arrowPuzzle, restoreArrows } from "./arrows";
 import { PUZZLE_CODE_LONGEST, PUZZLE_SPECS } from "../puzzles.constants";
 import { MEIKYUU_COLOSSAL_LEVELS_A_SIZE, MEIKYUU_SOLID_LEVELS_A_SIZE, MEIKYUU_LEVEL_COUNTS, MEIKYUU_LEVELS_A_SIZE, isMeikyuuLevelAt, meikyuuBlockOf, meikyuuBlockRange, meikyuuBlocksIn, meikyuuLevelBand, meikyuuLevelCount } from "./levelCounts";
 import { loadEveryMeikyuuLevels, meikyuuLevelOfBoard, meikyuuLevelPuzzle, meikyuuLevelsAt } from "./levels";
 import "./levelsModule";
 import { meikyuuCodeFits, MEIKYUU_MOST_STEPS } from "./progress";
-import { isMeikyuuColossal, isMeikyuuSolid, MEIKYUU_SOLID_KINDS, MEIKYUU_SOLID_DICE, MEIKYUU_SOLID_SHAPES, MEIKYUU_SOLID_SHELVES, MEIKYUU_SOLID_SIDES, MEIKYUU_SOLID_SIZES, MEIKYUU_SOLID_STEPS, meikyuuSolidOf, meikyuuSolidShelfOf, meikyuuSolidSize, meikyuuSolidTiles, MEIKYUU_COLOSSAL_SIZE, MEIKYUU_COLOSSAL_SIZES, MEIKYUU_COLOSSAL_TALL_SIZE, MEIKYUU_EVERY_SIZE, MEIKYUU_SIZES, MEIKYUU_SIZE_WORDS, MEIKYUU_TALL_RATIO, MEIKYUU_TALL_SIZES, isMeikyuuSize, isMeikyuuTall, meikyuuSizeFromAddress, meikyuuSizeInAddress, meikyuuSizeInWords, meikyuuSizeLabel, meikyuuSizeOfWord, meikyuuSizeWord, meikyuuTallShape } from "./sizes";
+import { MEIKYUU_ARROW_SIZE, MEIKYUU_MIXED_SIZE, isMeikyuuColossal, isMeikyuuSolid, MEIKYUU_SOLID_KINDS, MEIKYUU_SOLID_DICE, MEIKYUU_SOLID_SHAPES, MEIKYUU_SOLID_SHELVES, MEIKYUU_SOLID_SIDES, MEIKYUU_SOLID_SIZES, MEIKYUU_SOLID_STEPS, meikyuuSolidOf, meikyuuSolidShelfOf, meikyuuSolidSize, meikyuuSolidTiles, MEIKYUU_COLOSSAL_SIZE, MEIKYUU_COLOSSAL_SIZES, MEIKYUU_COLOSSAL_TALL_SIZE, MEIKYUU_EVERY_SIZE, MEIKYUU_SIZES, MEIKYUU_SIZE_WORDS, MEIKYUU_TALL_RATIO, MEIKYUU_TALL_SIZES, isMeikyuuSize, isMeikyuuTall, meikyuuSizeFromAddress, meikyuuSizeInAddress, meikyuuSizeInWords, meikyuuSizeLabel, meikyuuSizeOfWord, meikyuuSizeWord, meikyuuTallShape } from "./sizes";
 import { decodeWay, encodeCells, wayOfRun } from "./steps";
 import { encodeWay, mazeOf } from "./way";
 
@@ -27,6 +30,65 @@ import { encodeWay, mazeOf } from "./way";
  * keeps it, and the check the server runs.
  */
 beforeAll(loadEveryMeikyuuLevels);
+
+describe("Meikyuu's arrow and mixed levels", () => {
+  for (const [size, name, count, levels] of [
+    [MEIKYUU_ARROW_SIZE, "arrows", 300, MEIKYUU_ARROW_LEVELS],
+    [MEIKYUU_MIXED_SIZE, "mixed", 100, MEIKYUU_MIXED_LEVELS],
+  ] as const) {
+    it(`keeps the ${count} ${name} levels in order and gives each its own address`, () => {
+      expect(meikyuuLevelCount(size)).toBe(count);
+      expect(meikyuuLevelsAt(size).map((row) => row.code)).toEqual(levels.map((row) => row.code));
+      expect(meikyuuLevelsAt(size)).toHaveLength(count);
+      const asked = puzzleAsked("meikyuu", { size: name, seed: String(count) });
+      expect(asked).toMatchObject({ size, seed: count, level: "hard" });
+      expect(puzzleQuery(asked)).toBe(`?size=${name}&level=hard&seed=${count}`);
+      expect(puzzleAsked("meikyuu", { size: name, seed: String(count + 1) }).seed).toBeNull();
+      for (const level of [1, count]) {
+        const puzzle = meikyuuLevelPuzzle(size, level);
+        expect(meikyuuLevelOfBoard(size, puzzle.givens)).toBe(level);
+        expect(solvedAnswerOf("meikyuu", size, puzzle.level, puzzle.givens)).toBe(puzzle.solution);
+        const check = (answer: string) => checkSolution("meikyuu", size, puzzle.givens, answer, puzzle.level).ok;
+        expect(check(puzzle.solution)).toBe(true);
+        expect(check(puzzle.solution + ".0")).toBe(false);
+        expect(check(puzzle.solution + "!3")).toBe(false);
+        expect(check(puzzle.solution.slice(0, puzzle.solution.lastIndexOf(".")))).toBe(false);
+        expect(checkSolution("meikyuu", 1, puzzle.givens, puzzle.solution, puzzle.level).ok).toBe(false);
+      }
+    });
+  }
+
+  it("keeps the removal order and hearts, and refuses a blocked or repeated removal", () => {
+    const code = MEIKYUU_ARROW_LEVELS.find(({ code }) => {
+      const { game } = arrowPuzzle(code)!;
+      return game.present.some((_, id) => !isFree(game, id));
+    })!.code;
+    const { game } = arrowPuzzle(code)!;
+    const blocked = game.present.findIndex((_, id) => !isFree(game, id));
+    const free = game.present.findIndex((_, id) => isFree(game, id));
+    const hit = tapArrow(game, blocked);
+    expect(hit.result).toBe("blocked");
+    const next = tapArrow(hit.game, free).game;
+    const run = arrowProgress(next, "");
+    expect(progressFits("meikyuu", MEIKYUU_ARROW_SIZE, run)).toBe(true);
+    expect(restoreArrows(code, run)?.game).toEqual(next);
+    expect(restoreArrows(code, `!${blocked.toString(36)}!3`)).toBeNull();
+    expect(restoreArrows(code, `!${free.toString(36)}.${free.toString(36)}!3`)).toBeNull();
+    expect(progressFits("meikyuu", MEIKYUU_ARROW_SIZE, run + "!3")).toBe(false);
+  });
+
+  it("only opens the locks with a line that reaches the maze goal", () => {
+    const puzzle = meikyuuLevelPuzzle(MEIKYUU_MIXED_SIZE, 1);
+    const [way, ids] = puzzle.solution.split("!");
+    const locked = arrowPuzzle(puzzle.givens)!.game.board.locked.indexOf(true);
+    expect(restoreArrows(puzzle.givens, `!${locked.toString(36)}!3`)).toBeNull();
+    const partial = `${way!.slice(0, -1)}!!3`;
+    expect(restoreArrows(puzzle.givens, partial)?.game.unlocked).toBe(false);
+    expect(restoreArrows(puzzle.givens, `${way}!!3`)?.game.unlocked).toBe(true);
+    expect(checkSolution("meikyuu", puzzle.size, puzzle.givens, `${way!.slice(0, -1)}!${ids}`, puzzle.level).ok).toBe(false);
+    expect(checkSolution("meikyuu", puzzle.size, puzzle.givens, `${way}~1!${ids}`, puzzle.level).ok).toBe(false);
+  });
+});
 
 describe("meikyuu's sizes are the package's words for how big a maze is", () => {
   it("are four, in the package's order, numbered from 1", () => {
@@ -267,7 +329,7 @@ describe("meikyuu's tall levels are the package's second list, kept under their 
       expect(meikyuuLevelCount(size)).toBe(256);
       expect(meikyuuLevelsAt(size)).toHaveLength(256);
     }
-    expect(MEIKYUU_EVERY_SIZE).toHaveLength(102);
+    expect(MEIKYUU_EVERY_SIZE).toHaveLength(104);
     // No size is two things: the four are under a hundred and the tall ones are not.
     expect(MEIKYUU_SIZES.some(isMeikyuuTall)).toBe(false);
     expect(isMeikyuuSize(610)).toBe(false);

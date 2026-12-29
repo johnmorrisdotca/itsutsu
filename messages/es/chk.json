@@ -89,6 +89,7 @@
     "swapsLeft": "quedan intercambios",
     "notLevelSize": "los datos iniciales no son un nivel de ese tamaño",
     "notMaze": "los datos iniciales no son un laberinto",
+    "arrowsLeft": "Quedan flechas.",
     "notLineThrough": "eso no es una línea por el laberinto",
     "lineNoGoal": "la línea no llega a la meta",
     "notBoardSize": "los datos iniciales no son un tablero de ese tamaño",

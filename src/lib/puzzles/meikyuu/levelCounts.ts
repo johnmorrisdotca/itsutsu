@@ -1,5 +1,5 @@
 import type { OrdinaryLevel, PuzzleLevel } from "../puzzles.types";
-import { isMeikyuuColossal, isMeikyuuSize, isMeikyuuSolid, MEIKYUU_COLOSSAL_SIZES, MEIKYUU_EVERY_SIZE, MEIKYUU_SIZES, MEIKYUU_SOLID_SIZES, MEIKYUU_TALL_SIZES } from "./sizes";
+import { isMeikyuuColossal, isMeikyuuSize, isMeikyuuSolid, MEIKYUU_ARROW_SIZE, MEIKYUU_MIXED_SIZE, MEIKYUU_COLOSSAL_SIZES, MEIKYUU_SIZES, MEIKYUU_SOLID_SIZES, MEIKYUU_TALL_SIZES } from "./sizes";
 
 /**
  * HOW MANY LEVELS A MEIKYUU SIZE HAS, AND WHICH THIRD A LEVEL SITS IN, with
@@ -23,9 +23,11 @@ export const MEIKYUU_COLOSSAL_LEVELS_A_SIZE = 128;
 /** The levels in each size of a solid: 64, four blocks of sixteen (`MEIKYUU_SOLID_PER_LIST` in the package). */
 export const MEIKYUU_SOLID_LEVELS_A_SIZE = 64;
 
-export const MEIKYUU_LEVEL_COUNTS: Readonly<Record<number, number>> = Object.fromEntries(
-  MEIKYUU_EVERY_SIZE.map((size) => [size, isMeikyuuColossal(size) ? MEIKYUU_COLOSSAL_LEVELS_A_SIZE : isMeikyuuSolid(size) ? MEIKYUU_SOLID_LEVELS_A_SIZE : MEIKYUU_LEVELS_A_SIZE]),
-);
+export const MEIKYUU_LEVEL_COUNTS: Readonly<Record<number, number>> = {
+  [MEIKYUU_ARROW_SIZE]: 300,
+  [MEIKYUU_MIXED_SIZE]: 100,
+  ...Object.fromEntries([...MEIKYUU_SIZES, ...MEIKYUU_TALL_SIZES, ...MEIKYUU_COLOSSAL_SIZES, ...MEIKYUU_SOLID_SIZES].map((size) => [size, isMeikyuuColossal(size) ? MEIKYUU_COLOSSAL_LEVELS_A_SIZE : isMeikyuuSolid(size) ? MEIKYUU_SOLID_LEVELS_A_SIZE : MEIKYUU_LEVELS_A_SIZE])),
+};
 
 /** How many levels the four sizes have between them, and how many the six tall ones: read from the sizes, never typed into copy. */
 export const MEIKYUU_SQUARE_LEVELS_TOTAL = MEIKYUU_SIZES.length * MEIKYUU_LEVELS_A_SIZE;

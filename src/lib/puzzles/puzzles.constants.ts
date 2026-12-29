@@ -11,8 +11,8 @@ import { SPIDER_MOVES_MOST } from "./spider/check";
 import { layoutFor } from "@johnmorrisdotca/jarajara";
 import { SUIDO_CODE_MOST, SUIDO_LEVEL_SIZES } from "./suido/sizes";
 import { thousands } from "../ui/thousands";
-import { MEIKYUU_COLOSSAL_LEVELS_A_SIZE, MEIKYUU_COLOSSAL_LEVELS_TOTAL, MEIKYUU_LEVELS_A_SIZE, MEIKYUU_SOLID_LEVELS_A_SIZE, MEIKYUU_SOLID_LEVELS_TOTAL, MEIKYUU_SQUARE_LEVELS_TOTAL, MEIKYUU_TALL_LEVELS_TOTAL } from "./meikyuu/levelCounts";
-import { MEIKYUU_EVERY_SIZE, MEIKYUU_SIZES, MEIKYUU_SOLID_KANJI, MEIKYUU_SOLID_SIZES, MEIKYUU_TALL_SHAPES, meikyuuSizeLabel, meikyuuSolidOf } from "./meikyuu/sizes";
+import { MEIKYUU_COLOSSAL_LEVELS_A_SIZE, MEIKYUU_LEVEL_COUNTS, MEIKYUU_LEVELS_A_SIZE, MEIKYUU_SOLID_LEVELS_A_SIZE } from "./meikyuu/levelCounts";
+import { MEIKYUU_ARROW_SIZE, MEIKYUU_MIXED_SIZE, MEIKYUU_EVERY_SIZE, MEIKYUU_SIZES, MEIKYUU_SOLID_KANJI, MEIKYUU_SOLID_SIZES, MEIKYUU_TALL_SHAPES, meikyuuSizeLabel, meikyuuSolidOf } from "./meikyuu/sizes";
 import { TOBIISHI_LEVELS_A_SIZE } from "./tobiishi/levelCounts";
 import { TOBIISHI_SIZES, tobiishiSizeLabel } from "./tobiishi/sizes";
 import { JIRAI_DISPLAY, JIRAI_LEVEL_BLURBS, JIRAI_SIZE_NAMES, JIRAI_SPEC } from "./jirai/jirai.constants";
@@ -108,7 +108,7 @@ export const MEIKYUU_SOLID_NAMES = {
   "heart": "Heart"
 } as const;
 
-const MEIKYUU_LEVELS_TOTAL = MEIKYUU_SQUARE_LEVELS_TOTAL + MEIKYUU_TALL_LEVELS_TOTAL + MEIKYUU_COLOSSAL_LEVELS_TOTAL + MEIKYUU_SOLID_LEVELS_TOTAL;
+const MEIKYUU_LEVELS_TOTAL = Object.values(MEIKYUU_LEVEL_COUNTS).reduce((total, count) => total + count, 0);
 /** The tall sizes as a person reads them, "6×9, 8×12 and so on to 20×30". */
 const MEIKYUU_TALL_RANGE = `${MEIKYUU_TALL_SHAPES[0]![0]}×${MEIKYUU_TALL_SHAPES[0]![1]} to ${MEIKYUU_TALL_SHAPES.at(-1)![0]}×${MEIKYUU_TALL_SHAPES.at(-1)![1]}`;
 
@@ -781,6 +781,8 @@ export const PUZZLE_SIZE_NAMES: Record<PuzzleKind, Record<number, { label: strin
     4: { label: "Huge", kanji: "巨大" },
     // The two colossal mazes (`meikyuu/sizes.ts`): the square one is size 5, the big number on its tile, and the tall one is 64×96, which its picture says.
     5: { label: "Colossal", kanji: "超巨大" },
+    [MEIKYUU_ARROW_SIZE]: { label: "Arrows", kanji: "矢印" },
+    [MEIKYUU_MIXED_SIZE]: { label: "Mixed", kanji: "混合" },
     6496: { label: "Colossal tall", kanji: "超巨大縦" },
     // The tall mazes, by width and height (`meikyuu/sizes.ts`): the tile's picture says "6×9", so its name is a word for how much maze there is.
     609: { label: "Tiny", kanji: "極小" },
@@ -973,6 +975,7 @@ export const PUZZLE_DISPLAY: Record<PuzzleKind, VariantCopy> = {
       "The 16×16 Giant has sixteen symbols: 1 to 9, then A to G for 10 to 16. The 25×25 Colossus has twenty-five: A to P for 10 to 25. Type the letter, or press its key.",
       "There is no guessing at the easy level: every cell can be found by reasoning from what is already there. Medium and hard ask you to try something and see.",
       "The clock starts on your first entry and stops when the last cell is right. Check tells you how many cells are wrong, never which.",
+      "In 300 arrow levels, tap arrows with a clear way out. A blocked arrow costs one of your three hearts. In 100 mixed levels, reach the maze goal to unlock the grey arrows. Clear every arrow to win.",
     ],
     board:
       "9×9 with 3×3 boxes is the puzzle everybody knows. 4×4 with 2×2 boxes is over in a minute and is the one to give a child; 6×6 with boxes two rows tall and three wide sits between. 16×16, the Giant, has boxes four by four and the letters A to G after 9; it is best on a tablet or a computer, where its cells are big enough to tap. 25×25, the Colossus, has boxes five by five and runs on to the letter P; on a phone you zoom in and move about it, and an easy one is still found by looking alone.",
@@ -1480,7 +1483,7 @@ export const PUZZLE_DISPLAY: Record<PuzzleKind, VariantCopy> = {
   meikyuu: {
     label: "Meikyuu",
     kanji: "迷宮",
-    tagline: `Draw a line through a maze from the start to the goal, with your finger or the mouse. ${thousands(MEIKYUU_LEVELS_TOTAL)} levels, in squares, hexagons, triangles, circles and shapes cut out of them, tall ones for a phone held upright, colossal ones of about ten thousand cells, and mazes over a cube, a sphere and other solids that you turn to follow your line.`,
+    tagline: `Draw a line through a maze from the start to the goal, with your finger or the mouse. ${thousands(MEIKYUU_LEVELS_TOTAL)} levels, in squares, hexagons, triangles, circles and shapes cut out of them, tall ones for a phone held upright, colossal ones of about ten thousand cells, and mazes over a cube, a sphere and other solids that you turn to follow your line. There are also arrows and mixed puzzles.`,
     inspiredBy: "the maze drawn through with a pencil, from its start to its goal",
     alsoKnownAs: ["Maze", "Labyrinth", "迷路"],
     origin:
@@ -1493,7 +1496,7 @@ export const PUZZLE_DISPLAY: Record<PuzzleKind, VariantCopy> = {
       "Undo takes back your last stroke and Restart clears the line. The keyboard works too: the arrow keys step the line, and Backspace undoes.",
       "Over a solid, the maze is on the whole surface of a cube, a sphere, a die of any number of sides or a shape such as a heart, a star, a cross or a ring, and you see one side of it at a time. Draw as you would, and turn the solid by dragging anywhere that is not the end of your line, with two fingers, with the arrow buttons, or with Face me, which brings the end of your line round to face you. When your line reaches the edge of the side you can see, the solid turns by itself, so the line can cross from one face to the next without letting go. Turn only makes every drag turn the solid.",
       "Stone: when a passage is a dead end, you can shut it with a stone. Press Stone and tap a cell beside your line, or hold a finger on it, or hold Shift and press an arrow key at the end of your line. A stone goes at most two cells along the passages from your line, only so many at once, and the line cannot enter it. Tap a stone to take it up. A stone is only a help for you and is never part of your answer.",
-      `Fixed levels: ${thousands(MEIKYUU_LEVELS_TOTAL)} of them, the same for everybody: ${MEIKYUU_LEVELS_A_SIZE} in each of four sizes, ${MEIKYUU_LEVELS_A_SIZE} in each of six tall ones, and ${MEIKYUU_COLOSSAL_LEVELS_A_SIZE} in each of two colossal ones, and ${MEIKYUU_SOLID_LEVELS_A_SIZE} in each of five sizes of eighteen solids, each size ordered from easy to hard so that no level is easier than the one before. A level has no hint and no clock to run out, so a time on it is one anybody can be compared with.`,
+      `Fixed levels: ${thousands(MEIKYUU_LEVELS_TOTAL)} of them, the same for everybody: ${MEIKYUU_LEVELS_A_SIZE} in each of four sizes, ${MEIKYUU_LEVELS_A_SIZE} in each of six tall ones, and ${MEIKYUU_COLOSSAL_LEVELS_A_SIZE} in each of two colossal ones, and ${MEIKYUU_SOLID_LEVELS_A_SIZE} in each of five sizes of eighteen solids, plus 300 arrow levels and 100 mixed levels, each set ordered from easy to hard so that no level is easier than the one before. A level has no hint and no clock to run out, so a time on it is one anybody can be compared with.`,
       "The clock starts with your first stroke, and the level is solved the moment the line reaches the goal, with every key picked up.",
     ],
     board:

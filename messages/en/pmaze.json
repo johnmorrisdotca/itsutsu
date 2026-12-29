@@ -42,6 +42,13 @@
       "peg": "{quantity, plural, =1 {{count} peg} other {{count} pegs}}"
     },
     "meikyuu": {
+      "arrowSets": "300 arrow levels and 100 mixed levels",
+      "arrowHow": "Tap an arrow with a clear way out. A blocked arrow costs one heart.",
+      "mixedHow": "Reach the maze goal to unlock the grey arrows. Clear all the arrows to win.",
+      "maze": "Maze",
+      "arrow": "Arrow {number}",
+      "remaining": "Arrows left {count} · Hearts {hearts}",
+      "lost": "Press Restart to try again.",
       "shelfTall": "Tall, for a phone held upright",
       "shelfColossal": "Colossal, about ten thousand cells: a square box, then a tall one",
       "shelfSolid": "Over a die: all five sizes of each together",

@@ -181,8 +181,11 @@ export const MEIKYUU_SOLID_KANJI: Readonly<Record<MeikyuuSolidKind, string>> = {
 const STEP_WORDS: Readonly<Record<MeikyuuSolidStep, PhraseKey>> = { small: "puzzle.size.small", medium: "puzzle.size.medium", large: "puzzle.size.large", huge: "puzzle.size.huge", colossal: "puzzle.size.colossal" };
 const SIZE_WORDS: Readonly<Record<MeikyuuSizeWord, PhraseKey>> = { small: "puzzle.size.small", medium: "puzzle.size.medium", large: "puzzle.size.large", huge: "puzzle.size.huge" };
 
-/** Every size a Meikyuu level comes in: the four, the six tall ones, the two colossal ones, then the solids'. */
-export const MEIKYUU_EVERY_SIZE: readonly number[] = [...MEIKYUU_SIZES, ...MEIKYUU_TALL_SIZES, ...MEIKYUU_COLOSSAL_SIZES, ...MEIKYUU_SOLID_SIZES];
+export const MEIKYUU_ARROW_SIZE = 81;
+export const MEIKYUU_MIXED_SIZE = 82;
+export const MEIKYUU_ARROW_SIZES: readonly number[] = [MEIKYUU_ARROW_SIZE, MEIKYUU_MIXED_SIZE];
+
+export const MEIKYUU_EVERY_SIZE: readonly number[] = [...MEIKYUU_SIZES, ...MEIKYUU_TALL_SIZES, ...MEIKYUU_COLOSSAL_SIZES, ...MEIKYUU_SOLID_SIZES, ...MEIKYUU_ARROW_SIZES];
 
 /** The shape of the box a tall maze is played in, width over height as it is made: two columns to three rows. */
 export const MEIKYUU_TALL_RATIO = 2 / 3;
@@ -204,13 +207,15 @@ export function meikyuuTallShape(size: number): { width: number; height: number 
   return at < 0 ? null : { width: MEIKYUU_TALL_SHAPES[at]![0], height: MEIKYUU_TALL_SHAPES[at]![1] };
 }
 
-/** Whether a number is one of the sizes the levels come in, square or tall. */
+/** Whether a number names a set of levels. */
 export function isMeikyuuSize(size: number): boolean {
   return MEIKYUU_EVERY_SIZE.includes(size);
 }
 
 /** The size as an address writes it: 2 for the second of the four, "6x9" for a tall one, "cube-medium" for a solid, so a link says what it is. */
 export function meikyuuSizeInAddress(size: number): string {
+  if (size === MEIKYUU_ARROW_SIZE) return "arrows";
+  if (size === MEIKYUU_MIXED_SIZE) return "mixed";
   const solid = meikyuuSolidOf(size);
   if (solid !== null) return `${solid.kind}-${solid.step}`;
   const tall = meikyuuTallShape(size);
@@ -219,6 +224,8 @@ export function meikyuuSizeInAddress(size: number): string {
 
 /** A size read from an address: `2`, `6x9` or `cube-medium`; null for anything that is none of them. */
 export function meikyuuSizeFromAddress(text: string): number | null {
+  if (text === "arrows") return MEIKYUU_ARROW_SIZE;
+  if (text === "mixed") return MEIKYUU_MIXED_SIZE;
   // The solid's name may have a hyphen in it (`rhombic-dodecahedron-medium`): the step is what follows the last.
   const solid = /^([a-z-]+)-([a-z]+)$/.exec(text);
   if (solid !== null) {
@@ -243,6 +250,8 @@ export function meikyuuSizeOfWord(word: MeikyuuSizeWord): number {
 
 /** What a page says of a size: "Small", "Tall 6×9" for a tall one, "Colossal" and "Colossal tall 64×96" for the two colossal ones, "Medium cube" for a solid's. */
 export function meikyuuSizeLabel(size: number, say: Say = translatorFor(DEFAULT_LOCALE)): string {
+  if (size === MEIKYUU_ARROW_SIZE) return say("puzzle.size.arrows");
+  if (size === MEIKYUU_MIXED_SIZE) return say("puzzle.size.mixed");
   const solid = meikyuuSolidOf(size);
   if (solid !== null) return say("puzzle.size.solid", { step: say(STEP_WORDS[solid.step]), solid: say.locale === "de" ? say(SOLID_WORDS[solid.kind]) : say(SOLID_WORDS[solid.kind]).toLowerCase() });
   if (size === MEIKYUU_COLOSSAL_SIZE) return say("puzzle.size.colossal");
@@ -256,5 +265,6 @@ export function meikyuuSizeLabel(size: number, say: Say = translatorFor(DEFAULT_
 /** A size said inside a sentence, with its noun: "small size", "tall 6×9 size", "the medium cube". */
 export function meikyuuSizeInWords(size: number, say: Say = translatorFor(DEFAULT_LOCALE)): string {
   const label = say.locale === "de" ? meikyuuSizeLabel(size, say) : meikyuuSizeLabel(size, say).toLowerCase();
+  if (MEIKYUU_ARROW_SIZES.includes(size)) return label;
   return say(isMeikyuuSolid(size) ? "puzzle.size.inWordsSolid" : "puzzle.size.inWords", { size: label });
 }

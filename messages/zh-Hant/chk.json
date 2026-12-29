@@ -89,6 +89,7 @@
     "swapsLeft": "還能繼續交換",
     "notLevelSize": "題目給定的內容不是這個大小的關卡",
     "notMaze": "題目給定的內容不是迷宮",
+    "arrowsLeft": "還有箭頭未移除。",
     "notLineThrough": "那不是穿過迷宮的一條路線",
     "lineNoGoal": "路線沒有到達終點",
     "notBoardSize": "題目給定的內容不是這個大小的棋盤",

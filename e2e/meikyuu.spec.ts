@@ -1,8 +1,10 @@
 import { expect, test, type Browser, type BrowserContext, type Page } from "@playwright/test";
 
-import { MEIKYUU_MAZE_LEVELS } from "@johnmorrisdotca/meikyuu/levels";
+import { clearArrows, unlockArrows } from "@johnmorrisdotca/meikyuu";
+import { MEIKYUU_ARROW_LEVELS, MEIKYUU_MAZE_LEVELS, MEIKYUU_MIXED_LEVELS } from "@johnmorrisdotca/meikyuu/levels";
 
 import { mySolvePath, PUZZLE_SLUGS } from "../src/lib/gomoku/slugs";
+import { arrowPuzzle } from "../src/lib/puzzles/meikyuu/arrows";
 import { MEIKYUU_LEVEL_COUNTS, MEIKYUU_LEVELS_A_SIZE } from "../src/lib/puzzles/meikyuu/levelCounts";
 import { encodeCells } from "../src/lib/puzzles/meikyuu/steps";
 import { PUZZLE_DISPLAY } from "../src/lib/puzzles/puzzles.constants";
@@ -69,6 +71,46 @@ test.describe("Meikyuu, for a reader with no account", () => {
 });
 
 test.describe("the Meikyuu levels", () => {
+  for (const [name, level] of [["arrows", MEIKYUU_ARROW_LEVELS[0]!], ["mixed", MEIKYUU_MIXED_LEVELS[0]!]] as const) {
+    test(`starts and clears the first ${name} level from its own set`, async ({ browser, baseURL }) => {
+      const { context, page, email } = await aMember(browser, baseURL, name);
+      try {
+        await page.goto(`${AT}/new`);
+        await ready(page, "puzzle-set-up");
+        await page.getByTestId("meikyuu-shape-arrows").click();
+        await expect(page.getByTestId("set-up-size-name")).toHaveText(["Arrows", "Mixed"]);
+        if (name === "mixed") await page.getByTestId("set-up-size").last().click();
+        await expect(page.getByTestId("meikyuu-preview")).toHaveAttribute("data-maze", level.code);
+        await expect(page.getByTestId("meikyuu-preview-maze").locator(".mk-arrow").first()).toBeVisible();
+        await page.getByTestId("puzzle-solve").click();
+        await expect(page).toHaveURL(`${AT}/play?size=${name}&level=easy&seed=1`);
+        const board = page.getByTestId("meikyuu-arrows");
+        const status = page.getByTestId("meikyuu-arrow-status");
+        const { game } = arrowPuzzle(level.code)!;
+        if (name === "mixed") {
+          await expect(status).toHaveAttribute("data-unlocked", "false");
+          await board.locator('[data-locked="true"]').first().press("Enter");
+          await expect(status).toHaveAttribute("data-hearts", "3");
+          await page.getByTestId("meikyuu-unlock").click();
+          const placed = await placedMaze(page);
+          await drawThrough(page, placed, wayThrough(placed));
+          await expect(status).toHaveAttribute("data-unlocked", "true");
+          await expect(page.getByTestId("puzzle-play")).toHaveAttribute("data-solved", "false");
+        }
+        for (const id of clearArrows(unlockArrows(game)).taken) {
+          await board.locator(`[data-id="${id}"]`).press("Enter");
+        }
+        await expect(page.getByTestId("puzzle-done")).toContainText("Solved");
+        await page.getByTestId("puzzle-all-levels").click();
+        await page.locator('[data-testid="meikyuu-level"][data-level="1"]').click();
+        await expect(page.getByTestId("meikyuu-preview")).toHaveAttribute("data-state", "solved");
+      } finally {
+        await context.close();
+        await removeMember(email);
+      }
+    });
+  }
+
   test("the set-up draws the chosen level's maze live, in four sizes, and Start plays the level chosen", async ({ browser, baseURL }) => {
     const { context, page, email } = await aMember(browser, baseURL, "setup");
     try {

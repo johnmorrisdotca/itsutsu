@@ -417,6 +417,16 @@
       "on": "2026-10-06"
     }
   },
+  "puzzle.size.arrows": {
+    "of": "b7bacd1a85a3",
+    "back": "Arrows",
+    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+  },
+  "puzzle.size.mixed": {
+    "of": "1b76c104f489",
+    "back": "Mixed",
+    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+  },
   "puzzle.size.colossal": {
     "of": "eed47c7b705b",
     "back": "Colossal",

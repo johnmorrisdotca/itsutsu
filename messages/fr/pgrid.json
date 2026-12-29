@@ -82,6 +82,8 @@
       "tobiishiFinished": "Comment cela s’est terminé : un seul pion restant, dans le but, par les sauts qui ont été faits.",
       "tobiishiWorkedOut": "Résolu avant que ses sauts soient conservés. Chaque niveau a une solution, voici donc celle à partir de laquelle il a été créé.",
       "tobiishiDealt": "Ses sauts sont gardés secrets, voici donc le plateau tel qu’il a été distribué.",
+      "arrowsFinished": "Toutes les flèches ont été retirées.",
+      "arrowsDealt": "Le plateau au départ.",
       "meikyuuFinished": "Comment cela s’est terminé : la ligne tracée du départ jusqu’au but.",
       "meikyuuWorkedOut": "Résolu avant que sa ligne soit conservée. Chaque labyrinthe du site a un seul chemin, voici donc ce chemin.",
       "meikyuuDealt": "Sa ligne est gardée secrète, voici donc le labyrinthe tel qu’il a été distribué.",

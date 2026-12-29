@@ -200,6 +200,8 @@
               "3": ["Groß", "Large"],
               "4": ["Riesig", "Huge"],
               "5": ["Kolossal", "Colossal"],
+              "81": ["Pfeile", "Arrows"],
+              "82": ["Gemischt", "Mixed"],
               "609": ["Hoch 6×9", "Tall 6×9"],
               "812": ["Hoch 8×12", "Tall 8×12"],
               "1015": ["Hoch 10×15", "Tall 10×15"],

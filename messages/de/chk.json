@@ -89,6 +89,7 @@
     "swapsLeft": "es sind noch Tauschzüge übrig",
     "notLevelSize": "die Vorgaben sind kein Level dieser Größe",
     "notMaze": "die Vorgaben sind kein Labyrinth",
+    "arrowsLeft": "Es sind noch Pfeile übrig.",
     "notLineThrough": "das ist keine Linie durch das Labyrinth",
     "lineNoGoal": "die Linie erreicht das Ziel nicht",
     "notBoardSize": "die Vorgaben sind kein Brett dieser Größe",

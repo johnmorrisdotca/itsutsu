@@ -20,7 +20,7 @@ export type PlacedMaze = { maze: Maze; at: (cell: number) => { x: number; y: num
 /** The maze on the play screen, with where each of its cells is on the page now. */
 export async function placedMaze(page: Page): Promise<PlacedMaze> {
   const code = await page.getByTestId("puzzle-play").getAttribute("data-maze");
-  const recipe = code === null ? null : parseRecipe(code);
+  const recipe = code === null ? null : parseRecipe(code.split("|").at(-1)!);
   expect(recipe, `the play screen names no maze (${code})`).not.toBeNull();
   const maze = buildMaze(recipe!);
   const svg = page.locator('[data-testid="meikyuu-board"] svg').first();

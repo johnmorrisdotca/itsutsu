@@ -695,6 +695,11 @@
       "on": "2026-12-15"
     }
   },
+  "chk.arrowsLeft": {
+    "of": "43db7bcc7660",
+    "back": "The arrows are not cleared.",
+    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+  },
   "chk.notLineThrough": {
     "of": "2eca81f4f606",
     "back": "that is not a line through the maze",

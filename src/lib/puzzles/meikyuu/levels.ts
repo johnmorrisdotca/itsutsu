@@ -5,7 +5,8 @@ import type { MeikyuuSolidLevel } from "@johnmorrisdotca/meikyuu/3d/levels/all";
 
 import type { Puzzle } from "../puzzles.types";
 import { isMeikyuuLevelAt, meikyuuLevelBand } from "./levelCounts";
-import { isMeikyuuColossal, isMeikyuuSolid, MEIKYUU_COLOSSAL_SIZE, MEIKYUU_COLOSSAL_SIZES, MEIKYUU_COLOSSAL_TALL_SIZE, isMeikyuuTall, MEIKYUU_EVERY_SIZE, MEIKYUU_SIZES, MEIKYUU_SOLID_KINDS, MEIKYUU_SOLID_SIZES, MEIKYUU_SOLID_STEPS, MEIKYUU_TALL_SIZES, meikyuuSizeOfWord, meikyuuSolidOf, meikyuuSolidSize, meikyuuTallSize, type MeikyuuSolidKind, type MeikyuuSolidStep } from "./sizes";
+import { MEIKYUU_ARROW_SIZE, MEIKYUU_MIXED_SIZE, MEIKYUU_ARROW_SIZES, isMeikyuuColossal, isMeikyuuSolid, MEIKYUU_COLOSSAL_SIZE, MEIKYUU_COLOSSAL_SIZES, MEIKYUU_COLOSSAL_TALL_SIZE, isMeikyuuTall, MEIKYUU_EVERY_SIZE, MEIKYUU_SIZES, MEIKYUU_SOLID_KINDS, MEIKYUU_SOLID_SIZES, MEIKYUU_SOLID_STEPS, MEIKYUU_TALL_SIZES, meikyuuSizeOfWord, meikyuuSolidOf, meikyuuSolidSize, meikyuuTallSize, type MeikyuuSolidKind, type MeikyuuSolidStep } from "./sizes";
+import { arrowSolution } from "./arrows";
 import { encodeWay } from "./way";
 
 export { nextLevelLabel } from "../fixedLevel";
@@ -13,7 +14,7 @@ export { nextLevelLabel } from "../fixedLevel";
 /**
  * MEIKYUU'S LEVELS ON THE SITE: the package's own (`@johnmorrisdotca/meikyuu`,
  * an open-source package, github.com/johnmorrisdotca/meikyuu), read here as the
- * four sizes of the maze list and handed to the site as puzzles.
+ * four maze sizes and the two arrow sets.
  *
  * A level is not made from a seed as a board is: level 12 at Small is one maze
  * for every player on every day, so a time on it can be compared with anybody's.
@@ -21,8 +22,8 @@ export { nextLevelLabel } from "../fixedLevel";
  * kept run and race carry which puzzle it is; for Meikyuu the seed IS the
  * level's number in its size, 1 up to the size's count.
  *
- * ONE LIST, FOUR SIZES. The package's list is one module (about 60 KB, the
- * recipes of all 1,024 mazes), fetched only when a puzzle is made, in a browser
+ * The first list holds 1,024 mazes, 300 arrow boards and 100 mixed boards.
+ * It is fetched only when a puzzle is made, in a browser
  * as a script of its own (`typeof window`, as `wordData.ts` says why); a server
  * reads it through `levelsModule.ts`. A level says its own size (the package's
  * word for its cells) and its place in it (`inSize`, 1 to 256), and that order
@@ -30,12 +31,12 @@ export { nextLevelLabel } from "../fixedLevel";
  * are the same on every machine.
  */
 export type MeikyuuLevelRow = {
-  /** Its place in the package's whole list of maze levels, from 1. */
+  /** Its place in the package's list, from 1. */
   readonly number: number;
-  /** The recipe as one short word (`square:12x9:wilson:to-goal:48213`): a maze, never a drawing. */
+  /** The recipe for the board. */
   readonly code: string;
   readonly cells: number;
-  /** About how many cells a person draws to solve it (`measureMaze`). */
+  /** The package's measure of the work to solve this level. */
   readonly effort: number;
   /** The effort on a scale of 1 to 100. */
   readonly rating: number;
@@ -89,8 +90,11 @@ async function importColossalList(): Promise<ColossalPackage> {
 const SOLID_DICE_FILE: readonly string[] = ["prism", "trapezohedron", "dodecahedron", "rhombic-dodecahedron", "bipyramid", "icositetrahedron", "triacontahedron"];
 const SOLID_SHAPES_FILE: readonly string[] = ["box", "cross", "ring", "torus", "star", "heart"];
 
-/** The package's list split into the four sizes, each level at the place it says it has in its size. */
+/** The four maze sizes and the two arrow sets share one download. */
 function split(list: Package): void {
+  for (const [size, levels] of [[MEIKYUU_ARROW_SIZE, list.MEIKYUU_ARROW_LEVELS], [MEIKYUU_MIXED_SIZE, list.MEIKYUU_MIXED_LEVELS]] as const) {
+    bySize.set(size, levels.map(({ number, code, effort, rating }) => ({ number, code, effort, rating, cells: 0, score: 0 })));
+  }
   const rows = new Map<number, MeikyuuLevelRow[]>();
   for (const level of list.MEIKYUU_MAZE_LEVELS as readonly MeikyuuMazeLevel[]) {
     const size = meikyuuSizeOfWord(level.size);
@@ -246,8 +250,8 @@ export function meikyuuLevelPuzzle(size: number, level: number): Puzzle {
   // An address naming no level is read as the first, never as an error in render.
   const number = isMeikyuuLevelAt(size, level) ? level : 1;
   const row = meikyuuLevelsAt(size)[number - 1]!;
-  const solution = encodeWay(row.code);
-  if (solution === null) throw new Error(`Meikyuu level ${number} at size ${size} (${row.code}) is not a maze.`);
+  const solution = MEIKYUU_ARROW_SIZES.includes(size) ? arrowSolution(row.code) : encodeWay(row.code);
+  if (solution === null) throw new Error(`Meikyuu level ${number} at size ${size} (${row.code}) has no solution.`);
   return { kind: "meikyuu", size, level: meikyuuLevelBand(size, number), seed: number, givens: row.code, solution };
 }
 

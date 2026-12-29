@@ -89,6 +89,7 @@
     "swapsLeft": "교환이 남아 있어요",
     "notLevelSize": "주어진 문제가 그 크기의 레벨이 아니에요",
     "notMaze": "주어진 문제가 미로가 아니에요",
+    "arrowsLeft": "화살표가 남아 있어요.",
     "notLineThrough": "미로를 지나는 선이 아니에요",
     "lineNoGoal": "선이 목표에 닿지 않아요",
     "notBoardSize": "주어진 문제가 그 크기의 판이 아니에요",

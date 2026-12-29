@@ -82,6 +82,8 @@
       "tobiishiFinished": "Am Ende blieb nach den gespielten Sprüngen ein Stift im Zielloch.",
       "tobiishiWorkedOut": "Gelöst, bevor seine Sprünge gespeichert wurden. Jedes Level hat eine Lösung, also ist dies die, aus der es erstellt wurde.",
       "tobiishiDealt": "Das Brett zeigt die Anfangsstellung. Die Sprünge werden ausgeblendet.",
+      "arrowsFinished": "Alle Pfeile entfernt.",
+      "arrowsDealt": "Das Brett zu Beginn.",
       "meikyuuFinished": "So endete es: die Linie vom Start zum Ziel.",
       "meikyuuWorkedOut": "Gelöst, bevor seine Linie gespeichert wurde. Jedes Labyrinth hier hat einen Weg hindurch, also ist dies dieser Weg.",
       "meikyuuDealt": "Das Labyrinth wird ohne Lösungsweg angezeigt.",

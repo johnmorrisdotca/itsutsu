@@ -42,6 +42,13 @@
       "peg": "{quantity, plural, one {{count} cheville} other {{count} chevilles}}"
     },
     "meikyuu": {
+      "arrowSets": "300 niveaux de flèches et 100 niveaux mixtes",
+      "arrowHow": "Touchez une flèche dont la voie est libre. Une flèche bloquée coûte un cœur.",
+      "mixedHow": "Atteignez la sortie du labyrinthe pour débloquer les flèches grises. Retirez toutes les flèches pour gagner.",
+      "maze": "Labyrinthe",
+      "arrow": "Flèche {number}",
+      "remaining": "Flèches restantes {count} · Cœurs {hearts}",
+      "lost": "Appuyez sur Recommencer pour réessayer.",
       "shelfTall": "Hauts, pour un téléphone tenu à la verticale",
       "shelfColossal": "Colossaux, environ dix mille cases : une boîte carrée, puis une haute",
       "shelfSolid": "Sur un dé : les cinq tailles de chacun ensemble",

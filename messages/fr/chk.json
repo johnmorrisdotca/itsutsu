@@ -89,6 +89,7 @@
     "swapsLeft": "il reste des échanges",
     "notLevelSize": "les données de départ ne sont pas un niveau de cette taille",
     "notMaze": "il faut fournir un labyrinthe au départ",
+    "arrowsLeft": "Il reste des flèches.",
     "notLineThrough": "il faut tracer un chemin dans le labyrinthe",
     "lineNoGoal": "la ligne n’atteint pas l’arrivée",
     "notBoardSize": "les données de départ ne sont pas un plateau de cette taille",

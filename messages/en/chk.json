@@ -89,6 +89,7 @@
     "swapsLeft": "there are swaps left",
     "notLevelSize": "the givens are not a level of that size",
     "notMaze": "the givens are not a maze",
+    "arrowsLeft": "The arrows are not cleared.",
     "notLineThrough": "that is not a line through the maze",
     "lineNoGoal": "the line does not reach the goal",
     "notBoardSize": "the givens are not a board of that size",

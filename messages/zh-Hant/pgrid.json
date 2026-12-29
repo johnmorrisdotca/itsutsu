@@ -82,6 +82,8 @@
       "tobiishiFinished": "重播跳躍後的終局：終點洞裡只剩一顆棋子。",
       "tobiishiWorkedOut": "在保存跳躍紀錄之前就解開了。每個關卡都有答案，所以這就是製作它時所依據的答案。",
       "tobiishiDealt": "跳躍紀錄沒有保存，這裡顯示初始棋盤。",
+      "arrowsFinished": "已移除所有箭頭。",
+      "arrowsDealt": "開始時的棋盤。",
       "meikyuuFinished": "結束的樣子：從起點畫到終點的線。",
       "meikyuuWorkedOut": "在保存線條之前就解開了。這裡的每個迷宮都只有一條通路，所以這就是那條路。",
       "meikyuuDealt": "畫線紀錄沒有保存，這裡顯示初始迷宮。",

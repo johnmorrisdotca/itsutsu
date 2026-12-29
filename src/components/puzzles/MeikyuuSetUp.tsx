@@ -12,7 +12,7 @@ import { PressLabel } from "@/components/ui/PressLabel";
 import { BUTTON_BASE, BUTTON_QUIET, PLAY_BUTTON } from "@/components/ui/ui.constants";
 import { meikyuuBlockOf, meikyuuBlockRange, meikyuuBlocksIn, meikyuuLevelCount } from "@/lib/puzzles/meikyuu/levelCounts";
 import { loadMeikyuuLevelsFor, meikyuuLevelsAt, meikyuuLevelsLoaded } from "@/lib/puzzles/meikyuu/levels";
-import { isMeikyuuColossal, isMeikyuuSolid, isMeikyuuTall, MEIKYUU_COLOSSAL_SIZE, MEIKYUU_COLOSSAL_SIZES, MEIKYUU_SIZES, MEIKYUU_SOLID_SHELVES, MEIKYUU_SOLID_STEPS, MEIKYUU_TALL_SIZES, meikyuuSizeLabel, meikyuuSolidOf, meikyuuSolidShelfOf, meikyuuSolidSize, meikyuuSolidTiles, meikyuuTallShape, type MeikyuuSolidStep } from "@/lib/puzzles/meikyuu/sizes";
+import { MEIKYUU_ARROW_SIZES, MEIKYUU_ARROW_SIZE, MEIKYUU_MIXED_SIZE, isMeikyuuColossal, isMeikyuuSolid, isMeikyuuTall, MEIKYUU_COLOSSAL_SIZE, MEIKYUU_COLOSSAL_SIZES, MEIKYUU_SIZES, MEIKYUU_SOLID_SHELVES, MEIKYUU_SOLID_STEPS, MEIKYUU_TALL_SIZES, meikyuuSizeLabel, meikyuuSolidOf, meikyuuSolidShelfOf, meikyuuSolidSize, meikyuuSolidTiles, meikyuuTallShape, type MeikyuuSolidStep } from "@/lib/puzzles/meikyuu/sizes";
 import { progressOf, type SolvedLevels } from "@/lib/puzzles/meikyuu/completion";
 import type { PhraseKey } from "@/lib/i18n/i18n.constants";
 import { PUZZLE_SIZE_NAMES } from "@/lib/puzzles/puzzles.constants";
@@ -36,9 +36,9 @@ const TALL_SHELF = 4;
 const SHELF_NAMES: readonly PhraseKey[] = ["pmaze.meikyuu.solidShelfOne", "pmaze.meikyuu.solidShelfTwo", "pmaze.meikyuu.solidShelfThree", "pmaze.meikyuu.solidShelfFour", "pmaze.meikyuu.solidShelfFive"];
 
 /** The four shapes of the set-up: the squares and shapes, the tall mazes, the colossal ones, and the mazes over a solid. */
-type Shape = "square" | "tall" | "colossal" | "solid";
+type Shape = "square" | "tall" | "colossal" | "solid" | "arrows";
 
-const SHAPES: readonly Shape[] = ["square", "tall", "colossal", "solid"];
+const SHAPES = ["square", "tall", "colossal", "solid"] as const;
 
 /** A tall size as it is read, "20×30". */
 function sizeFrom(size: number): string {
@@ -87,7 +87,7 @@ export function MeikyuuSetUp({
   const sizeLabel = (each: number) => meikyuuSizeLabel(each, say);
   const hydrated = useHydrated();
   const [size, setSize] = useState(initialSize);
-  const shapeOf = (each: number): Shape => (isMeikyuuSolid(each) ? "solid" : isMeikyuuColossal(each) ? "colossal" : isMeikyuuTall(each) ? "tall" : "square");
+  const shapeOf = (each: number): Shape => (MEIKYUU_ARROW_SIZES.includes(each) ? "arrows" : isMeikyuuSolid(each) ? "solid" : isMeikyuuColossal(each) ? "colossal" : isMeikyuuTall(each) ? "tall" : "square");
   const shape = shapeOf(size);
   /* A solid and its step (small, medium, large); the tiles are the four solids at this step, and the step is chosen under them. */
   const solid = meikyuuSolidOf(size);
@@ -97,6 +97,7 @@ export function MeikyuuSetUp({
   const tall = shape === "tall";
   /* The size last chosen of each shape, so turning to another shape and back leaves it where it was. */
   const [lastOf, setLastOf] = useState<Record<Shape, number>>({
+    arrows: shape === "arrows" ? initialSize : MEIKYUU_ARROW_SIZE,
     square: shape === "square" ? initialSize : MEIKYUU_SIZES[0]!,
     tall: shape === "tall" ? initialSize : MEIKYUU_TALL_SIZES[0]!,
     colossal: shape === "colossal" ? initialSize : MEIKYUU_COLOSSAL_SIZE,
@@ -147,7 +148,7 @@ export function MeikyuuSetUp({
   const count = meikyuuLevelCount(size);
   /* HOW FAR THROUGH EACH SIZE ON SHOW: the account's solves, which the page read once for every size, and this browser's, joined (`completion.ts`). */
   const solidTiles = meikyuuSolidTiles(step, shelf);
-  const shownSizes = shape === "solid" ? solidTiles : shape === "colossal" ? MEIKYUU_COLOSSAL_SIZES : tall ? tallShown : MEIKYUU_SIZES;
+  const shownSizes = shape === "arrows" ? MEIKYUU_ARROW_SIZES : shape === "solid" ? solidTiles : shape === "colossal" ? MEIKYUU_COLOSSAL_SIZES : tall ? tallShown : MEIKYUU_SIZES;
   const account: SolvedLevels = Object.fromEntries(Object.entries(solved).map(([each, levels]) => [Number(each), Object.keys(levels).map(Number)]));
   const progress = progressOf(shownSizes, account, hydrated && ready ? keptSolvedLevels(shownSizes) : null);
   const whole = progress.find((row) => row.size === size)?.complete === true;
@@ -214,8 +215,17 @@ export function MeikyuuSetUp({
                 </button>
               ))}
             </div>
+            <button
+              type="button"
+              className={`${MEIKYUU_CHOICE} ${shape === "arrows" ? PICK_CHIP_OPEN : PICK_CHIP_SHUT}`}
+              aria-pressed={shape === "arrows"}
+              onClick={() => chooseSize(lastOf.arrows)}
+              data-testid="meikyuu-shape-arrows"
+            >
+              {say("pmaze.meikyuu.arrowSets")}
+            </button>
           </fieldset>
-          <BoardPicker value={size} sizes={shape === "solid" ? solidTiles : shape === "colossal" ? MEIKYUU_COLOSSAL_SIZES : tall ? tallShown : MEIKYUU_SIZES} onChange={chooseSize} names={PUZZLE_SIZE_NAMES.meikyuu} beside legend={say(shape === "solid" ? "pmaze.options.legendSolid" : "pmaze.options.legendSize")} />
+          <BoardPicker value={size} sizes={shownSizes} numerals={shape === "arrows" ? { [MEIKYUU_ARROW_SIZE]: "→", [MEIKYUU_MIXED_SIZE]: "⇄" } : undefined} onChange={chooseSize} names={PUZZLE_SIZE_NAMES.meikyuu} beside legend={say(shape === "arrows" ? "pmaze.meikyuu.arrowSets" : shape === "solid" ? "pmaze.options.legendSolid" : "pmaze.options.legendSize")} />
           {/* Two rows under the tiles, kept whatever shape is chosen, so choosing one moves nothing: the press that turns the shelf (the tall sizes' second shelf, or the next shelf of solids), and a solid's five steps. */}
           <div className="flex w-full flex-col items-center gap-1.5" data-testid="meikyuu-under-tiles">
             <div className="flex w-full justify-center">
@@ -265,7 +275,7 @@ export function MeikyuuSetUp({
       <div className={SET_UP_OPTIONS_AND_PLAY}>
         <SetUpSection title={say("pset.options")} kanji="設定" testId="puzzle-settings">
           <p className="text-xs text-muted" data-testid="puzzle-size-note">
-            {words.copy.levelsNote}
+            {shape === "arrows" ? say(size === MEIKYUU_MIXED_SIZE ? "pmaze.meikyuu.mixedHow" : "pmaze.meikyuu.arrowHow") : words.copy.levelsNote}
           </p>
           {/* The colours of the preview above and of every maze drawn after it (`MeikyuuColours`). */}
           <MeikyuuColours className="self-start" />
@@ -280,7 +290,7 @@ export function MeikyuuSetUp({
           </Link>
           {/* What the level Start plays is, before it is started. The room four rows of chips take (four of 1.375rem and three gaps of 0.375rem), chips being a fixed width so that two to a row is the most a narrow column holds: a long solid's name, the rhombic dodecahedron's, wraps the chips onto a third row on a phone, and the screen must not change height when one is chosen. */}
           <div className="min-h-[6.625rem]" data-testid="meikyuu-chips-room">
-            {row === undefined ? null : <MeikyuuLevelChips code={row.code} cells={row.cells} score={row.score} level={chosen} />}
+            {row === undefined || shape === "arrows" ? null : <MeikyuuLevelChips code={row.code} cells={row.cells} score={row.score} level={chosen} />}
           </div>
           <p className="text-xs text-muted" data-testid="meikyuu-kept-where">
             {say(hasAccount ? "pmaze.keptAccount" : "pmaze.keptBrowser")}

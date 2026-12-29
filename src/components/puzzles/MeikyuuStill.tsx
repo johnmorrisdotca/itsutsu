@@ -3,6 +3,8 @@
 import { useEffect, useState } from "react";
 import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { loadMeikyuuPackage, MEIKYUU_LOOK } from "@/lib/puzzles/meikyuu/browser";
+import { arrowPuzzle } from "@/lib/puzzles/meikyuu/arrows";
+import { parseArrowRecipe, parseMixedRecipe } from "@johnmorrisdotca/meikyuu";
 import { decodeWay } from "@/lib/puzzles/meikyuu/steps";
 
 import { packageLanguage } from "./mazeWords";
@@ -28,6 +30,11 @@ const FRAME_SIDE = 9;
  */
 export function MeikyuuStill(props: Parameters<typeof FlatStill>[0]) {
   // A maze over a solid has four parts to its recipe (`cube:7:prim:48213`) and a flat one five: the solid is looked at in a board of its own (`SolidStill`).
+  if (parseMixedRecipe(props.code) !== null) {
+    if (props.solved && !props.picture) return <FlatStill {...props} code={props.code.split("|")[1]!} way={null} />;
+    return <FlatStill {...props} />;
+  }
+  if (parseArrowRecipe(props.code) !== null) return <FlatStill {...props} />;
   if (props.code.split(":").length === 4) return <SolidStill code={props.code} way={props.way} solved={props.solved} testId={props.testId} picture={props.picture} />;
   return <FlatStill {...props} />;
 }
@@ -64,6 +71,13 @@ function FlatStill({
     let live = true;
     void loadMeikyuuPackage().then(({ rules, draw }) => {
       if (!live) return;
+      const arrows = arrowPuzzle(code);
+      if (arrows !== null) {
+        const { game } = arrows;
+        const present = solved ? game.present.map(() => false) : game.present;
+        setDrawn({ code, svg: draw.drawArrows(game.board, { board: MEIKYUU_LOOK, present, unlocked: solved || game.unlocked, standalone: true, label, language: packageLanguage(locale) }) });
+        return;
+      }
       const recipe = rules.parseRecipe(code);
       if (recipe === null) return;
       const maze = rules.buildMaze(recipe);

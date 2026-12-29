@@ -82,6 +82,8 @@
       "tobiishiFinished": "끝난 모습: 말뚝 하나가 목표에 남았고, 그때까지 뛴 만큼 뛰었어요.",
       "tobiishiWorkedOut": "뛴 기록이 저장되기 전에 풀었어요. 모든 레벨에는 정답이 있으므로 이것이 그 판을 만든 원래 정답이에요.",
       "tobiishiDealt": "뛴 순서가 저장되지 않아 시작 배치를 보여 줘요.",
+      "arrowsFinished": "화살표를 모두 없앴어요.",
+      "arrowsDealt": "처음 보드의 모습이에요.",
       "meikyuuFinished": "끝난 모습: 출발에서 목표까지 그은 선이에요.",
       "meikyuuWorkedOut": "선이 저장되기 전에 풀었어요. 여기 있는 모든 미로에는 지나가는 길이 하나뿐이므로 이것이 그 길이에요.",
       "meikyuuDealt": "그린 선이 저장되지 않아 처음 미로를 보여 줘요.",

@@ -82,6 +82,8 @@
       "tobiishiFinished": "Cómo terminó: una ficha restante, en la meta, con los saltos que se hicieron.",
       "tobiishiWorkedOut": "Resuelto antes de guardar sus saltos. Cada nivel tiene una solución, así que esta es aquella con la que se creó.",
       "tobiishiDealt": "Sus saltos se reservan, así que este es el tablero tal como se repartió.",
+      "arrowsFinished": "Se han quitado todas las flechas.",
+      "arrowsDealt": "El tablero al principio.",
       "meikyuuFinished": "Cómo terminó: la línea dibujada desde la salida hasta la meta.",
       "meikyuuWorkedOut": "Resuelto antes de guardar su línea. Cada laberinto de aquí tiene un camino de salida, así que este es ese camino.",
       "meikyuuDealt": "Su línea se reserva, así que este es el laberinto tal como se repartió.",

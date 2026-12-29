@@ -82,6 +82,8 @@
       "tobiishiFinished": "结局：只剩一个棋子，在终点上，是用做过的那些跳完成的。",
       "tobiishiWorkedOut": "在保存它的跳之前就已解出。每个关卡都有解，所以这就是它出题时用的那个解。",
       "tobiishiDealt": "它的跳被留着没公开，所以这是最初的棋盘。",
+      "arrowsFinished": "已移除所有箭头。",
+      "arrowsDealt": "开始时的棋盘。",
       "meikyuuFinished": "结局：从起点画到终点的线。",
       "meikyuuWorkedOut": "在保存它的线之前就已解出。这里的每个迷宫都只有一条通路，所以这就是那条路。",
       "meikyuuDealt": "它的线被留着没公开，所以这是最初的迷宫。",

@@ -89,6 +89,7 @@
     "swapsLeft": "还有剩余的交换次数",
     "notLevelSize": "给定的内容不是这个大小的关卡",
     "notMaze": "给定的内容不是迷宫",
+    "arrowsLeft": "还有箭头未移除。",
     "notLineThrough": "那不是穿过迷宫的线",
     "lineNoGoal": "这条线没有到达终点",
     "notBoardSize": "给定的内容不是这个大小的棋盘",

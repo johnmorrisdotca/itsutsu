@@ -2,6 +2,8 @@ import { solutionOf } from "@johnmorrisdotca/meikyuu";
 
 import type { PuzzleCheck } from "../puzzles.types";
 import { meikyuuLevelOfBoard } from "./levels";
+import { arrowPuzzle, checkArrows } from "./arrows";
+import { MEIKYUU_ARROW_SIZES } from "./sizes";
 import { decodeWay, mazeOf } from "./way";
 import { no } from "@/lib/puzzles/puzzleReasons";
 
@@ -16,6 +18,7 @@ import { no } from "@/lib/puzzles/puzzleReasons";
  */
 export function checkMeikyuu(size: number, givens: string, answer: string): PuzzleCheck {
   if (meikyuuLevelOfBoard(size, givens) === null) return no("chk.notLevelSize");
+  if (MEIKYUU_ARROW_SIZES.includes(size)) return checkArrows(givens, answer) ? { ok: true } : no("chk.arrowsLeft");
   const maze = mazeOf(givens);
   if (maze === null) return no("chk.notMaze");
   const way = decodeWay(maze, answer);
@@ -24,8 +27,11 @@ export function checkMeikyuu(size: number, givens: string, answer: string): Puzz
   return { ok: true };
 }
 
-/** The cells on the way through the maze a recipe makes, which is the work in it: each is drawn once. Nought for a recipe that is no maze. */
+/** Count one move per arrow and one per cell on the path. */
 export function meikyuuWay(givens: string): number {
-  const maze = mazeOf(givens);
-  return maze === null ? 0 : solutionOf(maze).length;
+  const arrows = arrowPuzzle(givens);
+  const count = arrows?.game.present.length ?? 0;
+  if (arrows?.mazeCode === null) return count;
+  const maze = mazeOf(arrows?.mazeCode ?? givens);
+  return maze === null ? 0 : count + solutionOf(maze).length;
 }

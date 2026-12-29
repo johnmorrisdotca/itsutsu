@@ -3,7 +3,7 @@ import { KUNIATE_SIZE_NAMES } from "../../puzzles/kuniate/kuniate.constants";
 import { AGENT_READ_2026_10_06, type JaCases, type JaLine, type JaNode } from "../copyJa.types";
 import { KUMIMOJI_HANDS, KUMIMOJI_WILDS } from "../../puzzles/kumimoji/tiles.constants";
 import { SCRAMBLE_LENGTHS } from "../../puzzles/cube/generate";
-import { MEIKYUU_EVERY_SIZE, meikyuuSizeLabel, meikyuuSolidOf, MEIKYUU_COLOSSAL_SIZE, MEIKYUU_COLOSSAL_TALL_SHAPE, MEIKYUU_COLOSSAL_TALL_SIZE, meikyuuTallShape } from "../../puzzles/meikyuu/sizes";
+import { MEIKYUU_ARROW_SIZE, MEIKYUU_MIXED_SIZE, MEIKYUU_EVERY_SIZE, meikyuuSizeLabel, meikyuuSolidOf, MEIKYUU_COLOSSAL_SIZE, MEIKYUU_COLOSSAL_TALL_SHAPE, MEIKYUU_COLOSSAL_TALL_SIZE, meikyuuTallShape } from "../../puzzles/meikyuu/sizes";
 import type { PuzzleKind, PuzzleLevel } from "../../puzzles/puzzles.types";
 import { TOBIISHI_SIZES, tobiishiSizeLabel } from "../../puzzles/tobiishi/sizes";
 
@@ -234,7 +234,7 @@ const SOLID_NAMES: Readonly<Record<string, string>> = {
   heart: "ハート",
 };
 const SOLID_STEPS: Readonly<Record<string, string>> = { small: "小", medium: "中", large: "大", huge: "巨大", colossal: "超巨大" };
-const MAZE_SIZES: Readonly<Record<number, string>> = { 1: "小", 2: "中", 3: "大", 4: "巨大" };
+const MAZE_SIZES: Readonly<Record<number, string>> = { 1: "小", 2: "中", 3: "大", 4: "巨大", [MEIKYUU_ARROW_SIZE]: "矢印", [MEIKYUU_MIXED_SIZE]: "混合" };
 
 /** A maze's size as a Japanese sentence names it: the kanji its tile carries, or the solid and its step. */
 function mazeSizeJa(size: number): string {

@@ -10,11 +10,12 @@ import { nextLevelLabel } from "@/lib/puzzles/fixedLevel";
 import { completesSize } from "@/lib/puzzles/meikyuu/completion";
 import { meikyuuLevelCount } from "@/lib/puzzles/meikyuu/levelCounts";
 import { meikyuuLevelsAt, meikyuuLevelsLoaded } from "@/lib/puzzles/meikyuu/levels";
-import { isMeikyuuSolid, isMeikyuuTall, meikyuuSizeInAddress, meikyuuSizeLabel } from "@/lib/puzzles/meikyuu/sizes";
+import { MEIKYUU_ARROW_SIZES, isMeikyuuSolid, isMeikyuuTall, meikyuuSizeInAddress, meikyuuSizeLabel } from "@/lib/puzzles/meikyuu/sizes";
 import type { Puzzle } from "@/lib/puzzles/puzzles.types";
 import { readyMark, useHydrated } from "@/lib/ui/hydrated";
 
 import { meikyuuWords } from "./mazeWords";
+import { MeikyuuArrows } from "./MeikyuuArrows";
 import { MeikyuuBoard, type MeikyuuHandle, type MeikyuuReading } from "./MeikyuuBoard";
 import { MeikyuuColours } from "./MeikyuuColours";
 import { MeikyuuLevelChips } from "./MeikyuuLevelChips";
@@ -82,6 +83,7 @@ export function MeikyuuSolve({
   const { kind, size, seed: level } = puzzle;
   const count = meikyuuLevelCount(size);
   const tall = isMeikyuuTall(size);
+  const arrows = MEIKYUU_ARROW_SIZES.includes(size);
   /* A maze over a solid (`SolidBoard`): the solid is turned as well as drawn on, so the presses under it are Turn's and not the zoom pad's Move. */
   const solid = isMeikyuuSolid(size);
   const row = meikyuuLevelsLoaded(size) ? meikyuuLevelsAt(size)[level - 1] : undefined;
@@ -115,16 +117,20 @@ export function MeikyuuSolve({
     latest.current = { begin, finish, startedAt, done };
   });
   const handedIn = useRef(false);
-  const told = (next: MeikyuuReading) => {
-    setReading(next);
-    if (next.run !== null) setWay(next.run);
+  const record = (run: string | null, answer: string | null, started: boolean) => {
+    if (run !== null) setWay(run);
     const now = latest.current;
     if (now.done !== null || handedIn.current) return;
-    if (now.startedAt === null && next.cells >= 2) now.begin();
-    if (next.solved && next.way !== null) {
+    if (now.startedAt === null && started) now.begin();
+    if (answer !== null) {
       handedIn.current = true;
-      void now.finish(next.way, now.begin());
+      void now.finish(answer, now.begin());
     }
+  };
+
+  const told = (next: MeikyuuReading) => {
+    setReading(next);
+    record(next.run, next.solved ? next.way : null, next.cells >= 2);
   };
 
   // The last stroke of a big maze is drawn zoomed in on the goal. Once it is solved the whole maze comes back into view with its line, so a finished maze is read as a map and not left in a corner of it.
@@ -148,7 +154,7 @@ export function MeikyuuSolve({
       {meikyuuSizeLabel(size, say)} · {say("puzzle.level.number", { number: String(level) })} <span className="text-xs">{say("pmaze.ofCount", { count: String(count) })}</span>
     </>
   );
-  const chips = row === undefined ? null : <MeikyuuLevelChips code={row.code} cells={row.cells} score={row.score} level={level} />;
+  const chips = arrows || row === undefined ? null : <MeikyuuLevelChips code={row.code} cells={row.cells} score={row.score} level={level} />;
 
   if (reviewing && onward !== undefined) {
     // The level as it was solved: the way through it, drawn as a won line, and the ways on.
@@ -233,17 +239,19 @@ export function MeikyuuSolve({
     </>
   );
   return (
-    <section className={`${PLAY_SURFACE} flex flex-col gap-4`} data-testid="puzzle-play" data-kind={kind} data-seed={level} data-level={level} data-maze={puzzle.givens} data-cells={cells} data-solved={reading?.solved === true ? "true" : "false"} {...readyMark(hydrated)}>
+    <section className={`${PLAY_SURFACE} flex flex-col gap-4`} data-testid="puzzle-play" data-kind={kind} data-seed={level} data-level={level} data-maze={puzzle.givens} data-cells={cells} data-solved={arrows ? done !== null && !done.outOfTime : reading?.solved === true} {...readyMark(hydrated)}>
       <SolveHeader puzzle={puzzle} elapsedMs={elapsedMs} pausing={pausing} asked={asked} />
       <SolvePaused pausing={pausing}>
-        {solid ? (
+        {arrows ? (
+          <MeikyuuArrows code={puzzle.givens} progress={resumed?.progress ?? ""} live={live} stones={stoneLimit} onChange={record} />
+        ) : solid ? (
           <SolidBoard code={puzzle.givens} way={resumed?.progress ?? ""} locked={!live} stones={stoneLimit} onChange={told} handle={handle} />
         ) : (
           <MeikyuuBoard code={puzzle.givens} tall={tall} way={resumed?.progress ?? ""} locked={!live} stones={stoneLimit} onChange={told} handle={handle} />
         )}
       </SolvePaused>
       {chips}
-      {done === null ? (
+      {done === null ? arrows ? null : (
         <div className="flex flex-col gap-2">
           <div className="flex flex-wrap items-center gap-x-3 gap-y-2" data-testid="meikyuu-controls">
             <div className="flex flex-wrap gap-1.5" role="group" aria-label={say("pmaze.theLine")}>
@@ -283,10 +291,14 @@ export function MeikyuuSolve({
       ) : (
         <>
           {/* Zoom, Fit and Move (and a solid's turns) stay: the finished maze is a map, and a phone has no other way to move it. */}
-          <div className="flex flex-wrap items-center gap-x-3 gap-y-2" data-testid="meikyuu-controls" data-finished="true">
-            {viewPad}
-          </div>
-          <MeikyuuColours className="self-start" />
+          {arrows ? null : (
+            <>
+              <div className="flex flex-wrap items-center gap-x-3 gap-y-2" data-testid="meikyuu-controls" data-finished="true">
+                {viewPad}
+              </div>
+              <MeikyuuColours className="self-start" />
+            </>
+          )}
           {tall ? <MeikyuuWayUp className="self-start" /> : null}
           {/* A size finished is cheered in a line, never a window. */}
           {lastOfSize && race === null && !done.outOfTime ? (

@@ -7,6 +7,8 @@ import { solutionOf as pictureSolution } from "./pictureLogic/solve";
 import { checkSuidoAnswer } from "@johnmorrisdotca/suido";
 import { suidoAnswerOf } from "./suido/solve";
 import { solutionOf as hitofudeSolution } from "./hitofude/solve";
+import { arrowSolution } from "./meikyuu/arrows";
+import { MEIKYUU_ARROW_SIZES } from "./meikyuu/sizes";
 import { encodeWay } from "./meikyuu/way";
 import { tobiishiChallengeOf, tobiishiRefOfCode } from "./tobiishi/levels";
 import { encodeAnswer } from "./tobiishi/way";
@@ -79,7 +81,7 @@ function searchAnswer(kind: PuzzleKind, size: number, givens: string): string | 
       return suidoAnswerOf(givens, size);
     case "meikyuu":
       // A maze has exactly one way through, found again from its recipe.
-      return encodeWay(givens);
+      return MEIKYUU_ARROW_SIZES.includes(size) ? arrowSolution(givens) : encodeWay(givens);
     case "tobiishi": {
       // A level always has the answer it was made from, found again from its name; any other run to the goal is as good, and this is the one that can be shown.
       const ref = tobiishiRefOfCode(givens);

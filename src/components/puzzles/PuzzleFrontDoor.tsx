@@ -139,7 +139,7 @@ export async function PuzzleFrontDoor({ kind }: { kind: PuzzleKind }) {
               {kind === PUZZLE_KINDS.meikyuu ? (
                 <>
                   <span className="text-xs text-muted" data-testid="meikyuu-levels-line">
-                    {meikyuuWords(say.locale).copy.levelsLine}
+                    {meikyuuWords(say.locale).copy.levelsLine} {say("pmaze.meikyuu.arrowSets")}
                   </span>
                   {/* How many of each size are solved: every level is open, and this is what there is to finish. At request time, in a Suspense of its own, so the page stays prerendered. */}
                   <Suspense fallback={<MeikyuuProgressLine />}>

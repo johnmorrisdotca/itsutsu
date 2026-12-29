@@ -49,7 +49,7 @@ import { PatienceReplay } from "./PatienceReplay";
 import { SolitaireReplay } from "./SolitaireReplay";
 import { CubeReplay } from "./CubeReplay";
 import { SuidoBoard } from "./SuidoBoard";
-import { isMeikyuuTall } from "@/lib/puzzles/meikyuu/sizes";
+import { MEIKYUU_ARROW_SIZES, isMeikyuuTall } from "@/lib/puzzles/meikyuu/sizes";
 import { MeikyuuColours } from "./MeikyuuColours";
 import { MeikyuuStill } from "./MeikyuuStill";
 import { TobiishiStill } from "./TobiishiStill";
@@ -159,7 +159,7 @@ export function FinishedPuzzle({
         </div>
         <MeikyuuColours className="self-start" />
         <p className="text-sm text-muted" data-testid={`solve-note-${state}`}>
-          {say(MEIKYUU_NOTES[state]!)}
+          {say(MEIKYUU_ARROW_SIZES.includes(size) ? (state === "dealt" ? "pgrid.note.arrowsDealt" : "pgrid.note.arrowsFinished") : MEIKYUU_NOTES[state]!)}
         </p>
       </Focused>
     );

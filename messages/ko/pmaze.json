@@ -42,6 +42,13 @@
       "peg": "{quantity, plural, other {말뚝 {count}개}}"
     },
     "meikyuu": {
+      "arrowSets": "화살표 300단계와 혼합 100단계",
+      "arrowHow": "앞이 트인 화살표를 누르세요. 다른 화살표에 막히면 하트가 하나 줄어요.",
+      "mixedHow": "미로의 목표에 도착하면 회색 화살표의 잠금이 풀려요. 모든 화살표를 없애면 성공이에요.",
+      "maze": "미로",
+      "arrow": "화살표 {number}",
+      "remaining": "남은 화살표 {count} · 하트 {hearts}",
+      "lost": "다시 시작을 눌러 도전하세요.",
       "shelfTall": "세로형, 세워서 든 휴대폰용",
       "shelfColossal": "거대, 약 만 칸: 정사각형 상자 다음 세로형 상자",
       "shelfSolid": "주사위 하나에 크기 다섯 가지를 함께",

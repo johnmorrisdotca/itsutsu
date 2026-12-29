@@ -42,6 +42,13 @@
       "peg": "{quantity, plural, =1 {{count} clavija} other {{count} clavijas}}"
     },
     "meikyuu": {
+      "arrowSets": "300 niveles de flechas y 100 niveles mixtos",
+      "arrowHow": "Toque una flecha con el camino libre. Una flecha bloqueada cuesta un corazón.",
+      "mixedHow": "Llegue a la meta del laberinto para desbloquear las flechas grises. Quite todas las flechas para ganar.",
+      "maze": "Laberinto",
+      "arrow": "Flecha {number}",
+      "remaining": "Flechas restantes {count} · Corazones {hearts}",
+      "lost": "Pulse Reiniciar para volver a intentarlo.",
       "shelfTall": "Alto, para un teléfono sostenido en vertical",
       "shelfColossal": "Colosal, unas diez mil celdas: una caja cuadrada y después una alta",
       "shelfSolid": "Por dado: los cinco tamaños de cada uno juntos",

@@ -4,7 +4,7 @@ import { useEffect, useMemo, useState } from "react";
 import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { progressOf, solidProgressOf, type SolvedLevels } from "@/lib/puzzles/meikyuu/completion";
 import { everyMeikyuuLevelLoaded, loadEveryMeikyuuLevels } from "@/lib/puzzles/meikyuu/levels";
-import { MEIKYUU_COLOSSAL_SIZES, MEIKYUU_SIZES, MEIKYUU_SOLID_DICE, MEIKYUU_SOLID_SHAPES, MEIKYUU_SOLID_SIZES, MEIKYUU_TALL_SIZES, meikyuuSizeLabel } from "@/lib/puzzles/meikyuu/sizes";
+import { MEIKYUU_COLOSSAL_SIZES, MEIKYUU_SIZES, MEIKYUU_SOLID_DICE, MEIKYUU_SOLID_SHAPES, MEIKYUU_ARROW_SIZES, MEIKYUU_EVERY_SIZE, MEIKYUU_TALL_SIZES, meikyuuSizeLabel } from "@/lib/puzzles/meikyuu/sizes";
 import { useHydrated } from "@/lib/ui/hydrated";
 
 import { meikyuuWords } from "./mazeWords";
@@ -32,11 +32,12 @@ export function MeikyuuProgressLine({ account = null }: { account?: SolvedLevels
       live = false;
     };
   }, [hydrated]);
-  const device = hydrated && everyMeikyuuLevelLoaded() ? keptSolvedLevels([...MEIKYUU_SIZES, ...MEIKYUU_TALL_SIZES, ...MEIKYUU_COLOSSAL_SIZES, ...MEIKYUU_SOLID_SIZES]) : null;
+  const device = hydrated && everyMeikyuuLevelLoaded() ? keptSolvedLevels(MEIKYUU_EVERY_SIZE) : null;
   const squares = useMemo(() => progressOf(MEIKYUU_SIZES, account, device), [account, device]);
   const tall = useMemo(() => progressOf(MEIKYUU_TALL_SIZES, account, device), [account, device]);
   const colossal = useMemo(() => progressOf(MEIKYUU_COLOSSAL_SIZES, account, device), [account, device]);
   const dice = useMemo(() => solidProgressOf(MEIKYUU_SOLID_DICE, account, device), [account, device]);
+  const arrows = useMemo(() => progressOf(MEIKYUU_ARROW_SIZES, account, device), [account, device]);
   const shapes = useMemo(() => solidProgressOf(MEIKYUU_SOLID_SHAPES, account, device), [account, device]);
   return (
     <section className="flex flex-col gap-2" aria-label={words.progress.yours} data-testid="meikyuu-front-progress">
@@ -48,6 +49,8 @@ export function MeikyuuProgressLine({ account = null }: { account?: SolvedLevels
       <MeikyuuProgress rows={colossal} label={sizeLabel} className="max-w-sm" />
       <p className="pt-1 text-xs text-muted">{say("pmaze.meikyuu.shelfSolid")}</p>
       <MeikyuuProgress rows={dice} label={sizeLabel} className="max-w-sm" />
+      <p className="pt-1 text-xs text-muted">{say("pmaze.meikyuu.arrowSets")}</p>
+      <MeikyuuProgress rows={arrows} label={sizeLabel} className="max-w-sm" />
       <p className="pt-1 text-xs text-muted">{say("pmaze.meikyuu.shelfShapes")}</p>
       <MeikyuuProgress rows={shapes} label={sizeLabel} className="max-w-sm" />
     </section>

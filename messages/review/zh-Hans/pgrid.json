@@ -594,6 +594,16 @@
       "on": "2026-12-15"
     }
   },
+  "pgrid.note.arrowsFinished": {
+    "of": "1745d9c62205",
+    "back": "All arrows cleared.",
+    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+  },
+  "pgrid.note.arrowsDealt": {
+    "of": "731d067e1e77",
+    "back": "The board as it started.",
+    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+  },
   "pgrid.note.meikyuuFinished": {
     "of": "0377954b0d80",
     "back": "How it ended: the line drawn from the start to the goal.",

@@ -15,6 +15,8 @@ import type { CellState } from "./pictureLogic/pictureLogic.types";
 import { layoutFor } from "@johnmorrisdotca/jarajara";
 import { cubeMovesFit } from "./cube/check";
 import { suidoCodeFits } from "./suido/check";
+import { arrowRunFits } from "./meikyuu/arrowRun";
+import { MEIKYUU_ARROW_SIZES, MEIKYUU_MIXED_SIZE } from "./meikyuu/sizes";
 import { meikyuuCodeFits } from "./meikyuu/progress";
 import { tobiishiCodeFits } from "./tobiishi/progress";
 import type { MahjongMove } from "@johnmorrisdotca/jarajara";
@@ -163,7 +165,7 @@ export function progressFits(kind: PuzzleKind, size: number, code: string): bool
   // Suido keeps its board as it stands, in the package's own code: every piece facing as it does now (`gameCode`); read against its board when opened.
   if (kind === "suido") return suidoCodeFits(code, size);
   // Meikyuu keeps the line drawn so far, one character a step, as its answer is written; walked on its maze when opened (`meikyuu/way.ts`).
-  if (kind === "meikyuu") return meikyuuCodeFits(code);
+  if (kind === "meikyuu") return MEIKYUU_ARROW_SIZES.includes(size) ? arrowRunFits(code, size === MEIKYUU_MIXED_SIZE) : meikyuuCodeFits(code);
   // Tobiishi keeps the jumps made so far, four characters a jump, as its answer is written; replayed from its level's starting position when opened (`tobiishi/way.ts`).
   if (kind === "tobiishi") return tobiishiCodeFits(code);
   // Solitaire keeps its moves, as its answer is written; replayed from the deal when it is opened.
