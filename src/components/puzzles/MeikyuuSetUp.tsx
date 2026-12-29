@@ -225,10 +225,7 @@ export function MeikyuuSetUp({
               {say("pmaze.meikyuu.arrowSets")}
             </button>
           </fieldset>
-          {/* Two rows of tiles' room whatever shape is chosen: the column can be the taller one, and what is under it must not move. */}
-          <div className="flex w-full justify-center md:min-h-[16.25rem] md:items-start">
-            <BoardPicker value={size} sizes={shownSizes} numerals={shape === "arrows" ? { [MEIKYUU_ARROW_SIZE]: "→", [MEIKYUU_MIXED_SIZE]: "⇄" } : undefined} onChange={chooseSize} names={PUZZLE_SIZE_NAMES.meikyuu} beside legend={say(shape === "arrows" ? "pmaze.meikyuu.arrowSets" : shape === "solid" ? "pmaze.options.legendSolid" : "pmaze.options.legendSize")} />
-          </div>
+          <BoardPicker value={size} sizes={shownSizes} numerals={shape === "arrows" ? { [MEIKYUU_ARROW_SIZE]: "→", [MEIKYUU_MIXED_SIZE]: "⇄" } : undefined} onChange={chooseSize} names={PUZZLE_SIZE_NAMES.meikyuu} beside holdsRows legend={say(shape === "arrows" ? "pmaze.meikyuu.arrowSets" : shape === "solid" ? "pmaze.options.legendSolid" : "pmaze.options.legendSize")} />
           {/* Two rows under the tiles, kept whatever shape is chosen, so choosing one moves nothing: the press that turns the shelf (the tall sizes' second shelf, or the next shelf of solids), and a solid's five steps. */}
           <div className="flex w-full flex-col items-center gap-1.5" data-testid="meikyuu-under-tiles">
             <div className="flex w-full justify-center">

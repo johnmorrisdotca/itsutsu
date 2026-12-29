@@ -7,7 +7,7 @@ import { OneName } from "@/components/i18n/OneName";
 import { BOARD_SIZE_DISPLAY } from "@/lib/gomoku/gomoku.constants";
 
 import { PickMark } from "./PickMark";
-import { PICK_BLOCKS, PICK_BLOCKS_ASIDE, PICK_BOARD_ASIDE, PICK_CARD, PICK_TILE, PICK_TILE_NAME } from "./picker.constants";
+import { PICK_BLOCKS, PICK_BLOCKS_ASIDE, PICK_BLOCKS_ASIDE_HELD, PICK_BOARD_ASIDE, PICK_CARD, PICK_TILE, PICK_TILE_NAME } from "./picker.constants";
 
 /**
  * The board, as big blocks in a row. Board sizes are visual: big blocks lined up
@@ -37,6 +37,7 @@ export function BoardPicker({
   onChange,
   disabled = false,
   beside = false,
+  holdsRows = false,
   names = BOARD_SIZE_DISPLAY,
   legend,
   numerals,
@@ -53,6 +54,8 @@ export function BoardPicker({
   disabled?: boolean;
   /** Standing in a column next to the board's picture, rather than in a row under it. */
   beside?: boolean;
+  /** Keep two rows' room beside the picture, where the number of tiles changes with a choice above them. */
+  holdsRows?: boolean;
   /**
    * What each size is called under its picture. A board game's by default;
    * a puzzle's grid has its own (`PUZZLE_SIZE_NAMES`), since a 9×9 Sudoku is
@@ -95,7 +98,7 @@ export function BoardPicker({
       data-beside={beside ? "true" : "false"}
     >
       <legend className="mb-0.5 text-sm text-ink-soft">{legend ?? say("live.boardLabel")}</legend>
-      <div className={beside ? PICK_BLOCKS_ASIDE : PICK_BLOCKS}>
+      <div className={beside ? (holdsRows ? PICK_BLOCKS_ASIDE_HELD : PICK_BLOCKS_ASIDE) : PICK_BLOCKS}>
         {sizes.map((size) => {
           const copy = names[size];
           return (

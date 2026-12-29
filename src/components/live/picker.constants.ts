@@ -257,6 +257,9 @@ export const PICK_BOARD_ROW_UNDER_FAMILIES = "lg:contents";
  */
 export const PICK_BLOCKS_ASIDE = `${PICK_BLOCKS} md:grid-cols-[repeat(2,6.75rem)] md:grid-rows-none`;
 
+/** Beside the preview, with two rows' room kept from a tablet up however few the tiles: what stands under them does not move. */
+export const PICK_BLOCKS_ASIDE_HELD = `${PICK_BLOCKS} md:grid-cols-[repeat(2,6.75rem)] md:grid-rows-[repeat(2,7.25rem)]`;
+
 /**
  * The line naming what is being set up, at the top of the set-up screen: two
  * lines kept on a phone, where "International Draughts 国際ドラフツ · 10×10
