@@ -171,7 +171,7 @@ export function textOf(authored: unknown): unknown {
   if (typeof authored === "object" && authored !== null) {
     return Object.fromEntries(
       Object.entries(authored)
-        .filter(([key]) => key !== "review" && key !== "ask")
+        .filter(([key]) => key !== "review" && key !== "ask" && key !== "later")
         .map(([key, value]) => [key, textOf(value)]),
     );
   }
