@@ -1661,20 +1661,14 @@
     "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
   },
   "about.catalogue.b": {
-    "of": "d4ac61f1f637",
-    "back": "Most descend from <game freestyle>five in a row</game>, which gave the site its name. For {notLine} games, victory is decided quite differently: flipped discs, pieces captured by jumping, a race from corner to corner, a chain linking two edges, or territory enclosed and then counted. This was not planned at the outset. It is just that in the two households the site honours people also changed games during the evening. They went from Othello to Pente, then to a game whose name nobody could recall. A site devoted solely to making lines would have offered less space than the room whose memory it keeps.",
-    "review": {
-      "by": "agent",
-      "on": "2026-12-15"
-    }
+    "of": "3db403245646",
+    "back": "Most of those board games descend from <game freestyle>five in a row</game>, which gave the site its name. For {notLine} games, victory is decided quite differently: flipped discs, pieces captured by jumping, a race from corner to corner, a chain linking two edges, or territory enclosed and then counted. This was not planned at the outset. It is just that in the two households the site honours people also changed games during the evening. They went from Othello to Pente, then to a game whose name nobody could recall. A site devoted solely to making lines would have offered less space than the room whose memory it keeps.",
+    "ask": "Needs review."
   },
   "about.catalogue.c": {
-    "of": "0f678d7c6854",
-    "back": "Of those {games} games, {ours} are our creations. To our knowledge their rules exist only here. There is the drop game on a board whose edges meet, the one in which a bottom row disappears when full, five in a row with dominoes drawn from a common queue, and the board a quarter of which rotates after every stone. The {others} others are our versions of games published by others. Each one’s rules page gives its original name and that of the person who created it. A site born of other people’s game nights could hardly borrow a game without saying to whom it owes it.",
-    "review": {
-      "by": "agent",
-      "on": "2026-12-15"
-    }
+    "of": "effdd91ea9b2",
+    "back": "Of those {games} board games, {ours} are our creations. To our knowledge their rules exist only here. There is the drop game on a board whose edges meet, the one in which a bottom row disappears when full, five in a row with dominoes drawn from a common queue, and the board a quarter of which rotates after every stone. The {others} others are our versions of games published by others. Each one’s rules page gives its original name and that of the person who created it. A site born of other people’s game nights could hardly borrow a game without saying to whom it owes it.",
+    "ask": "Needs review."
   },
   "about.catalogue.d": {
     "of": "9aecc0714656",
@@ -1705,9 +1699,9 @@
     "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
   },
   "about.numbers.sumCages": {
-    "of": "acf4813a8626",
-    "back": "Japan had Sum Number Place before The Times introduced Killer Sudoku. The numbers inside each dashed outline must add up to the small number in its corner. A pair of cells with a total of three must hold one and two. Check their rows to see which goes where.",
-    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+    "of": "c0ef7e238e01",
+    "back": "Japan had Sum Number Place before The Times introduced Killer Sudoku. The numbers inside each dashed outline must add up to the small number in its corner. A pair of cells with a total of three must hold one and two. Check their rows and columns to see which goes where.",
+    "ask": "Needs review."
   },
   "about.numbers.moreOrLess": {
     "of": "3920e1dfa00a",
@@ -3572,9 +3566,9 @@
     }
   },
   "about.how.chooseBody": {
-    "of": "0e89befe1d1c",
-    "back": "{games} games and {puzzles} in {families} families. Each has its own page with the rules.",
-    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+    "of": "93b2b08d6852",
+    "back": "Choose one of the {games} games that share an engine. Each has its own page with the rules.",
+    "ask": "Needs review."
   },
   "about.how.setUp": {
     "of": "87e4b799e141",

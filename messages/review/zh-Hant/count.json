@@ -101,6 +101,17 @@
       "on": "2026-12-15"
     }
   },
+  "count.puzzleKind.one": {
+    "of": "a58f7b102eab",
+    "back": "{count} kinds of puzzles",
+    "ask": "Needs review.",
+    "unused": "{count} 種謎題"
+  },
+  "count.puzzleKind.other": {
+    "of": "a58f7b102eab",
+    "back": "{count} kinds of puzzles",
+    "ask": "Needs review."
+  },
   "count.step.one": {
     "of": "d0137bd758a7",
     "back": "{count} step",

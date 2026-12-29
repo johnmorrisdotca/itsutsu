@@ -157,6 +157,7 @@ export type CountKey =
   | "count.pair"
   | "count.player"
   | "count.puzzle"
+  | "count.puzzleKind"
   | "count.step"
   | "ctable.climb.giveStatus"
   | "ctable.climb.giveWhy"

@@ -1,5 +1,7 @@
 import { expect, test } from "@playwright/test";
 
+import { about } from "../messages/en/about.json";
+
 // Static, never `await import(...)`: a dynamic import cannot link the .ts files the
 // packages under packages/ import one another by, and the families reach Hitotsu's.
 import { GAME_FAMILIES, familyPagePath } from "../src/lib/gomoku/families";
@@ -89,6 +91,9 @@ test.describe("about", () => {
     const puzzles = EVERY_GAME_KEY.filter(isPuzzleKind).length;
     await expect(section).toContainText(`There are ${EVERY_GAME_KEY.length - puzzles} games and ${puzzles} puzzles here`);
     await expect(section).toContainText(`in ${GAME_FAMILIES.length} families`);
+    const directions = section.getByText("For a puzzle to solve on your own");
+    await expect(directions).toContainText("Cards");
+    await expect(directions).toContainText("Word games");
 
     // One row per family, each leading to that family's page. Looked for
     // inside the table rather than in the section, because the prose above it
@@ -117,7 +122,9 @@ test.describe("about", () => {
         const link = article.getByTestId("game-name");
         await expect(link).toHaveAttribute("data-variant", kind);
         await expect(link).toHaveAttribute("href", gamePath(kind));
-        await expect(article.locator("p")).toHaveText(/\S/);
+        const text = about.numbers[kind as keyof typeof about.numbers];
+        expect(text).toBeTruthy();
+        await expect(article.locator("p")).toHaveText(text);
         const image = article.getByRole("img");
         await expect(image).toHaveAttribute("src", gameArtPath(kind));
         await image.scrollIntoViewIfNeeded();
@@ -233,7 +240,9 @@ test.describe("about", () => {
       const response = await page.goto("/about/start");
       expect(response?.status()).toBe(200);
 
-      await expect(page.getByTestId("about-flow").locator("li")).toHaveCount(6);
+      const steps = page.getByTestId("about-flow").locator("li");
+      await expect(steps).toHaveCount(6);
+      await expect(steps.first()).toContainText(about.how.chooseBody.replace("{games}", String(RULE_VARIANT_LIST.length)));
 
       const beta = page.getByTestId("about-section").filter({ hasText: "In beta, free, and by invitation" });
       await expect(beta).toHaveCount(1);

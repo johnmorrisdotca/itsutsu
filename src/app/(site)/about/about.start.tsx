@@ -3,7 +3,6 @@ import Link from "@/components/ui/Link";
 
 import { FigureTable } from "@/components/about/FigureTable";
 import { StepFlow } from "@/components/about/StepFlow";
-import { GAME_FAMILIES } from "@/lib/gomoku/families";
 import { RULE_VARIANT_LIST } from "@/lib/gomoku/gomoku.constants";
 import { ACTIVE_GAME_LIMIT } from "@/lib/history/activeGames";
 import { SITE_NAME } from "@/lib/i18n/siteName";
@@ -33,7 +32,7 @@ const aGame = (say: Say) => (
       {
         title: say("about.how.choose"),
         kanji: "選ぶ",
-        body: say("about.how.chooseBody", { ...catalogueCounts(say), families: say.number(GAME_FAMILIES.length) }),
+        body: say("about.how.chooseBody", { games: say.number(RULE_VARIANT_LIST.length) }),
       },
       { title: say("about.how.setUp"), kanji: "設定", body: say("about.how.setUpBody") },
       { title: say("about.how.seat"), kanji: "着席", body: say("about.how.seatBody", { bots: String(BOT_TIER_LIST.length) }) },

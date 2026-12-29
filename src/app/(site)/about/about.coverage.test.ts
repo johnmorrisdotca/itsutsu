@@ -105,6 +105,7 @@ describe("the About page's figures", () => {
       games: String(EVERY_GAME_KEY.length - puzzles),
       puzzles: `${puzzles} puzzles`,
     });
+    expect(catalogueCounts(translatorFor("ja")).puzzles).toBe(`${puzzles}種類`);
   });
 
   it("has one article for every puzzle on the Numbers shelf", () => {

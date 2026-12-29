@@ -39,7 +39,7 @@ const PUZZLE_TOTAL = EVERY_GAME_KEY.filter(isPuzzleKind).length;
 export function catalogueCounts(say: Say) {
   return {
     games: say.number(EVERY_GAME_KEY.length - PUZZLE_TOTAL),
-    puzzles: say("count.puzzle", countValues(say.locale, PUZZLE_TOTAL)),
+    puzzles: say("count.puzzleKind", countValues(say.locale, PUZZLE_TOTAL)),
   };
 }
 
@@ -52,8 +52,8 @@ const SET_UPS = RULE_VARIANT_LIST.reduce((total, variant) => total + boardSizesF
 /** Games with a board of their own to choose from, rather than one fixed board. */
 const CHOICE_OF_BOARD = RULE_VARIANT_LIST.filter((variant) => boardSizesFor(variant).length > 1).length;
 
-/** The families devoted to puzzles for one. */
-const PUZZLE_FAMILIES = GAME_FAMILIES.filter((family) => family.games.length > 0 && family.games.every(isPuzzleKind));
+/** Families with at least one puzzle. */
+const PUZZLE_FAMILIES = GAME_FAMILIES.filter((family) => family.games.some(isPuzzleKind));
 
 /** How many of the games are decided by something other than a line of stones. */
 const NOT_A_LINE = RULE_VARIANT_LIST.filter((variant) => {

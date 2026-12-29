@@ -1662,20 +1662,14 @@
     "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
   },
   "about.catalogue.b": {
-    "of": "a4cbfa0b1db5",
-    "back": "Most of them derive from five in a row, which is where the site's name comes from, but {notLine} of them have their winner decided by something quite different: discs that flip, pieces that are jumped over and taken from the board, a race from one corner to another, a chain connecting two sides, or territory that is enclosed and counted. That was not the plan from the start. It happened because the two households this site pays tribute to did not play only one game either. As the evening went on they moved from Othello to Pente to a game whose name no one could remember, and a site with only lines would have been a smaller room than the one it is trying to remember.",
-    "review": {
-      "by": "agent",
-      "on": "2026-10-06"
-    }
+    "of": "3154e759f1e3",
+    "back": "Most of those board games derive from five in a row, which is where the site's name comes from, but {notLine} of them have their winner decided by something quite different: discs that flip, pieces that are jumped over and taken from the board, a race from one corner to another, a chain connecting two sides, or territory that is enclosed and counted. That was not the plan from the start. It happened because the two households this site pays tribute to did not play only one game either. As the evening went on they moved from Othello to Pente to a game whose name no one could remember, and a site with only lines would have been a smaller room than the one it is trying to remember.",
+    "ask": "Needs review."
   },
   "about.catalogue.c": {
-    "of": "1638552b8574",
-    "back": "Of the {games}, {ours} are our own. As far as we know they are rules that exist only here: a drop game played on a board whose edges are joined, one in which a full bottom row disappears, a five in a row played with dominoes taken from a shared queue, and a board in which a quarter of the board turns each time a stone is placed. The remaining {others} are our versions of games that someone else published, and each says so on its own rules page, with its proper name and who devised it. Borrowing a game without saying whose it is would be the one thing a site made out of other people's evenings has no excuse for.",
-    "review": {
-      "by": "agent",
-      "on": "2026-10-06"
-    }
+    "of": "096a37c30b4c",
+    "back": "Of those {games} board games, {ours} are our own. As far as we know they are rules that exist only here: a drop game played on a board whose edges are joined, one in which a full bottom row disappears, a five in a row played with dominoes taken from a shared queue, and a board in which a quarter of the board turns each time a stone is placed. The remaining {others} are our versions of games that someone else published, and each says so on its own rules page, with its proper name and who devised it. Borrowing a game without saying whose it is would be the one thing a site made out of other people's evenings has no excuse for.",
+    "ask": "Needs review."
   },
   "about.catalogue.d": {
     "of": "ae344d439199",
@@ -1706,9 +1700,9 @@
     "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
   },
   "about.numbers.sumCages": {
-    "of": "cf28e525e422",
-    "back": "The British newspaper The Times introduced a puzzle popular in Japan as Sum Number Place under the name Killer Sudoku. Adding the numbers in the cells enclosed by dotted lines gives the number in the corner. If two cells total three, one and two go in them. Look at the horizontal lines and think about which goes where.",
-    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+    "of": "cdd1e771d66b",
+    "back": "The British newspaper The Times introduced a puzzle popular in Japan as Sum Number Place under the name Killer Sudoku. Adding the numbers in the cells enclosed by dotted lines gives the number in the corner. If two cells total three, one and two go in them. Look at the rows and columns and think about which goes where.",
+    "ask": "Needs review."
   },
   "about.numbers.moreOrLess": {
     "of": "c84949ddf433",
@@ -3575,9 +3569,9 @@
     }
   },
   "about.how.chooseBody": {
-    "of": "a2ea3d39e349",
-    "back": "There are {games} kinds of games and {puzzles} in {families} groups. You can read the rules on each page.",
-    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+    "of": "9bca27602d11",
+    "back": "Choose one of the {games} kinds of board games that work the same way. You can read the rules on each page.",
+    "ask": "Needs review."
   },
   "about.how.setUp": {
     "of": "0d8619aae051",
