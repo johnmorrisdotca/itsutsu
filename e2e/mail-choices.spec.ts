@@ -64,10 +64,19 @@ test("Settings offers a row a kind under one switch, at the stated defaults, and
 
     await box(page, "mail-kind-your-turn").check();
     await box(page, "mail-kind-game-over").uncheck();
+    const joining = await member.newPage();
+    await joining.goto("/me?welcome=1");
+    await ready(joining, "welcome-mail");
+    const optedOut = patchWith(joining, "mail.welcome");
+    await box(joining, "mail-kind-welcome").uncheck();
+    expect((await optedOut).status()).toBe(200);
+
     const saved = patchWith(page, "mail.gameOver");
     await page.getByRole("button", { name: "Save settings" }).click();
     expect((await saved).status()).toBe(200);
     expect(await kept(memberId)).toEqual({ all: true, yourTurn: "on", gameOver: "off" });
+    const row = await prisma.member.findUniqueOrThrow({ where: { id: memberId }, select: { preferences: true } });
+    expect(row.preferences).toMatchObject({ "mail.welcome": "off" });
 
     // Off for all of it greys every row: the site never writes, whatever a row says.
     await box(page, "mail-all").uncheck();
@@ -128,9 +137,21 @@ test("a quick name save keeps the welcome opt-out and consumes the invitation's 
     await page.goto("/me?welcome=1");
     await ready(page, "welcome-mail");
     await ready(page, "name-form");
-    await box(page, "mail-kind-welcome").uncheck();
+    let release!: () => void;
+    const held = new Promise<void>((resolve) => { release = resolve; });
+    await page.route("**/api/me", async (route) => {
+      if (route.request().postData()?.includes("mail.welcome")) await held;
+      await route.continue();
+    });
     const saved = patchWith(page, '"name"');
-    await page.getByTestId("name-form").getByRole("button").click();
+    try {
+      await box(page, "mail-kind-welcome").uncheck();
+      await page.getByTestId("name-form").getByRole("button").click();
+      await expect(box(page, "mail-all")).toBeDisabled();
+      await expect(box(page, "mail-kind-offer")).toBeDisabled();
+    } finally {
+      release();
+    }
     expect((await saved).status()).toBe(200);
     const row = await prisma.member.findUniqueOrThrow({ where: { id: memberId }, select: { preferences: true } });
     expect(row.preferences).toMatchObject({ "mail.welcome": "off" });

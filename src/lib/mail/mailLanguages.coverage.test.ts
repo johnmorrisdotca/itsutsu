@@ -70,7 +70,8 @@ function everyNotice(locale: Locale): { name: string; mail: OutgoingMail }[] {
     if (kind === "your-turn") out.push({ name: "your turn", mail: noticeMail({ kind, gameId: "g", stone: "white", memberId: "m" }, "a@example.test", null, STOP, say) });
     if (kind === "offer") {
       const offer = { kind, gameId: "g", stone: "white", memberId: "m", variant: "reversi", opponent: "Kenji", rematch: false } as const;
-      out.push({ name: "fork", mail: noticeMail({ ...offer, forkMove: 4 }, "a@example.test", null, STOP, say) });
+      out.push({ name: "fork", mail: noticeMail({ ...offer, forkId: "abcd-2345", forkMove: 4 }, "a@example.test", null, STOP, say) });
+      out.push({ name: "match", mail: noticeMail({ ...offer, matchSize: 4 }, "a@example.test", null, STOP, say) });
       out.push({ name: "rematch", mail: noticeMail({ ...offer, rematch: true }, "a@example.test", null, STOP, say) });
     }
     if (kind === "welcome") {

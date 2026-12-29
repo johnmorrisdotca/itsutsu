@@ -68,8 +68,14 @@ export function noticeMail(
     const opponent = say("mail.over.person", { name: shownName(event.opponent) });
     const game = gameNameFor(say, event.variant);
     const lines = [say(event.rematch ? "mail.offer.rematch" : "mail.offer.body", { opponent, game })];
+    if (event.matchSize !== undefined && event.matchSize > 1) {
+      lines.push(say("live.gamesSaid", { count: String(event.matchSize) }));
+    }
     if (event.forkMove !== undefined) {
       lines.push(event.forkMove === 0 ? say("mail.offer.start") : say("mail.offer.fork", { move: String(event.forkMove) }));
+      if (event.forkId !== undefined) {
+        lines.push(`${SITE_ORIGIN}${matchPath(event.variant, event.forkId, event.forkMove)}`);
+      }
     }
     return {
       to,

@@ -69,6 +69,8 @@ export type NoticeEvent =
       variant: string;
       opponent: string;
       rematch: boolean;
+      matchSize?: number;
+      forkId?: string;
       forkMove?: number;
     }
   | {

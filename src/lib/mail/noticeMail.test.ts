@@ -103,16 +103,27 @@ describe("a game offer", () => {
   it("names the challenger and links to the board where the other player can answer", () => {
     const { text } = noticeMail(offer, "sakura@example.test", null, STOP);
     expect(text).toContain("Kuro T. invites you to play Reversi.");
+    expect(text).not.toContain("A match of");
     expect(text).toContain("accept or decline");
     expect(text).toContain("https://itsutsu.com/games/reversi/match/k3m9-p2qx");
     expect(text).toContain(STOP);
   });
 
+  it("says how many games a single answer covers", () => {
+    const { text } = noticeMail({ ...offer, matchSize: 4 }, "a@example.test", null, STOP);
+    expect(text).toContain("A match of 4 games: you take each colour in turn.");
+  });
+
   it("distinguishes a rematch from a fork, including a fork at the opening", () => {
     expect(noticeMail({ ...offer, rematch: true }, "a@example.test", null, STOP).text).toContain("a rematch at Reversi");
-    expect(noticeMail({ ...offer, forkMove: 0 }, "a@example.test", null, STOP).text).toContain("opening position");
-    const fork = noticeMail({ ...offer, forkMove: 4 }, "a@example.test", null, STOP);
+    const forkId = "abcd-2345";
+    const opening = noticeMail({ ...offer, forkId, forkMove: 0 }, "a@example.test", null, STOP);
+    expect(opening.text).toContain("opening position");
+    expect(opening.text).toContain("https://itsutsu.com/games/reversi/match/abcd-2345/0");
+    const fork = noticeMail({ ...offer, forkId, forkMove: 4 }, "a@example.test", null, STOP);
     expect(fork.text).toContain("position after move 4");
+    expect(fork.text).toContain("https://itsutsu.com/games/reversi/match/abcd-2345/4");
+    expect(fork.text).toContain("https://itsutsu.com/games/reversi/match/k3m9-p2qx");
     expect(fork.text).toContain("decline without penalty");
   });
 });

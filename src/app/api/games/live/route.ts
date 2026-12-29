@@ -210,6 +210,8 @@ export async function POST(request: Request) {
           opponent: account.name,
           variant: played.variant,
           rematch: asked.data.rematch !== undefined,
+          matchSize: made.length,
+          forkId: played.from?.id,
           forkMove: played.from?.moves,
         }).catch((error) => console.error("[mail] could not send the game offer", error));
       }

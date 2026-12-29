@@ -78,6 +78,7 @@ export const MAIL_KINDS = {
 export type StopKind = keyof typeof MAIL_KINDS;
 
 export const STOP_KIND_LIST = Object.keys(MAIL_KINDS) as StopKind[];
+export const SETTINGS_MAIL_KINDS = STOP_KIND_LIST.filter((kind) => kind !== "welcome");
 
 export function isStopKind(value: unknown): value is StopKind {
   return typeof value === "string" && Object.hasOwn(MAIL_KINDS, value);
@@ -117,10 +118,10 @@ export function mailKindsFrom(preferences: Pick<Preferences, (typeof MAIL_KINDS)
   return Object.fromEntries(STOP_KIND_LIST.map((kind) => [kind, preferences[MAIL_KINDS[kind].preference] === "on"])) as MailKindsWanted;
 }
 
-/** The switches as a preferences patch, every kind said, so what is saved is exactly what was shown. */
-export function mailKindsPatch(kinds: MailKindsWanted): Record<(typeof MAIL_KINDS)[StopKind]["preference"], "on" | "off"> {
-  return Object.fromEntries(STOP_KIND_LIST.map((kind) => [MAIL_KINDS[kind].preference, kinds[kind] ? "on" : "off"])) as Record<
-    (typeof MAIL_KINDS)[StopKind]["preference"],
+/** Save only the switches shown in Settings. A welcome choice may have changed in another tab. */
+export function mailKindsPatch(kinds: MailKindsWanted): Record<(typeof MAIL_KINDS)[Exclude<StopKind, "welcome">]["preference"], "on" | "off"> {
+  return Object.fromEntries(SETTINGS_MAIL_KINDS.map((kind) => [MAIL_KINDS[kind].preference, kinds[kind] ? "on" : "off"])) as Record<
+    (typeof MAIL_KINDS)[Exclude<StopKind, "welcome">]["preference"],
     "on" | "off"
   >;
 }

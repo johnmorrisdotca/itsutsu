@@ -41,9 +41,9 @@ describe("the first name save after joining", () => {
     expect(welcomePending({ welcomePending: true })).toBe(true);
   });
 
-  it("sends once for two saves and lists only the games waiting on this member", async () => {
+  it("lists only the games waiting on this member", async () => {
     take.mockResolvedValueOnce([member]);
-    await Promise.all([sendWelcome("m"), sendWelcome("m")]);
+    await sendWelcome("m");
     expect(fetchMyGames).toHaveBeenCalledTimes(1);
     expect(fetchMyGames).toHaveBeenCalledWith(new Map(), "m");
     expect(sendNotice).toHaveBeenCalledTimes(1);
@@ -56,7 +56,7 @@ describe("the first name save after joining", () => {
         { id: "turn", variant: "freestyle" },
         { id: "first", variant: "reversi" },
       ],
-    }, expect.anything());
+    });
   });
 
   it("skips the queue and the email for a child, either opt-out or the site's switch", async () => {

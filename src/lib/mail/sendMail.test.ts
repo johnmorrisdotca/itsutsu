@@ -5,7 +5,6 @@ import { MAIL_CAPS, MAIL_REFUSAL_PHRASE, RESEND_FREE_PLAN } from "./mail.constan
 import { mailRefusalText } from "./mailWords";
 import type { MailCounter, MailRefusal, MailTransport, OutgoingMail } from "./mail.types";
 import { limitsFor, mailLimits } from "./mailLimits";
-import { MAIL_KINDS } from "./mailStop";
 import { mailRefusalFor } from "./mailSwitch";
 import { sendMail } from "./sendMail";
 
@@ -87,9 +86,9 @@ describe("sendMail", () => {
     const [offer] = limitsFor({ memberId, notice: "offer" }, after);
     const [mail, turn] = limitsFor({ memberId, notice: "your-turn" }, after);
     expect(last).toMatchObject({ key: "member:m-reader:last-mail", quietMinutes: 0 });
-    expect(offer).toMatchObject({ key: last.key, quietMinutes: MAIL_KINDS.offer.quietMinutes, refusal: "too-soon" });
+    expect(offer).toMatchObject({ key: last.key, quietMinutes: 60, refusal: "too-soon" });
     expect(mail).toEqual(last);
-    expect(turn).toMatchObject({ key: "member:m-reader:last-turn", quietMinutes: MAIL_KINDS["your-turn"].quietMinutes });
+    expect(turn).toMatchObject({ key: "member:m-reader:last-turn", quietMinutes: 60 });
     expect(limitsFor({ memberId: MEMBER }, before, memberId)).toEqual([last, ...mailLimits(MEMBER, before)]);
   });
 

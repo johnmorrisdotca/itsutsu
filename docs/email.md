@@ -94,7 +94,9 @@ Email text lives in `messages/<language>/mail.json`. The review files in
   can choose emails for offers, finished games and turns. The first name save
   after joining by invitation can send one welcome email with the member's
   choices and waiting games. An offer email links to the board for either
-  answer. An offer is skipped for an hour after mail to the member. Turn
+  answer. For a fork it also links to the exact position in the earlier game.
+  For a match it says how many games the answer covers. An offer is skipped
+  for an hour after mail to the member. Turn
   reminders are off by default and limited to one an hour while away.
   Each notice has a signed stop link. Nothing sends on a timer, poll or batch.
 - **One HTTP call per action:** a single `POST https://api.resend.com/emails`

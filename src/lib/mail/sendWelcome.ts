@@ -1,7 +1,6 @@
 import "server-only";
 
 import { fetchMyGames } from "@/lib/history/myGames";
-import { languageFrom } from "@/lib/i18n/languagePreference";
 import { preferencesFrom } from "@/lib/preferences/preferences";
 import { prisma } from "@/lib/prisma";
 import { gameEmailsOn } from "@/lib/site/gameEmails";
@@ -43,10 +42,6 @@ export async function sendWelcome(memberId: string): Promise<void> {
     ...groups.yourMove,
     ...groups.unstarted.filter(({ seat, toPlay }) => seat === toPlay),
   ].map(({ game }) => ({ id: game.id, variant: game.variant }));
-  await sendNotice({ kind: "welcome", memberId, choices, waiting }, {
-    addresses: {
-      addressOf: async () => member.email,
-      languageOf: async () => languageFrom(member.preferences),
-    },
-  });
+  // The member can opt out while the games load. Let the sender check again.
+  await sendNotice({ kind: "welcome", memberId, choices, waiting });
 }

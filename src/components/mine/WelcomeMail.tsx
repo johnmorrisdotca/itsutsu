@@ -29,6 +29,7 @@ export function WelcomeMail({ all: initialAll, kinds: initialKinds, sending, nam
   const say: Translator = useTranslations();
   const [all, setAll] = useState(initialAll);
   const [kinds, setKinds] = useState(initialKinds);
+  const [saving, setSaving] = useState(false);
 
   // A quick press of Save must not overtake an earlier opt-out.
   const pending = useRef(Promise.resolve(true));
@@ -44,6 +45,7 @@ export function WelcomeMail({ all: initialAll, kinds: initialKinds, sending, nam
       <p className="text-sm text-ink-soft">{say("mine.welcomeMail")}</p>
       <MailChoices
         joining
+        disabled={saving}
         all={all}
         kinds={kinds}
         sending={sending}
@@ -56,7 +58,7 @@ export function WelcomeMail({ all: initialAll, kinds: initialKinds, sending, nam
           keep({ preferences: { [MAIL_KINDS[kind].preference]: next ? "on" : "off" } });
         }}
       />
-      <NameForm initial={name} next={next} beforeSave={() => pending.current} />
+      <NameForm initial={name} next={next} beforeSave={() => pending.current} onSavingChange={setSaving} />
     </div>
   );
 }

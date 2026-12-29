@@ -117,7 +117,8 @@ describe("the rows a member chooses from", () => {
     expect(mailKindsFrom(preferencesFrom({}))).toEqual({ "your-turn": false, "game-over": true, offer: true, welcome: true });
     const chosen = mailKindsFrom(preferencesFrom({ "mail.yourTurn": "on", "mail.gameOver": "off", "mail.offer": "off" }));
     expect(chosen).toEqual({ "your-turn": true, "game-over": false, offer: false, welcome: true });
-    expect(mailKindsPatch(chosen)).toEqual({ "mail.yourTurn": "on", "mail.gameOver": "off", "mail.offer": "off", "mail.welcome": "on" });
+    expect(mailKindsPatch(chosen)).toEqual({ "mail.yourTurn": "on", "mail.gameOver": "off", "mail.offer": "off" });
+    expect(mailKindsFrom(preferencesFrom({ "mail.welcome": "off", ...mailKindsPatch(chosen) })).welcome).toBe(false);
     // Round trip: what is saved reads back as what was shown.
     expect(mailKindsFrom(preferencesFrom(mailKindsPatch(chosen)))).toEqual(chosen);
   });

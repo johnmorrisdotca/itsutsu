@@ -92,7 +92,7 @@ let origin: Record<string, unknown> = { ...ORIGIN };
 
 vi.mock("@/lib/prisma", () => ({
   prisma: {
-    game: { findUnique: async () => origin },
+    game: { findUnique: async ({ where }: { where: { id: string } }) => where.id === ORIGIN.id ? origin : null },
     member: {
       findUnique: async ({ where }: { where: { id: string } }) =>
         where.id === "them" ? { id: "them", name: "Them", botTier: null, unclaimableBecause: null } : null,
@@ -133,7 +133,15 @@ describe("emailing the person asked", () => {
     expect(sendNotice).toHaveBeenCalledTimes(1);
     expect(sendNotice).toHaveBeenCalledWith({
       kind: "offer", gameId: "game-1", memberId: "them", stone: "black", variant: "reversi", opponent: "Me", rematch: false,
+      matchSize: 1,
     });
+  });
+
+  it("sends one offer for all four games of a match", async () => {
+    expect((await post({ challengeId: "them", variant: "reversi", games: 4 })).status).toBe(201);
+    expect(createLiveGame).toHaveBeenCalledTimes(4);
+    expect(sendNotice).toHaveBeenCalledTimes(1);
+    expect(sendNotice).toHaveBeenCalledWith(expect.objectContaining({ gameId: "game-1", memberId: "them", matchSize: 4 }));
   });
 
   it("names the rematch and the seat after the colours swap", async () => {
@@ -143,7 +151,7 @@ describe("emailing the person asked", () => {
 
   it("uses the original game's variant and the position chosen for a fork", async () => {
     expect((await post({ from: { id: ORIGIN.id, move: 1 }, challengeId: "them" })).status).toBe(201);
-    expect(sendNotice).toHaveBeenCalledWith(expect.objectContaining({ memberId: "them", variant: ORIGIN.variant, forkMove: 1 }));
+    expect(sendNotice).toHaveBeenCalledWith(expect.objectContaining({ memberId: "them", variant: ORIGIN.variant, forkId: ORIGIN.id, forkMove: 1 }));
   });
 
   it("keeps the board when the email fails", async () => {
