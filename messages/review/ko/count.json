@@ -101,6 +101,17 @@
       "on": "2026-12-15"
     }
   },
+  "count.puzzleKind.one": {
+    "of": "1f7a4060c3e3",
+    "back": "{count} kinds of puzzles",
+    "ask": "Needs review.",
+    "unused": "퍼즐 {count}종"
+  },
+  "count.puzzleKind.other": {
+    "of": "1f7a4060c3e3",
+    "back": "{count} kinds of puzzles",
+    "ask": "Needs review."
+  },
   "count.step.one": {
     "of": "f9a895d44916",
     "back": "{count} step",

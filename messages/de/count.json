@@ -6,6 +6,7 @@
     "offer": "{quantity, plural, =1 {{count} Angebot} other {{count} Angebote}}",
     "player": "{quantity, plural, =1 {{count} Spieler} other {{count} Spieler}}",
     "puzzle": "{quantity, plural, =1 {{count} Rätsel} other {{count} Rätsel}}",
+    "puzzleKind": "{quantity, plural, =1 {{count} Rätsel} other {{count} Rätsel}}",
     "step": "{quantity, plural, =1 {{count} Schritt} other {{count} Schritte}}",
     "level": "{quantity, plural, =1 {{count} Stufe} other {{count} Stufen}}",
     "pair": "{quantity, plural, =1 {{count} Paar} other {{count} Paare}}"

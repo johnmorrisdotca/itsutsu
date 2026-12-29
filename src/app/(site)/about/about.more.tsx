@@ -6,8 +6,8 @@ import { Paired } from "@/components/i18n/Paired";
 
 import { CONTACT_ADDRESS } from "@/lib/mail/mail.constants";
 import { ACTIVE_GAME_LIMIT } from "@/lib/history/activeGames";
-import { RULE_VARIANT_LIST } from "@/lib/gomoku/gomoku.constants";
 import { SITE_NAME } from "@/lib/i18n/siteName";
+import { catalogueCounts } from "./about.games";
 import { MailTo, Out, rich } from "./about.links";
 import type { AboutSection } from "./about.constants";
 import { ABOUT_CHAPTERS } from "./about.chapters";
@@ -130,7 +130,7 @@ const sites = (say: Say) => (
       [<Out key="pm" href="https://www.puzzlemadness.co.uk/">PuzzleMadness</Out>, "–", say("about.sites.pmGames"), say("about.sites.pmFree"), "–", say("about.sites.pmRatings")],
       [<Out key="vint" href="https://www.vint.ee/">Vint.ee</Out>, "–", say("about.sites.vintGames"), "–", say("about.sites.vintPaid"), say("about.sites.vintRatings")],
     ]}
-    caption={say("about.sites.caption", { site: SITE_NAME, games: String(RULE_VARIANT_LIST.length), limit: String(ACTIVE_GAME_LIMIT) })}
+    caption={say("about.sites.caption", { site: SITE_NAME, ...catalogueCounts(say), limit: String(ACTIVE_GAME_LIMIT) })}
   />
 );
 

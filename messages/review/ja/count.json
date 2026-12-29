@@ -101,6 +101,17 @@
       "on": "2026-10-06"
     }
   },
+  "count.puzzleKind.one": {
+    "of": "5d172701d776",
+    "back": "{count} kinds",
+    "ask": "Needs review.",
+    "unused": "{count}種類"
+  },
+  "count.puzzleKind.other": {
+    "of": "5d172701d776",
+    "back": "{count} kinds",
+    "ask": "Needs review."
+  },
   "count.step.one": {
     "of": "8058d404cbcd",
     "back": "{count} step.",

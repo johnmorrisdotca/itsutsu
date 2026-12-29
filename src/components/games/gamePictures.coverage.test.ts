@@ -168,6 +168,13 @@ function gamesNamed(file: (typeof FILES)[number]): Named[] {
 function pictured(source: string, at: number): boolean {
   // A card on My games for something going is drawn on the frame that draws its picture beside the words (`GoingCard`, `PartyTableCard`).
   if (/<(GoingCard|PartyTableCard)\b/.test(source)) return true;
+  // An article shows the full board. Its picture must use the same key as the heading.
+  const variant = /^<GameName\s+variant=\{(\w+)\}/.exec(source.slice(at))?.[1];
+  const end = source.indexOf("</article>", at);
+  if (variant && end > at && source.lastIndexOf("<article", at) > source.lastIndexOf("</article>", at)) {
+    const article = source.slice(at, end).replace(/\s+/g, "");
+    if (article.includes(`<imgsrc={gameArtPath(${variant})}`)) return true;
+  }
   return [...source.matchAll(/<GameThumb\b/g)].some((thumb) => {
     const between = source.slice(Math.min(at, thumb.index), Math.max(at, thumb.index));
     return between.replace(/\s+/g, "").length <= PICTURE_REACH;

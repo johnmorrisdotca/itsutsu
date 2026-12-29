@@ -1,5 +1,8 @@
 import type { Say } from "@/lib/i18n/messages.types";
-import { Fragment } from "react";
+import type { PhraseKey } from "@/lib/i18n/i18n.constants";
+import { countValues } from "@/lib/i18n/formats";
+import { GameName } from "@/components/games/GameName";
+import { gameArtPath } from "@/lib/gomoku/artwork";
 
 import { familyBlurb } from "@/lib/gomoku/familyCopy";
 import { FamilyMark } from "@/components/games/FamilyMark";
@@ -8,16 +11,12 @@ import { GAME_FAMILIES, familyPagePath } from "@/lib/gomoku/families";
 import { familyCountWords } from "@/lib/gomoku/familyWords";
 import { RULE_VARIANT_LIST, VARIANT_SPECS, boardSizesFor } from "@/lib/gomoku/gomoku.constants";
 import { RULE_VARIANT_DISPLAY } from "@/lib/gomoku/variants.constants";
-import { isSettingKind } from "@/lib/catalogue/gameSettings";
-import { PUZZLE_KIND_LIST, PUZZLE_SPECS } from "@/lib/puzzles/puzzles.constants";
-import { puzzleCopy, puzzleName } from "@/lib/puzzles/puzzleCopy";
-
-/** The puzzles as the catalogue lists them: a Gomoji's languages and word lists are settings of the one Gomoji, not puzzles of their own. */
-const LISTED_PUZZLES = PUZZLE_KIND_LIST.filter((kind) => !isSettingKind(kind));
-import { isPuzzleKind } from "@/lib/catalogue/gameKeys";
+import { EVERY_GAME_KEY, isPuzzleKind } from "@/lib/catalogue/gameKeys";
+import type { PuzzleKind } from "@/lib/puzzles/puzzles.types";
+import { puzzleName } from "@/lib/puzzles/puzzleCopy";
 import Link from "@/components/ui/Link";
 
-import { Game, rich, richCount } from "./about.links";
+import { rich } from "./about.links";
 import type { AboutSection } from "./about.constants";
 import { ABOUT_CHAPTERS } from "./about.chapters";
 
@@ -35,6 +34,15 @@ import { ABOUT_CHAPTERS } from "./about.chapters";
  * `about.coverage.test.ts` holds the rule for the whole page.
  */
 
+const PUZZLE_TOTAL = EVERY_GAME_KEY.filter(isPuzzleKind).length;
+
+export function catalogueCounts(say: Say) {
+  return {
+    games: say.number(EVERY_GAME_KEY.length - PUZZLE_TOTAL),
+    puzzles: say("count.puzzleKind", countValues(say.locale, PUZZLE_TOTAL)),
+  };
+}
+
 /** Games whose rules came from a game published elsewhere; the rest are this site's own. */
 const OURS = RULE_VARIANT_LIST.filter((variant) => RULE_VARIANT_DISPLAY[variant].inspiredBy === undefined);
 
@@ -44,8 +52,8 @@ const SET_UPS = RULE_VARIANT_LIST.reduce((total, variant) => total + boardSizesF
 /** Games with a board of their own to choose from, rather than one fixed board. */
 const CHOICE_OF_BOARD = RULE_VARIANT_LIST.filter((variant) => boardSizesFor(variant).length > 1).length;
 
-/** The families of puzzles for one: Numbers, Logic puzzles and Other, read from the catalogue. */
-const PUZZLE_FAMILIES = GAME_FAMILIES.filter((family) => family.games.length > 0 && family.games.every(isPuzzleKind));
+/** Families with at least one puzzle. */
+const PUZZLE_FAMILIES = GAME_FAMILIES.filter((family) => family.games.some(isPuzzleKind));
 
 /** How many of the games are decided by something other than a line of stones. */
 const NOT_A_LINE = RULE_VARIANT_LIST.filter((variant) => {
@@ -73,40 +81,69 @@ const families = (say: Say) => (
   />
 );
 
-/** The sizes a puzzle is offered at: "5×5 up to 9×9", or "4×4, 6×6, 8×8". */
-function puzzleSizes(say: Say, sizes: readonly number[]): string {
-  return sizes.length > 3
-    ? say("about.catalogue.sizesRange", { from: String(sizes[0]!), to: String(sizes.at(-1)!) })
-    : say.list(sizes.map((side) => `${side}×${side}`));
-}
-
 export const catalogueSection = (say: Say): AboutSection => ({
   id: "catalogue",
   title: say("about.catalogue.title"),
   chapter: ABOUT_CHAPTERS.games,
   kanji: "目録",
   paragraphs: [
-    rich(say, "about.catalogue.a", { games: RULE_VARIANT_LIST.length, families: GAME_FAMILIES.length, setups: SET_UPS, choice: CHOICE_OF_BOARD }),
+    rich(say, "about.catalogue.a", {
+      ...catalogueCounts(say),
+      families: say.number(GAME_FAMILIES.length),
+      setups: SET_UPS,
+      choice: CHOICE_OF_BOARD,
+    }),
     rich(say, "about.catalogue.b", { notLine: NOT_A_LINE }),
     rich(say, "about.catalogue.c", { games: RULE_VARIANT_LIST.length, ours: OURS.length, others: RULE_VARIANT_LIST.length - OURS.length }),
-    richCount(
-      say,
-      "about.catalogue.d",
-      LISTED_PUZZLES.length,
-      { groups: PUZZLE_FAMILIES.length, families: say.list(PUZZLE_FAMILIES.map((family) => say.pairName(family.title, family.kanji).text)) },
-      {
-        puzzles: say.listPieces(
-          LISTED_PUZZLES.map((kind) => (
-            <span key={kind}>
-              {rich(say, "about.catalogue.puzzle", { inspired: puzzleCopy(kind, say.locale).inspiredBy ?? "", sizes: puzzleSizes(say, PUZZLE_SPECS[kind].sizes) }, {
-                game: <Game variant={kind}>{puzzleName(kind, say.locale)}</Game>,
-              })}
-            </span>
-          )),
-        ).map((piece, at) => <Fragment key={at}>{piece}</Fragment>),
-      },
-    ),
+    rich(say, "about.catalogue.d", {
+      families: say.list(PUZZLE_FAMILIES.map((family) => say.pairName(family.title, family.kanji).text)),
+    }),
     rich(say, "about.catalogue.e"),
   ],
   figures: { 0: families(say) },
+});
+
+const NUMBERS = GAME_FAMILIES.find((family) => family.key === "numbers")!;
+
+export const NUMBER_ARTICLES = {
+  numberPlace: "about.numbers.numberPlace",
+  jigsaw: "about.numbers.jigsaw",
+  diagonal: "about.numbers.diagonal",
+  sumCages: "about.numbers.sumCages",
+  moreOrLess: "about.numbers.moreOrLess",
+  towers: "about.numbers.towers",
+  meikyuu: "about.numbers.meikyuu",
+  tobiishi: "about.numbers.tobiishi",
+} as const satisfies Partial<Record<PuzzleKind, PhraseKey>>;
+
+export const numbersSection = (say: Say): AboutSection => ({
+  id: "numbers-puzzles",
+  title: NUMBERS.title,
+  kanji: NUMBERS.kanji,
+  chapter: ABOUT_CHAPTERS.games,
+  paragraphs: [familyBlurb(NUMBERS, say.locale)],
+  figures: {
+    0: (
+      <div className="space-y-6">
+        {NUMBERS.games.filter((kind): kind is keyof typeof NUMBER_ARTICLES => kind in NUMBER_ARTICLES).map((kind) => (
+          <article key={kind} className="grid gap-3 border-t border-rule pt-6 sm:grid-cols-[minmax(0,1fr)_14rem] sm:gap-6">
+            <div>
+              <h3 className="mb-2 text-lg font-medium">
+                <GameName variant={kind} kanji />
+              </h3>
+              <p className="text-[0.95rem] leading-relaxed text-ink-soft">{say(NUMBER_ARTICLES[kind])}</p>
+            </div>
+            {/* eslint-disable-next-line @next/next/no-img-element -- the full board is already a static JPEG */}
+            <img
+              src={gameArtPath(kind)}
+              alt={puzzleName(kind, say.locale)}
+              loading="lazy"
+              decoding="async"
+              className="aspect-square w-full max-w-64 justify-self-center rounded-lg"
+            />
+          </article>
+        ))}
+      </div>
+    ),
+  },
 });

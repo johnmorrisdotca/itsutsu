@@ -6,6 +6,7 @@
     "offer": "{quantity, plural, other {{count}件の対局申し込み}}",
     "player": "{quantity, plural, other {{count}人}}",
     "puzzle": "{quantity, plural, other {{count}問}}",
+    "puzzleKind": "{quantity, plural, other {{count}種類}}",
     "step": "{quantity, plural, other {{count}手順}}",
     "level": "{quantity, plural, other {{count}レベル}}",
     "pair": "{quantity, plural, other {{count}組}}"

@@ -142,7 +142,6 @@ export type MessageTree = { [segment: string]: string | MessageTree };
 
 /** The keys with a quantity plural in the English messages. */
 export type CountKey =
-  | "about.catalogue.d"
   | "boardlook.guideOnly"
   | "boardlook.guidePieces"
   | "casual.levels"
@@ -158,6 +157,7 @@ export type CountKey =
   | "count.pair"
   | "count.player"
   | "count.puzzle"
+  | "count.puzzleKind"
   | "count.step"
   | "ctable.climb.giveStatus"
   | "ctable.climb.giveWhy"

@@ -1656,61 +1656,24 @@
     }
   },
   "about.catalogue.a": {
-    "of": "afb91d1375c7",
-    "back": "There are {games} games here, in {families} families, and those numbers are counted from the catalogue every time this page is drawn rather than written down in this sentence — a page that tells you how big a site is should not be able to be wrong about it. A game means a rule set with a page of its own: its rules, its record, its standings and a board. Counting the boards each is played on, there are {setups} different games you can sit down to, and {choice} of them let you choose how big the board is before you start.",
-    "review": {
-      "by": "agent",
-      "on": "2026-12-15"
-    }
+    "of": "978b0d969a4f",
+    "back": "There are {games} games and {puzzles} here, in {families} families. For the board games that share an engine, there are {setups} combinations of game and board size. You can choose the size in {choice} of those games.",
+    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
   },
   "about.catalogue.b": {
-    "of": "bfdb6cfa86a0",
-    "back": "Most of them descend from <game freestyle>five in a row</game>, which is what the site is named for, and {notLine} of them are decided by something else entirely: discs that turn over, pieces that are jumped off the board, a race from one corner to the other, a chain joining two sides, territory surrounded and counted. That was not the plan at the start. It happened because the two households this site is a tribute to did not play one game either — the evening moved from Othello to Pente to something nobody could remember the name of, and a site that only did lines would have been a smaller room than the one it is remembering.",
-    "review": {
-      "by": "agent",
-      "on": "2026-12-15"
-    }
+    "of": "ab817a49178c",
+    "back": "Most of those board games descend from <game freestyle>five in a row</game>, which is what the site is named for, and {notLine} of them are decided by something else entirely: discs that turn over, pieces that are jumped off the board, a race from one corner to the other, a chain joining two sides, territory surrounded and counted. That was not the plan at the start. It happened because the two households this site is a tribute to did not play one game either — the evening moved from Othello to Pente to something nobody could remember the name of, and a site that only did lines would have been a smaller room than the one it is remembering.",
+    "ask": "Needs review."
   },
   "about.catalogue.c": {
-    "of": "36f549965512",
-    "back": "{ours} of the {games} are ours: rule sets that exist here and, as far as we know, nowhere else — the drop game played on a board whose edges join, the one where a full bottom row disappears, the five-in-a-row played with dominoes out of a shared queue, the board that turns a quarter of itself after every stone. The other {others} are our version of a game somebody else published, and each of those says so on its own rules page, with the name it is properly called and who made it. Borrowing a game and not saying whose it is would be the one thing a site built out of other people’s evenings has no excuse for.",
-    "review": {
-      "by": "agent",
-      "on": "2026-12-15"
-    }
+    "of": "edb22711a612",
+    "back": "{ours} of those {games} board games are ours: rule sets that exist here and, as far as we know, nowhere else — the drop game played on a board whose edges join, the one where a full bottom row disappears, the five-in-a-row played with dominoes out of a shared queue, the board that turns a quarter of itself after every stone. The other {others} are our version of a game somebody else published, and each of those says so on its own rules page, with the name it is properly called and who made it. Borrowing a game and not saying whose it is would be the one thing a site built out of other people’s evenings has no excuse for.",
+    "ask": "Needs review."
   },
-  "about.catalogue.d.other": {
-    "of": "ed709ff45164",
-    "back": "Of the families, {groups} are not board games at all: {families} hold {count} puzzles for one person: {puzzles}. Each is made in your own browser from a number, with exactly one answer, and timed from your first entry. The site checks a finished grid and pays a member XP for it, and nothing about a puzzle costs a server anything.",
-    "review": {
-      "by": "agent",
-      "on": "2026-12-15"
-    }
-  },
-  "about.catalogue.d.one": {
-    "of": "ed709ff45164",
-    "back": "Of the families, {groups} are not board games at all: {families} hold {count} puzzle for one person: {puzzles}. Each is made in your own browser from a number, with exactly one answer, and timed from your first entry. The site checks a finished grid and pays a member XP for it, and nothing about a puzzle costs a server anything.",
-    "review": {
-      "by": "agent",
-      "on": "2026-12-15"
-    },
-    "unused": "계열 중 {groups}개는 보드게임이 전혀 아니에요. {families}에는 한 사람을 위한 퍼즐 {count}개가 있어요. <puzzles></puzzles>. 각 퍼즐은 내 브라우저에서 하나의 숫자로 만들어지고, 정답은 정확히 하나이며, 첫 입력부터 시간을 재요. 사이트는 완성된 격자를 확인하고 회원에게 XP를 지급하며, 퍼즐은 서버에 어떤 비용도 들이지 않아요."
-  },
-  "about.catalogue.puzzle": {
-    "of": "fcefe0ef5036",
-    "back": "{game}: our version of {inspired}, {sizes}",
-    "review": {
-      "by": "agent",
-      "on": "2026-12-15"
-    }
-  },
-  "about.catalogue.sizesRange": {
-    "of": "a1828a97c03a",
-    "back": "{from}×{from} up to {to}×{to}",
-    "review": {
-      "by": "agent",
-      "on": "2026-12-15"
-    }
+  "about.catalogue.d": {
+    "of": "7f3639fe4f68",
+    "back": "For a puzzle to solve on your own, look in {families}.",
+    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
   },
   "about.catalogue.e": {
     "of": "9495aa3b5fef",
@@ -1719,6 +1682,46 @@
       "by": "agent",
       "on": "2026-12-15"
     }
+  },
+  "about.numbers.numberPlace": {
+    "of": "33e860043593",
+    "back": "Howard Garns devised Number Place. Nikoli published it in Japan as Sudoku. Each row, column and box needs every number once. Start with a box that has just one gap and fill in the missing number.",
+    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+  },
+  "about.numbers.jigsaw": {
+    "of": "d637139df117",
+    "back": "In this form of Sudoku, also called Nonomino, the boxes have irregular shapes. Trace a region along its thick border. Pick a missing number and use the rows and columns to rule out places it cannot go.",
+    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+  },
+  "about.numbers.diagonal": {
+    "of": "6e9931c890df",
+    "back": "Newspapers print this version as Sudoku X. Each long diagonal needs every number once, just like a row. Start with the fuller diagonal and check where its missing numbers can go.",
+    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+  },
+  "about.numbers.sumCages": {
+    "of": "009f23a55c77",
+    "back": "Japan had Sum Number Place before The Times introduced Killer Sudoku. The numbers inside each dashed outline must add up to the small number in its corner. A pair of cells with a total of three must hold one and two. Check their rows and columns to see which goes where.",
+    "ask": "Needs review."
+  },
+  "about.numbers.moreOrLess": {
+    "of": "22154bf5043c",
+    "back": "Nikoli published Tamaki Seimiya’s puzzle. Each row and column needs every number once. Follow a chain of inequality signs from the pointed ends toward the open ends. The numbers must rise at each step.",
+    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+  },
+  "about.numbers.towers": {
+    "of": "110fe5e3a4d9",
+    "back": "This Japanese puzzle appeared at the first World Puzzle Championship. The edge clues tell you how many towers you can see. Find a clue of one and put the tallest tower next to it. That tower hides all the others.",
+    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+  },
+  "about.numbers.meikyuu": {
+    "of": "1fb65f406676",
+    "back": "Here you trace a path through a traditional pencil maze. Press the start and drag along the passage to the first fork. If you reach a dead end, trace back to the fork and try another way.",
+    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
+  },
+  "about.numbers.tobiishi": {
+    "of": "6e9a9289c024",
+    "back": "In traditional peg solitaire, the last peg must land in the hole marked with a dashed ring. Tap a peg beside another peg, then the empty hole straight beyond it. The peg you jumped over comes off the board.",
+    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
   },
   "about.charts.title": {
     "of": "a3336c438ab0",
@@ -1905,12 +1908,9 @@
     }
   },
   "about.charts.wonCaption": {
-    "of": "b4ebe8d0ead3",
-    "back": "How the {games} games are won, read from each game’s own rules as this page is drawn.",
-    "review": {
-      "by": "agent",
-      "on": "2026-12-15"
-    }
+    "of": "97d6a6400ad7",
+    "back": "How the {games} games played by the board engine are won, according to their rules.",
+    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
   },
   "about.charts.fromLabel": {
     "of": "12abfcdab656",
@@ -2537,12 +2537,9 @@
     }
   },
   "about.sites.caption": {
-    "of": "35ba7d1061b0",
-    "back": "From the sites’ own pages and long memory; the exact caps and prices change, and the sites are the authority. {site}: {games} games, everything free with no paid tier at all, no cap on moves, {limit} games open at once, ratings per game and a ladder overall. That count is read from the catalogue rather than typed here — it said “about 35” for long enough to be ten games wrong.",
-    "review": {
-      "by": "agent",
-      "on": "2026-12-15"
-    }
+    "of": "a35ff87007be",
+    "back": "{site} has {games} games and {puzzles}, all free. There is no limit on moves. You can have {limit} games open at once. The site keeps ratings by game and an overall ladder. The other sites set their own prices and limits.",
+    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
   },
   "about.sites.a": {
     "of": "fc3aca060e5a",
@@ -3569,12 +3566,9 @@
     }
   },
   "about.how.chooseBody": {
-    "of": "d97f950e759a",
-    "back": "{games} games in {families} families, each with its rules on its own page.",
-    "review": {
-      "by": "agent",
-      "on": "2026-12-15"
-    }
+    "of": "384611ff16d5",
+    "back": "Choose one of the {games} games that work the same way. You can read the rules on each game’s page.",
+    "ask": "Needs review."
   },
   "about.how.setUp": {
     "of": "115bced49291",
@@ -3761,12 +3755,9 @@
     }
   },
   "about.how.gamesBody": {
-    "of": "9eebfbaf33ad",
-    "back": "{games}, all of them free to play",
-    "review": {
-      "by": "agent",
-      "on": "2026-12-15"
-    }
+    "of": "e21558e52777",
+    "back": "{games}, plus {puzzles}. All are free to play.",
+    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
   },
   "about.how.open": {
     "of": "3da52eff8811",
@@ -3809,12 +3800,9 @@
     }
   },
   "about.how.a": {
-    "of": "6666c7a68a55",
-    "back": "{site} is a place to play board games the slow way or the quick way, with people you know or with a bot when nobody is around. Every game follows the same six steps, whichever of the {games} it is, because every one of them runs on one engine and one set of pages.",
-    "review": {
-      "by": "agent",
-      "on": "2026-12-15"
-    }
+    "of": "a180f8e5cfa0",
+    "back": "You can play board games on {site} at your own pace, with someone you know or against a computer. These six steps cover the {games} board games that share an engine.",
+    "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
   },
   "about.how.b": {
     "of": "05e3f87fd10a",

@@ -95,6 +95,16 @@
       "on": "2026-12-15"
     }
   },
+  "count.puzzleKind.one": {
+    "of": "2d637abe1f60",
+    "back": "{count} puzzle",
+    "ask": "Needs review."
+  },
+  "count.puzzleKind.other": {
+    "of": "2d637abe1f60",
+    "back": "{count} puzzles",
+    "ask": "Needs review."
+  },
   "count.step.one": {
     "of": "6eee0acc1c44",
     "back": "{count} step",
