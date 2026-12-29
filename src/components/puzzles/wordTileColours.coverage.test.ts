@@ -32,17 +32,18 @@ function token(name: string, theme: Theme): string {
 }
 
 function fill(mark: Mark, theme: Theme): string {
-  const pattern = theme === "dark" ? /dark:bg-\[(#[0-9a-f]{6})\]/i : /(?:^| )bg-\[(#[0-9a-f]{6})\]/i;
+  const pattern = theme === "dark" ? /(?:^|\s)dark:bg-\[(#[0-9a-f]{6})\](?=\s|$)/i : /(?:^|\s)bg-\[(#[0-9a-f]{6})\](?=\s|$)/i;
   const value = pattern.exec(WORD_TILE_MARK[mark])?.[1];
   if (value === undefined) throw new Error(`${mark} has no ${theme} fill`);
   return value;
 }
 
 function ink(mark: Mark, theme: Theme): string {
-  const classes = WORD_TILE_MARK[mark];
-  const override = theme === "dark" ? /dark:text-(ink|ivory)\b/.exec(classes)?.[1] : undefined;
-  const name = override ?? /(?:^| )text-(ink|ivory)\b/.exec(classes)?.[1];
-  if (name === undefined) throw new Error(`${mark} has no ${theme} letter colour`);
+  const classes = WORD_TILE_MARK[mark].split(/\s+/);
+  const overrides = classes.filter((word) => word.startsWith("dark:text-"));
+  const colours = theme === "dark" && overrides.length > 0 ? overrides : classes.filter((word) => word.startsWith("text-"));
+  const name = colours.length === 1 ? /^(?:dark:)?text-(ink|ivory)$/.exec(colours[0])?.[1] : undefined;
+  if (name === undefined) throw new Error(`${mark} needs one ${theme} letter colour (ink or ivory), found ${colours.join(" ") || "none"}`);
   return token(name, classes.includes("surface-light") ? "light" : theme);
 }
 
