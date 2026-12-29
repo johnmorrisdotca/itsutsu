@@ -1672,8 +1672,8 @@
     "ask": "Needs review."
   },
   "about.catalogue.d": {
-    "of": "ae344d439199",
-    "back": "Puzzles to solve alone are in {families}.",
+    "of": "c1457d6cf88d",
+    "back": "Puzzles to solve alone are in the {families} groups.",
     "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
   },
   "about.catalogue.e": {
@@ -1685,43 +1685,43 @@
     }
   },
   "about.numbers.numberPlace": {
-    "of": "20e29408da9b",
+    "of": "6f412cf1987e",
     "back": "Nikoli introduced Number Place, devised by Howard Garns, in Japan as Sudoku. Put every number in once in each vertical line, horizontal line and block. First find a block with only one space and try putting in the missing number.",
     "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
   },
   "about.numbers.jigsaw": {
-    "of": "05ca64278dab",
-    "back": "This is a relative of Sudoku also called Nonomino. The blocks have various shapes. Follow the thick lines to check one block. Choose a missing number and look at the vertical and horizontal lines to rule out cells where it cannot go.",
+    "of": "ee866dfaf349",
+    "back": "This is a relative of Number Place, also called Nonomino, and its blocks are irregular in shape. Follow the thick lines to check the shape of one block. Choose one missing number, look at the vertical and horizontal lines and rule out the cells where it cannot go.",
     "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
   },
   "about.numbers.diagonal": {
-    "of": "34f0bc2e3294",
-    "back": "Newspapers abroad publish this puzzle as Sudoku X. Just as in vertical and horizontal lines, put each number once on each of the two diagonals. Start by looking for the places for the missing numbers on the diagonal with more numbers.",
+    "of": "12414edb5d40",
+    "back": "Newspapers abroad carry this puzzle under the name Sudoku X. Just as in vertical and horizontal lines, put each number once on each of the two diagonals. Start by looking for the places for the missing numbers on the diagonal with more numbers.",
     "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
   },
   "about.numbers.sumCages": {
-    "of": "cdd1e771d66b",
-    "back": "The British newspaper The Times introduced a puzzle popular in Japan as Sum Number Place under the name Killer Sudoku. Adding the numbers in the cells enclosed by dotted lines gives the number in the corner. If two cells total three, one and two go in them. Look at the rows and columns and think about which goes where.",
+    "of": "f7c2649c2341",
+    "back": "A puzzle already popular in Japan as Sum Number Place was later introduced by the British newspaper The Times under the name Killer Sudoku. The numbers in the cells enclosed by a dotted line total the small number in the corner. If two cells total three, one and two go in them. Look at the rows and columns and work out which goes in which cell.",
     "ask": "Needs review."
   },
   "about.numbers.moreOrLess": {
-    "of": "c84949ddf433",
+    "of": "9f5ea15655a2",
     "back": "This is Tamaki Seimiya’s puzzle, published by Nikoli. Put every number once in each vertical and horizontal line. Look for a string of inequality signs and follow them from the pointed side to the open side. The numbers grow larger with each step.",
     "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
   },
   "about.numbers.towers": {
-    "of": "3a9083d63f5a",
+    "of": "74452f092520",
     "back": "This puzzle was born in Japan and appeared in the first World Puzzle Championship. The numbers outside the board tell you how many buildings you see from there. First look next to a one. The tallest building stands here because all the others are hidden.",
     "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
   },
   "about.numbers.meikyuu": {
-    "of": "5f7f3d4aebe9",
-    "back": "This is a maze people have long played by drawing a path on paper with a pencil. Press the start and draw a line with your finger or mouse to the first fork. If you reach a dead end, follow the line back to the fork and try a different path.",
+    "of": "57ede1ec2b12",
+    "back": "This is a maze people have long played by drawing a path on paper with a pencil. Press Start and draw a line with your finger or mouse to the first fork. If you reach a dead end, follow the line back to the fork and try a different path.",
     "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
   },
   "about.numbers.tobiishi": {
-    "of": "6d9b1c76e5aa",
-    "back": "This is traditional peg solitaire. Leave the last piece in the hole marked with a dotted ring. Find two pieces in a line with an empty hole beyond them. Press the nearer piece, then the empty hole. Remove the piece you jumped over from the board.",
+    "of": "085f8cf0201d",
+    "back": "This is traditional peg solitaire. Leave the last one piece in the hole marked with a dotted ring. Find a place where two pieces are in a row and the hole beyond them is empty. Press the piece farther from the hole, then press the empty hole. The piece that was jumped over is removed from the board.",
     "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
   },
   "about.charts.title": {
@@ -3803,7 +3803,7 @@
     }
   },
   "about.how.a": {
-    "of": "d57b07e3cb69",
+    "of": "ff1f874850d1",
     "back": "On {site} you can enjoy board games at your own pace against someone you know or the computer. The {games} kinds of games that work the same way all follow the next six steps.",
     "ask": "Written by Mac Studio on 2026-12-28. Nobody has read it."
   },
